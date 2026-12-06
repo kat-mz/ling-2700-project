@@ -1,0 +1,2870 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>2015-09-05</date>
+  <languages>fra</languages>
+  <mediaLocation>050608</mediaLocation>
+  <metadata>
+    <md key="PID">11312/a-00064889-1</md>
+    <md key="CHATCorpus">Paris</md>
+    <md key="Mediatypes">video</md>
+  </metadata>
+  <participants>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <sex>female</sex>
+      <birthday>2010-02-28</birthday>
+      <age>P5Y6M8D</age>
+    </participant>
+    <participant id="FAT">
+      <role>Father</role>
+      <sex>male</sex>
+    </participant>
+    <participant id="MOT">
+      <role>Mother</role>
+      <sex>female</sex>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Actions" type="default" excludeFromAlignment="true"/>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+    <td tierName="mor" type="mor" excludeFromAlignment="true"/>
+    <td tierName="gra" type="gra" excludeFromAlignment="true"/>
+    <td tierName="int" type="default" excludeFromAlignment="true"/>
+    <td tierName="pho" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+    <tierView tierName="Actions" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="mor" visible="true" locked="false" font="default"/>
+    <tierView tierName="gra" visible="true" locked="false" font="default"/>
+    <tierView tierName="int" visible="true" locked="false" font="default"/>
+    <tierView tierName="pho" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <transcript>
+    <comment type="Generic">
+      <tierData><tw>[ba3</tw><tw>morphotag</tw><tw>|</tw><tw>engine=stanza-1.11.1</tw><tw>;</tw><tw>lang=fra</tw><tw>|</tw><tw>2026-05-07T09:27:24-04:00]</tw></tierData>
+    </comment>
+    <comment type="Location">
+      <tierData><tw>CHI's</tw><tw>home</tw></tierData>
+    </comment>
+    <comment type="Generic">
+      <tierData><tw>Coder</tw><tw>-</tw><tw>Françoise</tw><tw>Bourdoux</tw><tw>(November</tw><tw>2015)</tw></tierData>
+    </comment>
+    <comment type="Situation">
+      <tierData><tw>CHI</tw><tw>est</tw><tw>filmée</tw><tw>dans</tw><tw>le</tw><tw>salon</tw><tw>sur</tw><tw>le</tw><tw>vif</tw><tw>avec</tw><tw>le</tw><tw>téléphone</tw><tw>portable</tw><tw>de</tw><tw>MOT</tw></tierData>
+    </comment>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u0">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>la</w>
+          <w>tête</w>
+          <w>dedans</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.000" end="1.949" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>est</tw><tw>en</tw><tw>train</tw><tw>de</tw><tw>regarder</tw><tw>un</tw><tw>livre</tw></tierData>
+      </userTier>
+      <userTier name="Comments">
+        <tierData><tw>il</tw><tw>s'agit</tw><tw>d'un</tw><tw>livre</tw><tw>avec</tw><tw>un</tw><tw>trou</tw><tw>dans</tw><tw>lequel</tw><tw>on</tw><tw>peut</tw><tw>glisser</tw><tw>sa</tw><tw>tête</tw><tw>pour</tw><tw>représenter</tw><tw>un</tw><tw>personnage</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Fem</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>tête</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>dedans</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="DET"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="2" relation="ADVMOD"/>
+          <gra index="4" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u1">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1.949" end="3.992" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u2">
+      <orthography>
+        <u>
+          <w>boh</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="3.992" end="6.461" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>place</tw><tw>sa</tw><tw>tête</tw><tw>dans</tw><tw>le</tw><tw>trou</tw><tw>du</tw><tw>livre</tw><tw>et</tw><tw>regarde</tw><tw>vers</tw><tw>MOT</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>boh</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u3">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">wouf</w>
+          <w formType="onomatopoeia">wouf</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="6.461" end="8.070" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u4">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">wouf</w>
+          <w formType="onomatopoeia">wouf</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="8.070" end="10.230" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u5">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">wouf</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="10.230" end="13.320" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u6">
+      <orthography>
+        <u>
+          <w>vais</w>
+          <w>montrer</w>
+          <w>à</w>
+          <w>papa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>se</tw><tw>lève</tw><tw>toujours</tw><tw>avec</tw><tw>le</tw><tw>livre</tw><tw>pour</tw><tw>aller</tw><tw>le</tw><tw>montrer</tw><tw>à</tw><tw>FAT</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>verb</c></pos><stem>aller</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>montrer</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>à</stem></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>papa</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|0|ROOT 2|1|XCOMP 3|4|CASE 4|2|OBL-ARG 5|1|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">4|2|OBL-ARG does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+      <userTier name="int">
+        <tierData><tw>vais</tw><tw>montrer/2/-vais</tw><tw>m(e)</tw><tw>montrer/2/</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u7">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">wouf</w>
+          <w formType="onomatopoeia">wouf</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="13.320" end="15.519" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>MOT</tw><tw>pose</tw><tw>le</tw><tw>téléphone</tw><tw>sur</tw><tw>une</tw><tw>table</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u8">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">wouf</w>
+          <w formType="onomatopoeia">wouf</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="15.519" end="22.076" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>hors</tw><tw>champ</tw><tw>caméra</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u9">
+      <orthography>
+        <u>
+          <w>regarde</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>verb</c></pos><stem>regarder</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="FAT" id="u10">
+      <orthography>
+        <u>
+          <w>oui</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>oui</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u11">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">wouf</w>
+          <w formType="onomatopoeia">wouf</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>wouf</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="FAT" id="u12">
+      <orthography>
+        <u>
+          <w>ne</w>
+          <w>tire</w>
+          <w>pas</w>
+          <w>trop</w>
+          <w>sur</w>
+          <w>le</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>sinon</w>
+          <w>tu</w>
+          <w>vas</w>
+          <w>l<shortening>e</shortening></w>
+          <w>casser</w>
+          <w>hein</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>tirer</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>trop</stem></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>sur</stem></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>cconj</c></pos><stem>sinon</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>toi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S2</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>aller</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S2</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Acc</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>casser</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>intj</c></pos><stem>hein</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|2|ADVMOD 2|0|ROOT 3|2|ADVMOD 4|2|ADVMOD 5|6|CASE 6|7|DET 7|9|OBL-MOD 8|9|NSUBJ 9|2|CONJ 10|11|OBJ 11|9|XCOMP 12|2|DISCOURSE 13|2|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">7|9|OBL-MOD does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u13">
+      <orthography>
+        <u>
+          <w>il</w>
+          <w>est</w>
+          <w>déjà</w>
+          <w>cassé</w>
+          <w>d<shortening>e</shortening></w>
+          <w>toutes</w>
+          <w>façons</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="22.076" end="26.869" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>déjà</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>cassé</stem><mk type="sfx">Part</mk><mk type="sfx">Past</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>de</stem></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>tout</stem><mk type="sfx">Fem</mk><mk type="sfx">Def</mk><mk type="sfx">Ind</mk><mk type="sfx">Plur</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>façon</stem><mk type="sfx">Fem</mk><mk type="sfx">Plur</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|4|NSUBJ-PASS 2|4|AUX-PASS 3|4|ADVMOD 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL-MOD 8|4|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">1|4|NSUBJ-PASS does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u14">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="26.869" end="30.008" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>vient</tw><tw>s'asseoir</tw><tw>dans</tw><tw>le</tw><tw>canapé</tw></tierData>
+      </userTier>
+      <userTier name="Comments">
+        <tierData><tw>MOT</tw><tw>a</tw><tw>posé</tw><tw>la</tw><tw>caméra</tw><tw>et</tw><tw>est</tw><tw>partie</tw><tw>rejoindre</tw><tw>FAT,</tw><tw>ils</tw><tw>regardent</tw><tw>la</tw><tw>télé</tw><tw>éloignés</tw><tw>de</tw><tw>CHI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u15">
+      <orthography>
+        <u>
+          <w>hum</w>
+          <pause symbolic-length="simple"/>
+          <w>le</w>
+          <w formType="child-invented">cotcorico</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="30.008" end="35.881" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>est</tw><tw>assise</tw><tw>le</tw><tw>livre</tw><tw>sur</tw><tw>les</tw><tw>genoux</tw></tierData>
+      </userTier>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>semble</tw><tw>utiliser</tw><tw>l'onomatopée</tw><tw>comme</tw><tw>un</tw><tw>mot,</tw><tw>enfantin</tw><tw>du</tw><tw>moins</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>hum</stem></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>chi</c></pos><stem>cotcorico</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="3" relation="DISCOURSE"/>
+          <gra index="2" head="3" relation="DET"/>
+          <gra index="3" head="0" relation="ROOT"/>
+          <gra index="4" head="3" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u16">
+      <orthography>
+        <u>
+          <w>Cocorico</w>
+          <w>veut</w>
+          <w>réveiller</w>
+          <w>le</w>
+          <w>soleil</w>
+          <w>tout</w>
+          <w>le</w>
+          <w>temps</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="35.881" end="41.080" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>utilise</tw><tw>Cocorico</tw><tw>comme</tw><tw>nom</tw><tw>propre</tw><tw>du</tw><tw>coq</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>propn</c></pos><stem>Cocorico</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>vouloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>réveiller</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>soleil</stem><mk type="sfx">Masc</mk><mk type="sfx">Acc</mk></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>tout</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>temps</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|2|NSUBJ 2|0|ROOT 3|2|XCOMP 4|5|DET 5|3|OBJ 6|8|AMOD 7|8|DET 8|3|OBL-MOD 9|2|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">8|3|OBL-MOD does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u17">
+      <orthography>
+        <u>
+          <w>il</w>
+          <w>les</w>
+          <w>réveille</w>
+          <w>tous</w>
+          <w>les</w>
+          <w>enfants</w>
+          <w>trouvons</w>
+          <w>un</w>
+          <w>moyen</w>
+          <w>de</w>
+          <w>leur</w>
+          <w>faire</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="41.080" end="46.682" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>semble</tw><tw>prendre</tw><tw>un</tw><tw>ton</tw><tw>caractéristique</tw><tw>de</tw><tw>la</tw><tw>lecture;</tw><tw>elle</tw><tw>comment</tw><tw>des</tw><tw>erreurs</tw><tw>qui</tw><tw>ne</tw><tw>nous</tw><tw>semblent</tw><tw>pas</tw><tw>significatives</tw><tw>de</tw><tw>son</tw><tw>langage</tw><tw>parlé</tw><tw>habituel</tw><tw>comme</tw><tw>si,</tw><tw>dans</tw><tw>ce</tw><tw>cas</tw><tw>ci,</tw><tw>elle</tw><tw>essayait</tw><tw>d'utiliser</tw><tw>un</tw><tw>langage</tw><tw>type</tw><tw>des</tw><tw>livres</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>eux</stem><mk type="sfx">Prs</mk><mk type="sfx">Acc</mk><mk type="sfx">P3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>réveiller</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>tout</stem><mk type="sfx">P1</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Plur</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>enfant</stem><mk type="sfx">Plur</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>trouver</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">P1</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Masc</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>moyen</stem><mk type="sfx">Masc</mk><mk type="sfx">Acc</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>de</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>eux</stem><mk type="sfx">Prs</mk><mk type="sfx">Acc</mk><mk type="sfx">P3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>faire</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="3" relation="NSUBJ"/>
+          <gra index="2" head="3" relation="OBJ"/>
+          <gra index="3" head="0" relation="ROOT"/>
+          <gra index="4" head="6" relation="AMOD"/>
+          <gra index="5" head="6" relation="DET"/>
+          <gra index="6" head="7" relation="NSUBJ"/>
+          <gra index="7" head="3" relation="CONJ"/>
+          <gra index="8" head="9" relation="DET"/>
+          <gra index="9" head="7" relation="OBJ"/>
+          <gra index="10" head="12" relation="MARK"/>
+          <gra index="11" head="12" relation="IOBJ"/>
+          <gra index="12" head="9" relation="ACL"/>
+          <gra index="13" head="3" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u18">
+      <orthography>
+        <u>
+          <w>alors</w>
+          <w>alors</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="46.682" end="48.814" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adv</c></pos><stem>alors</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>alors</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="ADVMOD"/>
+          <gra index="3" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u19">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">cocorico</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="48.814" end="54.668" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>place</tw><tw>sa</tw><tw>tête</tw><tw>dans</tw><tw>le</tw><tw>livre</tw><tw>(retourné)et</tw><tw>fait</tw><tw>comme</tw><tw>si</tw><tw>elle</tw><tw>racontait</tw><tw>l'histoire</tw><tw>à</tw><tw>quelqu'un</tw></tierData>
+      </userTier>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>fait</tw><tw>une</tw><tw>sorte</tw><tw>de</tw><tw>mise</tw><tw>en</tw><tw>scène</tw><tw>de</tw><tw>lecture</tw><tw>et</tw><tw>passe</tw><tw>sa</tw><tw>tête</tw><tw>dans</tw><tw>le</tw><tw>trou</tw><tw>du</tw><tw>livre</tw><tw>malgré</tw><tw>qu'elle</tw><tw>n'ait</tw><tw>pas</tw><tw>d'interlocuteur</tw><tw>ou</tw><tw>pour</tw><tw>une</tw><tw>sorte</tw><tw>d'interlocuteur</tw><tw>imaginaire</tw><tw>.</tw><tw>Elle</tw><tw>reproduit</tw><tw>et</tw><tw>imite</tw><tw>cette</tw><tw>activité</tw><tw>routinière</tw><tw>avec</tw><tw>ses</tw><tw>codes</tw><tw>particuliers</tw><tw>.</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>cocorico</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u20">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">cocorico</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="54.668" end="58.711" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>semble</tw><tw>forcer</tw><tw>sur</tw><tw>sa</tw><tw>voix</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>cocorico</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u21">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">cocorico</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="58.711" end="64.462" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>cocorico</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u22">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">cot</w>
+          <w formType="onomatopoeia">cot</w>
+          <w formType="onomatopoeia">rico</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="64.462" end="68.612" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>dit</tw><tw>cot</tw><tw>cot</tw><tw>rico</tw><tw>au</tw><tw>lieu</tw><tw>de</tw><tw>cocorico;</tw><tw>les</tw><tw>productions</tw><tw>précédentes</tw><tw>semblent</tw><tw>entre</tw><tw>les</tw><tw>deux</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>cot</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>cot</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>rico</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="DEP"/>
+          <gra index="4" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u23">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <w>X</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="68.612" end="74.495" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>noun</c></pos><stem>X</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+      <userTier name="pho">
+        <tierData><tw>kakamamama</tw><tw>niX</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u24">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petit bruit</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="74.495" end="78.370" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u25">
+      <orthography>
+        <u>
+          <w>oh</w>
+          <w>Cocorico</w>
+          <w>était</w>
+          <w>terminé</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="78.370" end="83.493" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>oh</stem></mw></mor>
+          <mor><mw><pos><c>propn</c></pos><stem>Cocorico</stem></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>terminer</stem><mk type="sfx">Part</mk><mk type="sfx">Past</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|4|DISCOURSE 2|4|NSUBJ-PASS 3|4|AUX-PASS 4|0|ROOT 5|4|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">2|4|NSUBJ-PASS does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u26">
+      <orthography>
+        <u>
+          <w>maintenant</w>
+          <w>au</w>
+          <w>mouton</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="83.493" end="86.110" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adv</c></pos><stem>maintenant</stem></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>à</stem></mw><mor-post><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor-post></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>mouton</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="4" relation="ADVMOD"/>
+          <gra index="2" head="4" relation="CASE"/>
+          <gra index="3" head="4" relation="DET"/>
+          <gra index="4" head="0" relation="ROOT"/>
+          <gra index="5" head="4" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u27">
+      <orthography>
+        <u>
+          <w>le</w>
+          <w>mouton</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="86.110" end="87.725" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>mouton</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="DET"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u28">
+      <orthography>
+        <u>
+          <w>il</w>
+          <w>ne</w>
+          <w>voulait</w>
+          <w>pas</w>
+          <w>manger</w>
+          <w>du</w>
+          <w>foin</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="87.725" end="90.002" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>vouloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>manger</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>de</stem></mw><mor-post><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor-post></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>foin</stem><mk type="sfx">Masc</mk><mk type="sfx">Acc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="3" relation="NSUBJ"/>
+          <gra index="2" head="3" relation="ADVMOD"/>
+          <gra index="3" head="0" relation="ROOT"/>
+          <gra index="4" head="3" relation="ADVMOD"/>
+          <gra index="5" head="3" relation="XCOMP"/>
+          <gra index="6" head="8" relation="DET"/>
+          <gra index="7" head="6" relation="FIXED"/>
+          <gra index="8" head="5" relation="OBJ"/>
+          <gra index="9" head="3" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u29">
+      <orthography>
+        <u>
+          <w>i<shortening>l</shortening></w>
+          <w>devait</w>
+          <w>être</w>
+          <w>très</w>
+          <w>fatigué</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="90.002" end="93.508" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>devoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>très</stem></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>fatigué</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="NSUBJ"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="5" relation="COP"/>
+          <gra index="4" head="5" relation="ADVMOD"/>
+          <gra index="5" head="2" relation="XCOMP"/>
+          <gra index="6" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u30">
+      <orthography>
+        <u>
+          <w>tandis</w>
+          <w>qu<shortening>e</shortening></w>
+          <w>les</w>
+          <w>autres</w>
+          <w>ne</w>
+          <w>jouaient</w>
+          <w>jamais</w>
+          <w>avec</w>
+          <w>lui</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="93.508" end="97.326" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adv</c></pos><stem>tandis</stem></mw></mor>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Plur</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>autre</stem><mk type="sfx">Ind</mk><mk type="sfx">P3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>jouer</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">P3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>jamais</stem></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>avec</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|6|MARK 2|1|FIXED 3|4|DET 4|6|NSUBJ 5|6|ADVMOD 6|0|ROOT 7|6|ADVMOD 8|9|CASE 9|6|OBL-ARG 10|6|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">9|6|OBL-ARG does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u31">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="97.326" end="100.478" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u32">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">mêmêmêmêmêmê</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="100.478" end="103.379" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>met</tw><tw>sa</tw><tw>tête</tw><tw>dans</tw><tw>le</tw><tw>trou</tw><tw>du</tw><tw>livre</tw><tw>et</tw><tw>regarde</tw><tw>devant</tw><tw>elle</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>mêmêmêmêmêmê</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u33">
+      <orthography>
+        <u>
+          <g><w formType="onomatopoeia">mêmêmêmêmêmêmêmêmêmêmêmêmêmê</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="103.379" end="107.877" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>nombre</tw><tw>imprécis</tw><tw>d'occurrence</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>mêmêmêmêmêmêmêmêmêmêmêmêmêmê</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u34">
+      <orthography>
+        <u>
+          <g><w formType="onomatopoeia">mêmêmê</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="107.877" end="112.408" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>mêmêmê</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u35">
+      <orthography>
+        <u>
+          <g><w formType="onomatopoeia">mêmêmêmêmêmê</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="112.408" end="116.096" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>mêmêmêmêmêmê</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u36">
+      <orthography>
+        <u>
+          <g><w formType="onomatopoeia">mêmêmêmêmêmêmêmê</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="116.096" end="119.357" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>mêmêmêmêmêmêmêmê</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u37">
+      <orthography>
+        <u>
+          <g><w formType="onomatopoeia">mêmêmêmêmêmêmêmê</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="119.357" end="122.955" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>on</tw><tw>entend</tw><tw>FAT</tw><tw>et</tw><tw>MOT</tw><tw>parler</tw><tw>en</tw><tw>arrière</tw><tw>fond</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>mêmêmêmêmêmêmêmê</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u38">
+      <orthography>
+        <u>
+          <g><w formType="onomatopoeia">mêmêmêmê</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="122.955" end="126.804" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>mêmêmêmê</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u39">
+      <orthography>
+        <u>
+          <w>oh</w>
+          <w>non</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="126.804" end="135.968" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>oh</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>non</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="FIXED"/>
+          <gra index="3" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u40">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="135.968" end="141.491" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u41">
+      <orthography>
+        <u>
+          <g><w>la</w><w>vache</w><w>veut</w><w>pas</w><w>voir</w><w>du</w><w>lait</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="141.491" end="148.417" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>il</tw><tw>nous</tw><tw>semble</tw><tw>entendre</tw><tw>distinctement</tw><tw>que</tw><tw>CHI</tw><tw>dit</tw><tw>/vwaʁ/</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Fem</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>vache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>vouloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>voir</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>de</stem></mw><mor-post><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor-post></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>lait</stem><mk type="sfx">Masc</mk><mk type="sfx">Acc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="DET"/>
+          <gra index="2" head="3" relation="NSUBJ"/>
+          <gra index="3" head="0" relation="ROOT"/>
+          <gra index="4" head="3" relation="ADVMOD"/>
+          <gra index="5" head="3" relation="XCOMP"/>
+          <gra index="6" head="8" relation="DET"/>
+          <gra index="7" head="6" relation="FIXED"/>
+          <gra index="8" head="5" relation="OBJ"/>
+          <gra index="9" head="3" relation="PUNCT"/>
+        </gras>
+      </userTier>
+      <userTier name="int">
+        <tierData><tw>voir/2/-boire/3/-avoir/3/</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u42">
+      <orthography>
+        <u>
+          <g><w>la</w><w>vache</w><w>ne</w><w>veut</w><w>pas</w><w>voir</w><w>du</w><w>lait</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>tapote</tw><tw>de</tw><tw>l'index</tw><tw>sur</tw><tw>le</tw><tw>livre</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Fem</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>vache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>vouloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>voir</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>de</stem></mw><mor-post><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor-post></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>lait</stem><mk type="sfx">Masc</mk><mk type="sfx">Acc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="DET"/>
+          <gra index="2" head="4" relation="NSUBJ"/>
+          <gra index="3" head="4" relation="ADVMOD"/>
+          <gra index="4" head="0" relation="ROOT"/>
+          <gra index="5" head="4" relation="ADVMOD"/>
+          <gra index="6" head="4" relation="XCOMP"/>
+          <gra index="7" head="9" relation="DET"/>
+          <gra index="8" head="7" relation="FIXED"/>
+          <gra index="9" head="6" relation="OBJ"/>
+          <gra index="10" head="4" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u43">
+      <orthography>
+        <u>
+          <g><w>vavache</w><w>ne</w><w>veut</w><w>pas</w><w>voir</w><w>du</w><w>lailait</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="148.417" end="152.192" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>noun</c></pos><stem>vavache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>vouloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>voir</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>du</stem><mk type="sfx">Masc</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>lailait</stem><mk type="sfx">Masc</mk><mk type="sfx">Acc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="3" relation="NSUBJ"/>
+          <gra index="2" head="3" relation="ADVMOD"/>
+          <gra index="3" head="0" relation="ROOT"/>
+          <gra index="4" head="3" relation="ADVMOD"/>
+          <gra index="5" head="3" relation="XCOMP"/>
+          <gra index="6" head="7" relation="DET"/>
+          <gra index="7" head="5" relation="OBJ"/>
+          <gra index="8" head="3" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u44">
+      <orthography>
+        <u>
+          <g><w>vavache</w><w>ne</w><w>peut</w><w>pas</w><w>euh</w><w>parce</w><w>qu'</w><w>elle</w><w>est</w><w>malade</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="152.192" end="159.433" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>noun</c></pos><stem>vavache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>pouvoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>intj</c></pos><stem>euh</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>parce</stem></mw></mor>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>malade</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="3" relation="NSUBJ"/>
+          <gra index="2" head="3" relation="ADVMOD"/>
+          <gra index="3" head="0" relation="ROOT"/>
+          <gra index="4" head="3" relation="ADVMOD"/>
+          <gra index="5" head="10" relation="DISCOURSE"/>
+          <gra index="6" head="10" relation="MARK"/>
+          <gra index="7" head="6" relation="FIXED"/>
+          <gra index="8" head="10" relation="NSUBJ"/>
+          <gra index="9" head="10" relation="COP"/>
+          <gra index="10" head="3" relation="ADVCL"/>
+          <gra index="11" head="3" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u45">
+      <orthography>
+        <u>
+          <g><w>parce</w><w>qu'</w><w>elle</w><w>est</w><w>malalalade</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="159.433" end="162.429" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adv</c></pos><stem>parce</stem></mw></mor>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>malalalade</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="5" relation="MARK"/>
+          <gra index="2" head="1" relation="FIXED"/>
+          <gra index="3" head="5" relation="NSUBJ"/>
+          <gra index="4" head="5" relation="COP"/>
+          <gra index="5" head="0" relation="ROOT"/>
+          <gra index="6" head="5" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u46">
+      <orthography>
+        <u>
+          <g><w>qu'</w><w>elle</w><w>ne</w><w>peux</w><w>pas</w><w>boire</w><w>le</w><w>lait</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="162.429" end="165.361" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>tapote</tw><tw>de</tw><tw>l'index</tw><tw>sur</tw><tw>le</tw><tw>livre</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>pouvoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>boire</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>lait</stem><mk type="sfx">Masc</mk><mk type="sfx">Acc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="4" relation="MARK"/>
+          <gra index="2" head="4" relation="NSUBJ"/>
+          <gra index="3" head="4" relation="ADVMOD"/>
+          <gra index="4" head="0" relation="ROOT"/>
+          <gra index="5" head="4" relation="ADVMOD"/>
+          <gra index="6" head="4" relation="XCOMP"/>
+          <gra index="7" head="8" relation="DET"/>
+          <gra index="8" head="6" relation="OBJ"/>
+          <gra index="9" head="4" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u47">
+      <orthography>
+        <u>
+          <g><w>alors</w><w>lalalilina</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="165.361" end="168.422" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adv</c></pos><stem>alors</stem></mw></mor>
+          <mor><mw><pos><c>x</c></pos><stem>lalalilina</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u48">
+      <orthography>
+        <u>
+          <g><w>on</w><w>fait</w><w>ce</w><w>qu'</w><w>on</w><w>attend</w><w untranscribed="unintelligible">xxx</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="168.422" end="173.221" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>on</stem><mk type="sfx">Ind</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>faire</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>ce</stem><mk type="sfx">Dem</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>que</stem><mk type="sfx">Rel</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>on</stem><mk type="sfx">Ind</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>attendre</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|6|OBJ 5|6|NSUBJ 6|3|ACL-RELCL 7|2|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">6|3|ACL-RELCL does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u49">
+      <orthography>
+        <u>
+          <g><w>la</w><w>vache</w><w>ne</w><w>se</w><w>pouvait</w><w>rien</w><w>faire</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="173.221" end="177.756" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Fem</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>vache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>soi</stem><mk type="sfx">Prs</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>pouvoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>rien</stem><mk type="sfx">Neg</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>faire</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="DET"/>
+          <gra index="2" head="5" relation="NSUBJ"/>
+          <gra index="3" head="5" relation="ADVMOD"/>
+          <gra index="4" head="5" relation="OBJ"/>
+          <gra index="5" head="0" relation="ROOT"/>
+          <gra index="6" head="7" relation="OBJ"/>
+          <gra index="7" head="5" relation="XCOMP"/>
+          <gra index="8" head="5" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u50">
+      <orthography>
+        <u>
+          <g><w>à</w><w>part</w><w>regarder</w><w>la</w><w>télé</w><w>y</w><w>avait</w><w>personne</w><w>qui</w><w>voulait</w><w>allumer</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="177.756" end="184.562" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>allusion</tw><tw>au</tw><tw>fait</tw><tw>que</tw><tw>MOT</tw><tw>et</tw><tw>FAT</tw><tw>regardent</tw><tw>la</tw><tw>télé</tw><tw>?</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adp</c></pos><stem>à</stem></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>part</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>regarder</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Fem</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>télé</stem><mk type="sfx">Fem</mk><mk type="sfx">Acc</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>y</stem><mk type="sfx">Prs</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>avoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>personne</stem><mk type="sfx">Neg</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>qui</stem><mk type="sfx">Rel</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>vouloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>allumer</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|3|MARK 2|1|FIXED 3|7|ADVCL 4|5|DET 5|3|OBJ 6|7|EXPL-COMP 7|0|ROOT 8|7|OBJ 9|10|NSUBJ 10|8|ACL-RELCL 11|10|XCOMP 12|7|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">6|7|EXPL-COMP does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u51">
+      <orthography>
+        <u>
+          <g><w>parce</w><w>qu'</w><w>elle</w><w>ne</w><w>savait</w><w>pas</w><w>comment</w><w>il</w><w>fallait</w><w>parce</w><w>que</w><w>c'est</w><w>un</w><w>bébé</w><w>vache</w><w>ha</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="184.562" end="192.181" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adv</c></pos><stem>parce</stem></mw></mor>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>savoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>comment</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>falloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>parce</stem></mw></mor>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>intj</c></pos><stem>cest</stem></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Masc</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>bébé</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>vache</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>intj</c></pos><stem>ha</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|5|MARK 2|1|FIXED 3|5|NSUBJ 4|5|ADVMOD 5|0|ROOT 6|5|ADVMOD 7|9|ADVMOD 8|9|EXPL-SUBJ 9|5|CCOMP 10|14|MARK 11|10|FIXED 12|14|DISCOURSE 13|14|DET 14|9|DISLOCATED 15|14|AMOD 16|14|DISCOURSE 17|5|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">8|9|EXPL-SUBJ does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u52">
+      <orthography>
+        <u>
+          <g><w untranscribed="unintelligible-with-pho">yyy</w><w>lle</w><w>e</w><w>avait</w><w>as</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="192.181" end="195.028" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>lle</stem></mw></mor>
+          <mor><mw><pos><c>x</c></pos><stem>e</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>avoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>intj</c></pos><stem>avoir</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="3" relation="DISCOURSE"/>
+          <gra index="2" head="3" relation="NSUBJ"/>
+          <gra index="3" head="0" relation="ROOT"/>
+          <gra index="4" head="3" relation="DISCOURSE"/>
+          <gra index="5" head="3" relation="PUNCT"/>
+        </gras>
+      </userTier>
+      <userTier name="pho">
+        <tierData><tw>aʃ</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u53">
+      <orthography>
+        <u>
+          <g><w>alors</w><w>on</w><w>l'</w><w>a</w><w>aidée</w><w untranscribed="unintelligible">xxx</w><w>mais</w><w>ils</w><w>n'</w><w>ont</w><w>pas</w><w>répondu</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="195.028" end="199.907" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>tapote</tw><tw>de</tw><tw>la</tw><tw>main</tw><tw>sur</tw><tw>le</tw><tw>livre</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adv</c></pos><stem>alors</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>on</stem><mk type="sfx">Ind</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>avoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>aider</stem><mk type="sfx">Part</mk><mk type="sfx">Past</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>cconj</c></pos><stem>mais</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>eux</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">P3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>avoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">P3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>répondre</stem><mk type="sfx">Part</mk><mk type="sfx">Past</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|5|ADVMOD 2|5|NSUBJ 3|5|OBJ 4|5|AUX-TENSE 5|0|ROOT 6|11|CC 7|11|NSUBJ 8|11|ADVMOD 9|11|AUX-TENSE 10|11|ADVMOD 11|5|CONJ 12|5|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">4|5|AUX-TENSE does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u54">
+      <orthography>
+        <u>
+          <g><w>hu</w><w>hu</w><w>parce</w><w>qu'</w><w>elle</w><w>est</w><w>malade</w><w>on</w><w>n'</w><w>a</w><w>pas</w><w>répondu</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="199.907" end="206.253" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>hu</stem></mw></mor>
+          <mor><mw><pos><c>intj</c></pos><stem>hu</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>parce</stem></mw></mor>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>malade</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>on</stem><mk type="sfx">Ind</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>avoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>répondre</stem><mk type="sfx">Part</mk><mk type="sfx">Past</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|12|DISCOURSE 2|12|DISCOURSE 3|7|MARK 4|3|FIXED 5|7|NSUBJ 6|7|COP 7|12|ADVCL 8|12|NSUBJ 9|12|ADVMOD 10|12|AUX-TENSE 11|12|ADVMOD 12|0|ROOT 13|12|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">10|12|AUX-TENSE does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u55">
+      <orthography>
+        <u>
+          <g><w>parce</w><w>qu'</w><w>elle</w><w>est</w><w>malade</w><w>on</w><w>n'</w><w>a</w><w>pas</w><w>répondu</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="206.253" end="210.247" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adv</c></pos><stem>parce</stem></mw></mor>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>malade</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>on</stem><mk type="sfx">Ind</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>avoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>répondre</stem><mk type="sfx">Part</mk><mk type="sfx">Past</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|5|MARK 2|1|FIXED 3|5|NSUBJ 4|5|COP 5|10|ADVCL 6|10|NSUBJ 7|10|ADVMOD 8|10|AUX-TENSE 9|10|ADVMOD 10|0|ROOT 11|10|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">8|10|AUX-TENSE does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u56">
+      <orthography>
+        <u>
+          <w>point</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="210.247" end="211.444" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>noun</c></pos><stem>point</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u57">
+      <orthography>
+        <u>
+          <w>trois</w>
+          <w>points</w>
+          <w>un</w>
+          <w>point</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="211.444" end="216.067" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>num</c></pos><stem>trois</stem></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>point</stem><mk type="sfx">Masc</mk><mk type="sfx">Plur</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Masc</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>point</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="NUMMOD"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="4" relation="DET"/>
+          <gra index="4" head="2" relation="NMOD"/>
+          <gra index="5" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u58">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>point</w>
+          <w>un</w>
+          <w>point</w>
+          <w>un</w>
+          <w>point</w>
+          <w>un</w>
+          <w>point</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="216.067" end="221.241" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>désigne</tw><tw>de</tw><tw>l'index</tw><tw>sur</tw><tw>le</tw><tw>livre</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Masc</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>point</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Masc</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>point</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Masc</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>point</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Masc</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>point</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="DET"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="4" relation="DET"/>
+          <gra index="4" head="2" relation="NMOD"/>
+          <gra index="5" head="6" relation="DET"/>
+          <gra index="6" head="4" relation="NMOD"/>
+          <gra index="7" head="8" relation="DET"/>
+          <gra index="8" head="6" relation="NMOD"/>
+          <gra index="9" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u59">
+      <orthography>
+        <u>
+          <w>trois</w>
+          <w>points</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="221.241" end="221.999" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>num</c></pos><stem>trois</stem></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>point</stem><mk type="sfx">Masc</mk><mk type="sfx">Plur</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="NUMMOD"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u60">
+      <orthography>
+        <u>
+          <w>quatre</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="221.999" end="222.718" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>num</c></pos><stem>quatre</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u61">
+      <orthography>
+        <u>
+          <g><w>quatre</w><w>points</w><ga type="paralinguistics">chantonne</ga></g>
+          <e><action/><ga type="paralinguistics">bruit</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="222.718" end="225.865" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>num</c></pos><stem>quatre</stem></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>point</stem><mk type="sfx">Masc</mk><mk type="sfx">Plur</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="NUMMOD"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u62">
+      <orthography>
+        <u>
+          <w>à</w>
+          <w>plus</w>
+          <w>tard</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="225.865" end="230.924" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>tourne</tw><tw>la</tw><tw>page</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adp</c></pos><stem>à</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>plus</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>tard</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="3" relation="CASE"/>
+          <gra index="2" head="3" relation="ADVMOD"/>
+          <gra index="3" head="0" relation="ROOT"/>
+          <gra index="4" head="3" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u63">
+      <orthography>
+        <u>
+          <w>chat</w>
+          <w>qui</w>
+          <w>veut</w>
+          <w>dormir</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="230.924" end="235.248" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>noun</c></pos><stem>chat</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>qui</stem><mk type="sfx">Rel</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>vouloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>dormir</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|0|ROOT 2|3|NSUBJ 3|1|ACL-RELCL 4|3|XCOMP 5|1|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">3|1|ACL-RELCL does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u64">
+      <orthography>
+        <u>
+          <g><w>chat</w><w>qui</w><w>veut</w><w>dormir</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="235.248" end="238.394" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>noun</c></pos><stem>chat</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>qui</stem><mk type="sfx">Rel</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>vouloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>dormir</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|0|ROOT 2|3|NSUBJ 3|1|ACL-RELCL 4|3|XCOMP 5|1|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">3|1|ACL-RELCL does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u65">
+      <orthography>
+        <u>
+          <w>chat</w>
+          <w>qui</w>
+          <w>veut</w>
+          <w>dormir</w>
+          <w>et</w>
+          <w>i<shortening>l</shortening></w>
+          <w>veut</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="238.394" end="244.597" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>noun</c></pos><stem>chat</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>qui</stem><mk type="sfx">Rel</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>vouloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>dormir</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>cconj</c></pos><stem>et</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>vouloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|0|ROOT 2|3|NSUBJ 3|1|ACL-RELCL 4|3|XCOMP 5|7|CC 6|7|NSUBJ 7|1|CONJ 8|1|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">3|1|ACL-RELCL does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u66">
+      <orthography>
+        <u>
+          <g><w>i<shortening>l</shortening></w><w>ne</w><w>dormait</w><w>jamais</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="244.597" end="249.205" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>dormer</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>jamais</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="3" relation="NSUBJ"/>
+          <gra index="2" head="3" relation="ADVMOD"/>
+          <gra index="3" head="0" relation="ROOT"/>
+          <gra index="4" head="3" relation="ADVMOD"/>
+          <gra index="5" head="3" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u67">
+      <orthography>
+        <u>
+          <g><w>parce</w><w>que</w><w>il</w><w>ne</w><w>savait</w><w>pas</w><w>s'</w><w>endormir</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="249.205" end="253.982" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adv</c></pos><stem>parce</stem></mw></mor>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>ne</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>savoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>soi</stem><mk type="sfx">Prs</mk><mk type="sfx">reflx</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>endormir</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="5" relation="MARK"/>
+          <gra index="2" head="1" relation="FIXED"/>
+          <gra index="3" head="5" relation="NSUBJ"/>
+          <gra index="4" head="5" relation="ADVMOD"/>
+          <gra index="5" head="0" relation="ROOT"/>
+          <gra index="6" head="5" relation="ADVMOD"/>
+          <gra index="7" head="8" relation="OBJ"/>
+          <gra index="8" head="5" relation="XCOMP"/>
+          <gra index="9" head="5" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u68">
+      <orthography>
+        <u>
+          <g><w>il</w><w>savait</w><w>pas</w><w>s'</w><w>endormir</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="253.982" end="258.135" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>savoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>soi</stem><mk type="sfx">Prs</mk><mk type="sfx">reflx</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>endormir</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="NSUBJ"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="2" relation="ADVMOD"/>
+          <gra index="4" head="5" relation="OBJ"/>
+          <gra index="5" head="2" relation="XCOMP"/>
+          <gra index="6" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u69">
+      <orthography>
+        <u>
+          <g><w>i<shortening>l</shortening></w><w>savait</w><w>pas</w><w>s'</w><w>endormir</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="258.135" end="261.060" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>savoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>soi</stem><mk type="sfx">Prs</mk><mk type="sfx">reflx</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>endormir</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="NSUBJ"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="2" relation="ADVMOD"/>
+          <gra index="4" head="5" relation="OBJ"/>
+          <gra index="5" head="2" relation="XCOMP"/>
+          <gra index="6" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u70">
+      <orthography>
+        <u>
+          <g><w>il</w><w>savait</w><w>pas</w><w>s'</w><w>endormir</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="261.060" end="267.229" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>savoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Imp</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>soi</stem><mk type="sfx">Prs</mk><mk type="sfx">reflx</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>endormir</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="NSUBJ"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="2" relation="ADVMOD"/>
+          <gra index="4" head="5" relation="OBJ"/>
+          <gra index="5" head="2" relation="XCOMP"/>
+          <gra index="6" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u71">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">miaou</w>
+          <w formType="onomatopoeia">miaou</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="267.229" end="272.059" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>miaou</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>miaou</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u72">
+      <orthography>
+        <u>
+          <g><w untranscribed="unintelligible">xxx</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="272.059" end="278.591" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u73">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="278.591" end="279.884" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u74">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">éternue</ga></e>
+          <w>mais</w>
+          <w>tu</w>
+          <w>m'</w>
+          <w>as</w>
+          <w>pas</w>
+          <w>montré</w>
+          <w>maman</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="279.884" end="285.458" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>prend</tw><tw>une</tw><tw>petite</tw><tw>voix</tw><tw>comme</tw><tw>si</tw><tw>elle</tw><tw>parlait</tw><tw>à</tw><tw>la</tw><tw>place</tw><tw>du</tw><tw>chat</tw><tw>et</tw><tw>que</tw><tw>le</tw><tw>petit</tw><tw>chat</tw><tw>lui</tw><tw>parlait</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>cconj</c></pos><stem>mais</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>toi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S2</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>moi</stem><mk type="sfx">Prs</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>avoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S2</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>montrer</stem><mk type="sfx">Part</mk><mk type="sfx">Past</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>maman</stem><mk type="sfx">Fem</mk><mk type="sfx">Acc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|6|CC 2|6|NSUBJ 3|6|IOBJ 4|6|AUX-TENSE 5|6|ADVMOD 6|0|ROOT 7|6|OBJ 8|6|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">4|6|AUX-TENSE does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u75">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="285.458" end="294.927" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u76">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">bruit</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u77">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>place</tw><tw>la</tw><tw>tête</tw><tw>dans</tw><tw>le</tw><tw>trou</tw><tw>du</tw><tw>livre</tw><tw>et</tw><tw>regarde</tw><tw>devant</tw><tw>elle</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u78">
+      <orthography>
+        <u>
+          <w>trouve</w>
+          <w>tête</w>
+          <w>rigolote</w>
+          <w>avec</w>
+          <w>la</w>
+          <w>tête</w>
+          <w>de</w>
+          <w>la</w>
+          <w>vache</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="294.927" end="302.328" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>met</tw><tw>sa</tw><tw>tête</tw><tw>dans</tw><tw>le</tw><tw>trou</tw><tw>du</tw><tw>livre</tw><tw>et</tw><tw>va</tw><tw>se</tw><tw>montrer</tw><tw>à</tw><tw>MOT</tw><tw>et</tw><tw>FAT</tw><tw>(hors</tw><tw>champ</tw><tw>caméra)</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>verb</c></pos><stem>trouver</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>tête</stem><mk type="sfx">Fem</mk><mk type="sfx">Acc</mk></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>rigolot</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>avec</stem></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Fem</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>tête</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>de</stem></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Fem</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>vache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mt type="q"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|0|ROOT 2|1|OBJ 3|2|AMOD 4|6|CASE 5|6|DET 6|1|OBL-MOD 7|9|CASE 8|9|DET 9|6|NMOD 10|1|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">6|1|OBL-MOD does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u79">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w>oui</w>
+          <w>dis</w>
+          <w>donc</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="302.328" end="303.595" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>ah</stem></mw></mor>
+          <mor><mw><pos><c>intj</c></pos><stem>oui</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>dire</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S2</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>donc</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="3" relation="DISCOURSE"/>
+          <gra index="2" head="1" relation="FIXED"/>
+          <gra index="3" head="0" relation="ROOT"/>
+          <gra index="4" head="3" relation="ADVMOD"/>
+          <gra index="5" head="3" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u80">
+      <orthography>
+        <u>
+          <g><w>je</w><w>suis</w><w>une</w><w>vache</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="303.595" end="309.332" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>liaison</tw><tw>erronée</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>moi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Fem</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>vache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="4" relation="NSUBJ"/>
+          <gra index="2" head="4" relation="COP"/>
+          <gra index="3" head="4" relation="DET"/>
+          <gra index="4" head="0" relation="ROOT"/>
+          <gra index="5" head="4" relation="PUNCT"/>
+        </gras>
+      </userTier>
+      <userTier name="pho">
+        <tierData><tw>ʒə</tw><tw>sɥi</tw><tw>tyn</tw><tw>vaʃ</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u81">
+      <orthography>
+        <u>
+          <g><w>je</w><w>suis</w><w>une</w><w>vache</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>moi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Fem</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>vache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="4" relation="NSUBJ"/>
+          <gra index="2" head="4" relation="COP"/>
+          <gra index="3" head="4" relation="DET"/>
+          <gra index="4" head="0" relation="ROOT"/>
+          <gra index="5" head="4" relation="PUNCT"/>
+        </gras>
+      </userTier>
+      <userTier name="pho">
+        <tierData><tw>ʒə</tw><tw>sɥi</tw><tw>tyn</tw><tw>vaʃ</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="FAT" id="u82">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>suis</w>
+          <w>une</w>
+          <w>vache</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>FAT</tw><tw>reformule</tw><tw>pour</tw><tw>corriger</tw><tw>CHI</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>moi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Fem</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>vache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="4" relation="NSUBJ"/>
+          <gra index="2" head="4" relation="COP"/>
+          <gra index="3" head="4" relation="DET"/>
+          <gra index="4" head="0" relation="ROOT"/>
+          <gra index="5" head="4" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u83">
+      <orthography>
+        <u>
+          <g><w>je</w><w>suis</w><w>une</w><w>vache</w><w formType="onomatopoeia">meuh</w><w formType="onomatopoeia">meuh</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="309.332" end="316.531" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>liaison</tw><tw>erronée</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>moi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Fem</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>vache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>meuh</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>meuh</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="4" relation="NSUBJ"/>
+          <gra index="2" head="4" relation="COP"/>
+          <gra index="3" head="4" relation="DET"/>
+          <gra index="4" head="0" relation="ROOT"/>
+          <gra index="5" head="4" relation="DEP"/>
+          <gra index="6" head="4" relation="DEP"/>
+          <gra index="7" head="4" relation="PUNCT"/>
+        </gras>
+      </userTier>
+      <userTier name="pho">
+        <tierData><tw>ʒə</tw><tw>sɥi</tw><tw>tyn</tw><tw>vaʃ</tw><tw>mø</tw><tw>mø</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u84">
+      <orthography>
+        <u>
+          <g><w>je</w><w>suis</w><w>une</w><w>vache</w><w formType="onomatopoeia">meuh</w><w formType="onomatopoeia">meuh</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>moi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Fem</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>vache</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>meuh</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>meuh</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="4" relation="NSUBJ"/>
+          <gra index="2" head="4" relation="COP"/>
+          <gra index="3" head="4" relation="DET"/>
+          <gra index="4" head="0" relation="ROOT"/>
+          <gra index="5" head="4" relation="DEP"/>
+          <gra index="6" head="4" relation="DEP"/>
+          <gra index="7" head="4" relation="PUNCT"/>
+        </gras>
+      </userTier>
+      <userTier name="pho">
+        <tierData><tw>ʒə</tw><tw>sɥi</tw><tw>tyn</tw><tw>vaʃ</tw><tw>mø</tw><tw>mø</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="FAT" id="u85">
+      <orthography>
+        <u>
+          <w>tu</w>
+          <w>dois</w>
+          <w>pas</w>
+          <w>tirer</w>
+          <w>trop</w>
+          <w>fort</w>
+          <w>parce</w>
+          <w>que</w>
+          <w>tu</w>
+          <w>vas</w>
+          <w>abîmer</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>toi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S2</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>devoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S2</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>pas</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>tirer</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>trop</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>fort</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>parce</stem></mw></mor>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>toi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S2</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>aller</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S2</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>abîmer</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="NSUBJ"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="2" relation="ADVMOD"/>
+          <gra index="4" head="2" relation="XCOMP"/>
+          <gra index="5" head="6" relation="ADVMOD"/>
+          <gra index="6" head="4" relation="ADVMOD"/>
+          <gra index="7" head="10" relation="MARK"/>
+          <gra index="8" head="7" relation="FIXED"/>
+          <gra index="9" head="10" relation="NSUBJ"/>
+          <gra index="10" head="4" relation="ADVCL"/>
+          <gra index="11" head="10" relation="XCOMP"/>
+          <gra index="12" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u86">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="316.531" end="321.209" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u87">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">miaou</w>
+          <w formType="onomatopoeia">miaou</w>
+          <w formType="onomatopoeia">miaou</w>
+          <w formType="onomatopoeia">miaou</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="321.209" end="324.408" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>revient</tw><tw>dans</tw><tw>le</tw><tw>champ</tw><tw>de</tw><tw>la</tw><tw>caméra</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>miaou</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>miaou</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>miaou</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>miaou</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="DEP"/>
+          <gra index="4" head="1" relation="DEP"/>
+          <gra index="5" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u88">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">miaou</w>
+          <w formType="onomatopoeia">miaou</w>
+          <w formType="onomatopoeia">miaou</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="324.408" end="326.274" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>on</c></pos><stem>miaou</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>miaou</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>miaou</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="DEP"/>
+          <gra index="4" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u89">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w formType="onomatopoeia">miaou</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="326.274" end="328.407" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>retourne</tw><tw>vers</tw><tw>MOT</tw><tw>et</tw><tw>FAT</tw><tw>(hors</tw><tw>champ</tw><tw>caméra)</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>ah</stem></mw></mor>
+          <mor><mw><pos><c>on</c></pos><stem>miaou</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="DEP"/>
+          <gra index="3" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u90">
+      <orthography>
+        <u>
+          <w>j'</w>
+          <w>ai</w>
+          <w>l'</w>
+          <w>air</w>
+          <w>d'</w>
+          <w>être</w>
+          <w>rigolote</w>
+          <w>avec</w>
+          <w>le</w>
+          <w>chat</w>
+          <w>ou</w>
+          <w>toute</w>
+          <w>mignonne</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="328.407" end="332.803" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>moi</stem><mk type="sfx">Prs</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>avoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>air</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>de</stem></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>rigolot</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>avec</stem></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>chat</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>cconj</c></pos><stem>ou</stem></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>toute</stem></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>mignon</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mt type="q"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ-LVC 5|7|MARK 6|7|COP 7|4|XCOMP 8|10|CASE 9|10|DET 10|7|OBL-MOD 11|13|CC 12|13|ADVMOD 13|10|CONJ 14|2|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">4|2|OBJ-LVC does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u91">
+      <orthography>
+        <u>
+          <w>j'</w>
+          <w>ai</w>
+          <w>l'</w>
+          <w>air</w>
+          <w>d'</w>
+          <w>être</w>
+          <w>toute</w>
+          <w>mignonne</w>
+          <w>avec</w>
+          <w>le</w>
+          <w>chat</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="332.803" end="336.341" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>moi</stem><mk type="sfx">Prs</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>avoir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>air</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>de</stem></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>toute</stem></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>mignon</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>avec</stem></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>chat</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ-LVC 5|8|MARK 6|8|COP 7|8|ADVMOD 8|4|XCOMP 9|11|CASE 10|11|DET 11|8|OBL-MOD 12|2|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">4|2|OBJ-LVC does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u92">
+      <orthography>
+        <u>
+          <w>le</w>
+          <w>chat</w>
+          <w>je</w>
+          <w>suis</w>
+          <w>toute</w>
+          <w>mignonne</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="336.341" end="340.294" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Masc</mk><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>chat</stem><mk type="sfx">Masc</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>moi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>adv</c></pos><stem>toute</stem></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>mignon</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mt type="q"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="DET"/>
+          <gra index="2" head="6" relation="DISLOCATED"/>
+          <gra index="3" head="6" relation="NSUBJ"/>
+          <gra index="4" head="6" relation="COP"/>
+          <gra index="5" head="6" relation="ADVMOD"/>
+          <gra index="6" head="0" relation="ROOT"/>
+          <gra index="7" head="6" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u93">
+      <orthography>
+        <u>
+          <w>hein</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>hein</stem></mw></mor>
+          <mor><mt type="q"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u94">
+      <orthography>
+        <u>
+          <w>fini</w>
+          <w>celui</w>
+          <w>des</w>
+          <w>cochons</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="340.294" end="344.342" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>verb</c></pos><stem>finir</stem><mk type="sfx">Part</mk><mk type="sfx">Past</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>celui</stem><mk type="sfx">Dem</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>de</stem></mw><mor-post><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Plur</mk></mw></mor-post></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>cochon</stem><mk type="sfx">Masc</mk><mk type="sfx">Plur</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="OBJ"/>
+          <gra index="3" head="5" relation="CASE"/>
+          <gra index="4" head="5" relation="DET"/>
+          <gra index="5" head="2" relation="NMOD"/>
+          <gra index="6" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u95">
+      <orthography>
+        <u>
+          <w>ça</w>
+          <w>va</w>
+          <w>être</w>
+          <w>celui</w>
+          <w>des</w>
+          <w>dinosaures</w>
+          <e><action/><ga type="paralinguistics">bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="344.342" end="350.426" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>vient</tw><tw>en</tw><tw>courant</tw><tw>déposer</tw><tw>son</tw><tw>livre</tw><tw>sur</tw><tw>les</tw><tw>animaux</tw><tw>de</tw><tw>la</tw><tw>ferme</tw><tw>et</tw><tw>prend</tw><tw>un</tw><tw>livre</tw><tw>de</tw><tw>dinosaures</tw><tw>(même</tw><tw>principe</tw><tw>que</tw><tw>le</tw><tw>premier</tw><tw>livre)</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>pron</c></pos><stem>ça</stem><mk type="sfx">Dem</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>aller</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>aux</c></pos><stem>être</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>celui</stem><mk type="sfx">Dem</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>de</stem></mw><mor-post><mw><pos><c>det</c></pos><stem>le</stem><mk type="sfx">Def</mk><mk type="sfx">Art</mk><mk type="sfx">Plur</mk></mw></mor-post></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>dinosaure</stem><mk type="sfx">Masc</mk><mk type="sfx">Plur</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="NSUBJ"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="4" relation="COP"/>
+          <gra index="4" head="2" relation="XCOMP"/>
+          <gra index="5" head="7" relation="CASE"/>
+          <gra index="6" head="7" relation="DET"/>
+          <gra index="7" head="4" relation="NMOD"/>
+          <gra index="8" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u96">
+      <orthography>
+        <u>
+          <w>avec</w>
+          <w>moi</w>
+          <w>maman</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="350.426" end="354.483" unit="s"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>adp</c></pos><stem>avec</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>moi</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>maman</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="2" relation="CASE"/>
+          <gra index="2" head="0" relation="ROOT"/>
+          <gra index="3" head="2" relation="NMOD"/>
+          <gra index="4" head="2" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u97">
+      <orthography>
+        <u>
+          <w>c'est</w>
+          <w>pour</w>
+          <w>ça</w>
+          <w>qu'</w>
+          <w>il</w>
+          <w>faut</w>
+          <w>passer</w>
+          <w>par</w>
+          <w>une</w>
+          <w>association</w>
+          <w>officielle</w>
+          <w>qui</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>ou</w>
+          <w>va</w>
+          <w>temporiser</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="354.483" end="366.437" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>MOT</tw><tw>parle</tw><tw>avec</tw><tw>FAT,</tw><tw>sujet</tw><tw>tout</tw><tw>à</tw><tw>fait</tw><tw>extérieur</tw><tw>à</tw><tw>CHI,</tw><tw>probablement</tw><tw>en</tw><tw>lien</tw><tw>avec</tw><tw>le</tw><tw>journal</tw><tw>télévisé</tw></tierData>
+      </userTier>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>aux</c></pos><stem>caire</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>pour</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>ça</stem><mk type="sfx">Dem</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>sconj</c></pos><stem>que</stem></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>lui</stem><mk type="sfx">Prs</mk><mk type="sfx">Nom</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>falloir</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>passer</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mw><pos><c>adp</c></pos><stem>par</stem></mw></mor>
+          <mor><mw><pos><c>det</c></pos><stem>un</stem><mk type="sfx">Fem</mk><mk type="sfx">Ind</mk><mk type="sfx">Art</mk><mk type="sfx">Sing</mk></mw></mor>
+          <mor><mw><pos><c>noun</c></pos><stem>association</stem><mk type="sfx">Fem</mk></mw></mor>
+          <mor><mw><pos><c>adj</c></pos><stem>officiel</stem><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>pron</c></pos><stem>qui</stem><mk type="sfx">Rel</mk><mk type="sfx">Nom</mk><mk type="sfx">S1</mk></mw></mor>
+          <mor><mw><pos><c>cconj</c></pos><stem>ou</stem></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>aller</stem><mk type="sfx">Fin</mk><mk type="sfx">Ind</mk><mk type="sfx">Pres</mk><mk type="sfx">S3</mk></mw></mor>
+          <mor><mw><pos><c>verb</c></pos><stem>temporiser</stem><mk type="sfx">Inf</mk><mk type="sfx">S</mk></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <unparsed>
+          <unparsedValue>1|3|COP 2|3|CASE 3|0|ROOT 4|6|MARK 5|6|EXPL-SUBJ 6|3|ADVCL-CLEFT 7|6|CCOMP 8|10|CASE 9|10|DET 10|7|OBL-ARG 11|10|AMOD 12|14|NSUBJ 13|14|CC 14|10|ACL-RELCL 15|14|XCOMP 16|3|PUNCT</unparsedValue>
+          <parseError charPositionInLine="0">5|6|EXPL-SUBJ does not match pattern (\d+)\|(\d+)\|(\w+)</parseError>
+        </unparsed>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u98">
+      <orthography>
+        <u>
+          <linker type="lazy overlap mark"/>
+          <w>ouh</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="mor">
+        <mors>
+          <mor><mw><pos><c>intj</c></pos><stem>ouh</stem></mw></mor>
+          <mor><mt type="p"/></mor>
+        </mors>
+      </userTier>
+      <userTier name="gra">
+        <gras>
+          <gra index="1" head="0" relation="ROOT"/>
+          <gra index="2" head="1" relation="PUNCT"/>
+        </gras>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u99">
+      <orthography>
+        <u>
+          <e><action/></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="366.437" end="374.230" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>MOT</tw><tw>arrête</tw><tw>la</tw><tw>caméra</tw></tierData>
+      </userTier>
+    </r>
+  </transcript>
+</session>

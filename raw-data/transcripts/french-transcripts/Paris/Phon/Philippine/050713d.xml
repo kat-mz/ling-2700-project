@@ -1,0 +1,4391 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>2015-10-11</date>
+  <languages>fra</languages>
+  <mediaLocation>050713d</mediaLocation>
+  <metadata>
+    <md key="PID">11312/a-00064896-1</md>
+    <md key="CHATCorpus">Paris</md>
+    <md key="Mediatypes">video</md>
+  </metadata>
+  <participants>
+    <participant id="MOT">
+      <role>Mother</role>
+    </participant>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <sex>female</sex>
+      <birthday>2010-02-28</birthday>
+      <age>P5Y7M13D</age>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+    <td tierName="Situation" type="default" excludeFromAlignment="true"/>
+    <td tierName="Actions" type="default" excludeFromAlignment="true"/>
+    <td tierName="mon" type="default" excludeFromAlignment="true"/>
+    <td tierName="pho" type="default" excludeFromAlignment="true"/>
+    <td tierName="int" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Situation" visible="true" locked="false" font="default"/>
+    <tierView tierName="Actions" visible="true" locked="false" font="default"/>
+    <tierView tierName="mon" visible="true" locked="false" font="default"/>
+    <tierView tierName="pho" visible="true" locked="false" font="default"/>
+    <tierView tierName="int" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <transcript>
+    <comment type="Location">
+      <tierData><tw>CHI's</tw><tw>home</tw></tierData>
+    </comment>
+    <comment type="Generic">
+      <tierData><tw>Coder</tw><tw>-</tw><tw>Françoise</tw><tw>Bourdoux</tw><tw>(November</tw><tw>2015)</tw></tierData>
+    </comment>
+    <comment type="Situation">
+      <tierData><tw>CHI</tw><tw>joue</tw><tw>seule</tw><tw>dans</tw><tw>la</tw><tw>salle</tw><tw>de</tw><tw>jeux,</tw><tw>filmée</tw><tw>à</tw><tw>son</tw><tw>insu</tw></tierData>
+    </comment>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="MOT" id="u0">
+      <orthography>
+        <u>
+          <w>onze</w>
+          <w>octobre</w>
+          <w>deux</w>
+          <w>mille</w>
+          <w>quinze</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.000" end="5.921" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u1">
+      <orthography>
+        <u>
+          <w>Philippine</w>
+          <w>est</w>
+          <w>toute</w>
+          <w>seule</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u2">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="5.921" end="19.508" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>MOT</tw><tw>enclenche</tw><tw>par</tw><tw>mégarde</tw><tw>un</tw><tw>réglage</tw><tw>sur</tw><tw>la</tw><tw>caméra</tw><tw>qui</tw><tw>modifie</tw><tw>la</tw><tw>couleur</tw><tw>de</tw><tw>l'image</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u3">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>vais</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>ouvrir</w>
+          <w>le</w>
+          <w>rideau</w>
+          <w>parce</w>
+          <w>que</w>
+          <w>finalement</w>
+          <w>y</w>
+          <w>a</w>
+          <w>pas</w>
+          <w>de</w>
+          <w>soleil</w>
+          <w>aujourd'hui</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u4">
+      <orthography>
+        <u>
+          <w>hein</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="19.508" end="24.588" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u5">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>oui</w>
+          <w>mais</w>
+          <w>parce</w>
+          <w>que</w>
+          <w>vous</w>
+          <w>avez</w>
+          <w>pas</w>
+          <w>regardé</w>
+          <w>au</w>
+          <w>moment</w>
+          <w>où</w>
+          <w>y</w>
+          <w>avait</w>
+          <w>quelque</w>
+          <w>chose</w>
+          <w>d'</w>
+          <w>autre</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Situation">
+        <tierData><tw>MOT</tw><tw>pose</tw><tw>la</tw><tw>caméra</tw><tw>et</tw><tw>ouvre</tw><tw>le</tw><tw>rideau</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u6">
+      <orthography>
+        <u>
+          <w>avant</w>
+          <w>le</w>
+          <w>soleil</w>
+          <w>où</w>
+          <w>l'</w>
+          <w>allait</w>
+          <w>faire</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="24.588" end="28.852" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u7">
+      <orthography>
+        <u>
+          <linker type="lazy overlap mark"/>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u8">
+      <orthography>
+        <u>
+          <w>avant</w>
+          <w>le</w>
+          <w>soleil</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="28.852" end="30.688" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u9">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>avait</w>
+          <w>quelque</w>
+          <w>chose</w>
+          <w>mais</w>
+          <w>vous</w>
+          <w>avez</w>
+          <w>pas</w>
+          <w>vu</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="30.688" end="33.880" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u10">
+      <orthography>
+        <u>
+          <w>regarde</w>
+          <w>je</w>
+          <w>suis</w>
+          <w>en</w>
+          <w>train</w>
+          <w>d<shortening>e</shortening></w>
+          <w>faire</w>
+          <w>une</w>
+          <w>nouvelle</w>
+          <w>tour</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="33.880" end="39.690" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>MOT</tw><tw>modifie</tw><tw>le</tw><tw>réglage</tw><tw>de</tw><tw>l'image</tw><tw>de</tw><tw>la</tw><tw>caméra</tw><tw>et</tw><tw>les</tw><tw>couleurs</tw><tw>redeviennent</tw><tw>normales</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u11">
+      <orthography>
+        <u>
+          <w>oui</w>
+          <w>j<shortening>e</shortening></w>
+          <w>vais</w>
+          <w>regarder</w>
+          <w>ça</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="39.690" end="46.122" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u12">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>assise</tw><tw>par</tw><tw>terre</tw><tw>fait</tw><tw>une</tw><tw>construction</tw><tw>en</tw><tw>blocs</tw><tw>lego</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u13">
+      <orthography>
+        <u>
+          <w>wah</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="46.122" end="47.372" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u14">
+      <orthography>
+        <u>
+          <w>que</w>
+          <w>tu</w>
+          <w>construis</w>
+          <w>toute</w>
+          <w>seule</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="47.372" end="49.622" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u15">
+      <orthography>
+        <u>
+          <w>hum</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="49.622" end="51.179" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u16">
+      <orthography>
+        <u>
+          <w>super</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u17">
+      <orthography>
+        <u>
+          <g><w>trois</w><w>blocs</w><w>sur</w><k type="retracing"/></g>
+          <w>trois</w>
+          <w>blocs</w>
+          <w>sur</w>
+          <w>deux</w>
+          <w>blocs</w>
+          <w>c'est</w>
+          <w>un</w>
+          <w>peu</w>
+          <w>dur</w>
+          <w>de</w>
+          <w>mettre</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="51.179" end="56.837" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u18">
+      <orthography>
+        <u>
+          <w>d'accord</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u19">
+      <orthography>
+        <u>
+          <g><w>je</w><k type="retracing"/></g>
+          <w>je</w>
+          <w>vais</w>
+          <w>te</w>
+          <t type="self interruption"/>
+        </u>
+      </orthography>
+      <segment start="56.837" end="61.334" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u20">
+      <orthography>
+        <u>
+          <w>oh</w>
+          <w>dis</w>
+          <w>c'est</w>
+          <w>quoi</w>
+          <w>ce</w>
+          <w>morceau</w>
+          <w>d<shortening>e</shortening></w>
+          <w>carotte</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u21">
+      <orthography>
+        <u>
+          <w>j<shortening>e</shortening></w>
+          <w>vais</w>
+          <w>terminer</w>
+          <w>mon</w>
+          <w>bouillon</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="61.334" end="64.273" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u22">
+      <orthography>
+        <u>
+          <w>d'accord</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u23">
+      <orthography>
+        <u>
+          <w>à</w>
+          <w>tout</w>
+          <w>à</w>
+          <w>l'</w>
+          <w>heure</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="64.273" end="67.079" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u24">
+      <orthography>
+        <u>
+          <w>amuse</w>
+          <w>toi</w>
+          <w>bien</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u25">
+      <orthography>
+        <u>
+          <linker type="lazy overlap mark"/>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="mon">
+        <tierData><tw>ma</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u26">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="67.079" end="71.818" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>mange</tw><tw>sa</tw><tw>carotte</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u27">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="71.818" end="190.789" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>très</tw><tw>long</tw><tw>passage,</tw><tw>CHI</tw><tw>muse</tw><tw>en</tw><tw>mangeant</tw><tw>d'abord</tw><tw>sa</tw><tw>carotte</tw><tw>et</tw><tw>tout</tw><tw>en</tw><tw>faisant</tw><tw>une</tw><tw>construction</tw><tw>lego</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u28">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">renifle</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="190.789" end="193.345" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u29">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="193.345" end="201.130" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u30">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">renifle</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="201.130" end="206.042" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u31">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <e><action/><ga type="paralinguistics">renifle</ga></e>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="206.042" end="249.004" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u32">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">se racle la gorge</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="249.004" end="250.611" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u33">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">renifle</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="250.611" end="252.989" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u34">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <e><action/><ga type="paralinguistics">renifle</ga></e>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="252.989" end="282.204" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u35">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="282.204" end="337.452" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>se</tw><tw>couche</tw><tw>à</tw><tw>plat</tw><tw>ventre</tw><tw>pour</tw><tw>regarder</tw><tw>sa</tw><tw>construction</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u36">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="337.452" end="342.454" unit="s"/>
+      <userTier name="pho">
+        <tierData><tw>aː</tw><tw>m</tw><tw>m</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u37">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="342.454" end="346.576" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u38">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <e><action/><ga type="paralinguistics">chantonne</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="346.576" end="357.123" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u39">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="357.123" end="400.031" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u40">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="400.031" end="409.089" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u41">
+      <orthography>
+        <u>
+          <g><w untranscribed="unintelligible">xxx</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="409.089" end="413.035" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u42">
+      <orthography>
+        <u>
+          <g><w untranscribed="unintelligible">xxx</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="413.035" end="416.360" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u43">
+      <orthography>
+        <u>
+          <w>Catherine</w>
+          <w>je</w>
+          <w>dois</w>
+          <w>partir</w>
+          <w>Catherine</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="416.360" end="420.717" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>fait</tw><tw>parler</tw><tw>un</tw><tw>roi</tw><tw>et</tw><tw>change</tw><tw>sa</tw><tw>voix</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u44">
+      <orthography>
+        <u>
+          <w>tant</w>
+          <w>pis</w>
+          <w>je</w>
+          <w>te</w>
+          <w>retrouverai</w>
+          <w>un</w>
+          <w>autre</w>
+          <w>jour</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="420.717" end="425.262" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u45">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>Catherine</w>
+          <w>on</w>
+          <w>se</w>
+          <w>verra</w>
+          <w>plus</w>
+          <w>un</w>
+          <w>autre</w>
+          <w>jour</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="425.262" end="432.943" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u46">
+      <orthography>
+        <u>
+          <w>oh</w>
+          <w>j'</w>
+          <w>attendrai</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>Catherine</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="432.943" end="440.691" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u47">
+      <orthography>
+        <u>
+          <w>comment</w>
+          <w>quand</w>
+          <w>je</w>
+          <w>l'</w>
+          <w>appelais</w>
+          <w>elle</w>
+          <w>était</w>
+          <w>pas</w>
+          <w>là</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u48">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="440.691" end="446.702" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u49">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="446.702" end="454.558" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>fait</tw><tw>se</tw><tw>déplacer</tw><tw>le</tw><tw>personnage</tw><tw>du</tw><tw>roi</tw><tw>dans</tw><tw>la</tw><tw>pièce</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u50">
+      <orthography>
+        <u>
+          <w>i<shortening>l</shortening></w>
+          <w>m<shortening>e</shortening></w>
+          <w>semble</w>
+          <w>que</w>
+          <w>je</w>
+          <w>suis</w>
+          <w>tombé</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="454.558" end="457.961" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u51">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>a</w>
+          <w>quelqu'un</w>
+          <w>sur</w>
+          <w>toi</w>
+          <w>ou</w>
+          <w>quoi</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="457.961" end="463.506" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u52">
+      <orthography>
+        <u>
+          <w>wahaha</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u53">
+      <orthography>
+        <u>
+          <w>qu'</w>
+          <w>est</w>
+          <w>ce</w>
+          <w>que</w>
+          <w>tu</w>
+          <w>fais</w>
+          <w>ici</w>
+          <w>euh</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="463.506" end="466.571" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u54">
+      <orthography>
+        <u>
+          <w>tu</w>
+          <w>es</w>
+          <w>qui</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="466.571" end="470.625" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u55">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>suis</w>
+          <w>monsieur_Bruno</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>fait</tw><tw>parler</tw><tw>les</tw><tw>personnages</tw><tw>alternativement;</tw><tw>Monsieur</tw><tw>Bruno</tw><tw>est</tw><tw>un</tw><tw>instituteur</tw><tw>qui</tw><tw>a</tw><tw>effectué</tw><tw>un</tw><tw>remplacement</tw><tw>dans</tw><tw>l'école</tw><tw>primaire</tw><tw>des</tw><tw>enfants</tw><tw>il</tw><tw>y</tw><tw>a</tw><tw>un</tw><tw>certain</tw><tw>temps</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u56">
+      <orthography>
+        <u>
+          <w>vous</w>
+          <w>serez</w>
+          <w>un</w>
+          <w>monsieur</w>
+          <w>d'</w>
+          <w>une</w>
+          <w>autre</w>
+          <w>école</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="470.625" end="476.192" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u57">
+      <orthography>
+        <u>
+          <w>vous</w>
+          <w>serez</w>
+          <w>professeur</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="476.192" end="484.143" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u58">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>suis</w>
+          <w>le</w>
+          <w>professeur</w>
+          <w>de</w>
+          <w>tout</w>
+          <w>le</w>
+          <w>monde</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u59">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>vous</w>
+          <w>n'</w>
+          <w>aurez</w>
+          <w>pas</w>
+          <w>vu</w>
+          <w>ma</w>
+          <w>femme</w>
+          <w>Catherine</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>dit</tw><tw>"vous</tw><tw>n'</tw><tw>aurez"</tw><tw>au</tw><tw>lieu</tw><tw>de</tw><tw>"vous</tw><tw>n'</tw><tw>auriez"</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u60">
+      <orthography>
+        <u>
+          <linker type="self completion"/>
+          <w>qui</w>
+          <w>est</w>
+          <w>bleu</w>
+          <w>avec</w>
+          <w>un</w>
+          <w>chapeau</w>
+          <w>bizarre</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="484.143" end="489.085" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u61">
+      <orthography>
+        <u>
+          <w>une</w>
+          <w>robe</w>
+          <w>bleue</w>
+          <w>avec</w>
+          <w>des</w>
+          <w>fleurs</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="489.085" end="491.995" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u62">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="491.995" end="494.021" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u63">
+      <orthography>
+        <u>
+          <w>euh</w>
+          <w>non</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="494.021" end="497.883" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u64">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>pas</w>
+          <w>du</w>
+          <w>tout</w>
+          <w>je</w>
+          <w>vais</w>
+          <w>quelque</w>
+          <w>part</w>
+          <w>de</w>
+          <w>spécial</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="497.883" end="504.429" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u65">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>je</w>
+          <w>trouve</w>
+          <w>pas</w>
+          <pause symbolic-length="simple"/>
+          <w>quoi</w>
+          <w>j<shortening>e</shortening></w>
+          <w>pourrais</w>
+          <w>faire</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="504.429" end="510.330" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u66">
+      <orthography>
+        <u>
+          <w>pour</w>
+          <w>euh</w>
+          <w>notre</w>
+          <w>fameux</w>
+          <w>anniversaire</w>
+          <g><w>de</w><k type="retracing"/></g>
+          <w>de</w>
+          <g><w>dans</w><w>un</w><w>animal</w><k type="retracing with correction"/></g>
+          <w>de</w>
+          <w>mon</w>
+          <w>animal</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="510.330" end="524.631" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u67">
+      <orthography>
+        <u>
+          <w>de</w>
+          <w>ma</w>
+          <w>maman</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="524.631" end="527.629" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u68">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petit bruit</ga></e>
+          <w>et</w>
+          <w>alors</w>
+          <t type="trail off"/>
+        </u>
+      </orthography>
+      <segment start="527.629" end="532.890" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u69">
+      <orthography>
+        <u>
+          <w>les</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="532.890" end="540.679" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u70">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petit bruit</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="540.679" end="546.884" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>pose</tw><tw>les</tw><tw>personnages</tw><tw>puis</tw><tw>se</tw><tw>précipite</tw><tw>vers</tw><tw>la</tw><tw>porte</tw><tw>en</tw><tw>tenant</tw><tw>son</tw><tw>legging</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u71">
+      <orthography>
+        <u>
+          <e><action/></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="546.884" end="647.950" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>quitte</tw><tw>la</tw><tw>pièce</tw><tw>pour</tw><tw>aller</tw><tw>aux</tw><tw>toilettes</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u72">
+      <orthography>
+        <u>
+          <e><action/></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="647.950" end="657.981" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>revient</tw><tw>dans</tw><tw>la</tw><tw>pièce</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u73">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="657.981" end="665.512" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u74">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w>là</w>
+          <w>j<shortening>e</shortening></w>
+          <w>veux</w>
+          <w>bien</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>reprend</tw><tw>son</tw><tw>jeu</tw><tw>avec</tw><tw>les</tw><tw>personnages</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u75">
+      <orthography>
+        <u>
+          <e><action/></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="665.512" end="684.591" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u76">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">renifle</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="684.591" end="690.031" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u77">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>anniversaire</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="690.031" end="713.134" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u78">
+      <orthography>
+        <u>
+          <g><g><w>bien</w><w>sûr</w><k type="retracing"/></g><g><w>bien</w><w>sûr</w><k type="retracing"/></g><w>bien</w><w>sûr</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u79">
+      <orthography>
+        <u>
+          <g><g><w>bien</w><w>sûr</w><k type="retracing"/></g><w>bien</w><w>sûr</w><w>bien</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="713.134" end="720.891" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u80">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u81">
+      <orthography>
+        <u>
+          <g><w>voilà</w><w>pourquoi</w><w>je</w><w>te</w><w>demande</w><w untranscribed="unintelligible">xxx</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="720.891" end="729.627" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u82">
+      <orthography>
+        <u>
+          <e><action/></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="729.627" end="740.642" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u83">
+      <orthography>
+        <u>
+          <g><w>je</w><w>suis</w><w>là</w><w>de</w><w>je</w><w>suis</w><w>là</w><w>mais</w><w>je</w><w>suis</w><w>là</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="740.642" end="751.449" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u84">
+      <orthography>
+        <u>
+          <g><w>tu</w><w>ne</w><w>saurai</w><w>pas</w><w>dire</w><w>où</w><w>se</w><w>trouve</w><w>ta</w><w>p<shortening>e</shortening>tite</w><w>Catherine</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="751.449" end="759.419" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u85">
+      <orthography>
+        <u>
+          <g><w>et</w><w>je</w><w>n<shortening>e</shortening></w><w>saurai</w><w>pas</w><w>trouver</w><w>ta</w><w untranscribed="unintelligible">xxx</w><w>Catherine</w><w>avec</w><w>les</w><w>belles</w><w>sabots</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="759.419" end="769.342" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u86">
+      <orthography>
+        <u>
+          <g><w>plein</w><w>de</w><w untranscribed="unintelligible">xxx</w><w>ça</w><w>ne</w><w>sert</w><w>à</w><w>rien</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="769.342" end="774.560" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u87">
+      <orthography>
+        <u>
+          <g><w>ma</w><w>belle</w><w>cape</w><w>ton</w><w>beau</w><w>collier</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="774.560" end="777.440" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u88">
+      <orthography>
+        <u>
+          <g><w>ta</w><w>belle</w><w>couronne</w><w>ta</w><w>belle</w><w>perle</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="777.440" end="780.491" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u89">
+      <orthography>
+        <u>
+          <g><w>ton</w><w>beau</w><w>épée</w><w>ton</w><w>beau</w><w>habit</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="780.491" end="784.037" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u90">
+      <orthography>
+        <u>
+          <g><w>ta</w><w>charmante</w><w>fille</w><w>je</w><w>n<shortening>e</shortening></w><w>sais</w><w>pas</w><w>où</w><w>elle</w><w>est</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="784.037" end="789.337" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u91">
+      <orthography>
+        <u>
+          <g><w>ta</w><w>charmante</w><w>amoureuse</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="789.337" end="792.585" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u92">
+      <orthography>
+        <u>
+          <g><w>c'est</w><w>très</w><w>dommage</w><w>pour</w><w>toi</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="792.585" end="795.000" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u93">
+      <orthography>
+        <u>
+          <g><w>ha</w><w>ha</w><w>mais</w><w>je</w><w>ne</w><w>sais</w><w>pas</w><w>où</w><w>elle</w><w>est</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="795.000" end="800.275" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u94">
+      <orthography>
+        <u>
+          <g><w>je</w><w>ne</w><w>sais</w><w>pas</w><w>où</w><w>elle</w><w>est</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="800.275" end="803.847" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u95">
+      <orthography>
+        <u>
+          <g><w>c'est</w><w>vraiment</w><w>très</w><w>dommage</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="803.847" end="806.606" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u96">
+      <orthography>
+        <u>
+          <g><w>c'est</w><w>vraiment</w><w>très</w><w>dommage</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="806.606" end="808.936" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u97">
+      <orthography>
+        <u>
+          <g><w>mais</w><w>je</w><w>re</w><w>avoue</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="808.936" end="812.601" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u98">
+      <orthography>
+        <u>
+          <g><w>ue</w><w>e</w><w>rouve</w><w>as</w><w>ta</w><w untranscribed="unintelligible-with-pho">yyy</w><w>atherine</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="812.601" end="819.597" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>semble</tw><tw>faire</tw><tw>un</tw><tw>amalgame</tw><tw>des</tw><tw>mots</tw><tw>"fils"</tw><tw>et</tw><tw>"fille"</tw></tierData>
+      </userTier>
+      <userTier name="pho">
+        <tierData><tw>ta</tw><tw>fisə</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u99">
+      <orthography>
+        <u>
+          <g><w>je</w><w>ne</w><w>la</w><w>trouverai</w><w>jamais</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="819.597" end="824.103" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u100">
+      <orthography>
+        <u>
+          <g><w>parce</w><w>que</w><w>je</w><w>ne</w><w>sais</w><w>pas</w><w>où</w><w>elle</w><w>est</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="824.103" end="827.545" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u101">
+      <orthography>
+        <u>
+          <g><w>si</w><w>je</w><w>suis</w><w>obligée</w><w>de</w><w>vous</w><w>le</w><w>dire</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="827.545" end="831.863" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u102">
+      <orthography>
+        <u>
+          <g><w>je</w><w>ne</w><w>sais</w><w>pas</w><w>où</w><w>elle</w><w>est</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="831.863" end="834.798" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u103">
+      <orthography>
+        <u>
+          <g><w>en</w><w>tout</w><w>cas</w><w>donnez</w><w>m'</w><w>en</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="834.798" end="839.158" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u104">
+      <orthography>
+        <u>
+          <g><w>tu</w><w>pourrais</w><w>demander</w><w>à</w><w>un</w><w>géant</w><w>si</w><w>il</w><w>a</w><w>mangé</w><w>une</w><w>fille</w><w>avec</w><w>une</w><w>robe</w><w>bleue</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="839.158" end="845.978" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u105">
+      <orthography>
+        <u>
+          <g><w>et</w><w>comme</w><w>ça</w><g><w>elle</w><k type="retracing with correction"/></g><w>si</w><w>il</w><w>a</w><w>demandé</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="845.978" end="849.900" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u106">
+      <orthography>
+        <u>
+          <g><w>si</w><w>i<shortening>l</shortening></w><w>s'</w><w>appelle</w><w>Catherine</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="849.900" end="851.902" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u107">
+      <orthography>
+        <u>
+          <g><w>ça</w><w>veut</w><w>dire</w><w>qu'il</w><w>est</w><w>dans</w><w>son</w><w>ventre</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="851.902" end="859.775" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u108">
+      <orthography>
+        <u>
+          <g><w>si</w><w>c'est</w><w>une</w><w>fille</w><w>qui</w><w>a</w><w>la</w><w>même</w><w>voix</w><w>que</w><w>moi</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="859.775" end="868.438" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u109">
+      <orthography>
+        <u>
+          <g><w>y</w><w>en</w><w>a</w><w>qui</w><w>ont</w><w>des</w><w>mêmes</w><w>voix</w><w>que</w><w>moi</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u110">
+      <orthography>
+        <u>
+          <g><w>mais</w><w>peut</w><w>être</w><w>que</w><w>ce</w><w>sera</w><w>la</w><w>même</w><w>voix</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="868.438" end="873.098" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u111">
+      <orthography>
+        <u>
+          <g><w untranscribed="unintelligible">xxx</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="873.098" end="878.439" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u112">
+      <orthography>
+        <u>
+          <w>tes</w>
+          <w>beaux</w>
+          <w>talons</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="878.439" end="883.887" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u113">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w>j'</w>
+          <w>aimerais</w>
+          <w>bien</w>
+          <w>être</w>
+          <w>amoureux</w>
+          <w>de</w>
+          <w>toi</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u114">
+      <orthography>
+        <u>
+          <w>oui</w>
+          <w>je</w>
+          <w>sais</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="883.887" end="887.198" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u115">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>je</w>
+          <w>n<shortening>e</shortening></w>
+          <w>peux</w>
+          <w>pas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="887.198" end="891.962" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u116">
+      <orthography>
+        <u>
+          <w>j'</w>
+          <w>ai</w>
+          <w>déjà</w>
+          <w>une</w>
+          <w>femme</w>
+          <w>Catherine</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="891.962" end="895.112" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u117">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>n'</w>
+          <w>aurais</w>
+          <w>pas</w>
+          <w>envie</w>
+          <w>mais</w>
+          <w>par</w>
+          <w>contre</w>
+          <w>tu</w>
+          <w>peux</w>
+          <w>être</w>
+          <w>mon</w>
+          <w>enfant</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="895.112" end="898.965" unit="s"/>
+      <userTier name="int">
+        <tierData><tw>envie/3/</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u118">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>ma</w>
+          <w>mère</w>
+          <w>va</w>
+          <w>être</w>
+          <w>triste</w>
+          <w>si</w>
+          <w>je</w>
+          <w>n<shortening>e</shortening></w>
+          <w>reviens</w>
+          <w>pas</w>
+          <w>et</w>
+          <w>je</w>
+          <w>suis</w>
+          <w>chez</w>
+          <w>ma</w>
+          <w>marraine</w>
+          <w>aujourd'hui</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="898.965" end="903.336" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u119">
+      <orthography>
+        <u>
+          <w>ma</w>
+          <w>merveilleuse</w>
+          <w>marraine</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="903.336" end="907.248" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u120">
+      <orthography>
+        <u>
+          <w>oui</w>
+          <w>oui</w>
+          <w>oui</w>
+          <w>oui</w>
+          <w>bien</w>
+          <w>sûr</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="907.248" end="911.296" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u121">
+      <orthography>
+        <u>
+          <w>elle</w>
+          <w>ne</w>
+          <w>sait</w>
+          <w>pas</w>
+          <w>trop</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="911.296" end="915.351" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u122">
+      <orthography>
+        <u>
+          <w>où</w>
+          <w>elle</w>
+          <w>est</w>
+          <w>ma</w>
+          <w>marraine</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="915.351" end="919.174" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u123">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>l'</w>
+          <w>ai</w>
+          <w>perdue</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="919.174" end="923.157" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u124">
+      <orthography>
+        <u>
+          <w>elle</w>
+          <w>a</w>
+          <w>disparu</w>
+          <w>et</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="923.157" end="928.821" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u125">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="928.821" end="932.774" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u126">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>j'</w>
+          <w>avais</w>
+          <w>dit</w>
+          <w>que</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="932.774" end="936.770" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u127">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <g><w>comme</w><w>ça</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="936.770" end="944.618" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u128">
+      <orthography>
+        <u>
+          <w>woh</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="944.618" end="947.911" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u129">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="947.911" end="962.251" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u130">
+      <orthography>
+        <u>
+          <w>yoh</w>
+          <w>pouh</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="962.251" end="964.481" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u131">
+      <orthography>
+        <u>
+          <w>yoh</w>
+          <w>pouh</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="964.481" end="968.137" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u132">
+      <orthography>
+        <u>
+          <w>yah</w>
+          <w>pouh</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="968.137" end="970.965" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u133">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w>pouh</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="970.965" end="973.426" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u134">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="973.426" end="978.316" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u135">
+      <orthography>
+        <u>
+          <w>yah</w>
+          <w>yah</w>
+          <w>yah</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="978.316" end="981.908" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u136">
+      <orthography>
+        <u>
+          <e><action/></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="981.908" end="986.244" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u137">
+      <orthography>
+        <u>
+          <e><action/></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="986.244" end="995.175" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>fait</tw><tw>rouler</tw><tw>une</tw><tw>voiture</tw><tw>à</tw><tw>remonter</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u138">
+      <orthography>
+        <u>
+          <w>han</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="995.175" end="1002.112" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>va</tw><tw>rechercher</tw><tw>précipitamment</tw><tw>la</tw><tw>voiture</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u139">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1002.112" end="1008.619" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u140">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1008.619" end="1012.591" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u141">
+      <orthography>
+        <u>
+          <w>hop</w>
+          <w>hop</w>
+          <w>hop</w>
+          <w>hop</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1012.591" end="1020.351" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>déplace</tw><tw>des</tw><tw>affaires</tw><tw>sur</tw><tw>le</tw><tw>sol</tw><tw>et</tw><tw>ferme</tw><tw>l'armoire</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u142">
+      <orthography>
+        <u>
+          <w>hop</w>
+          <w>et</w>
+          <w>voilà</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1020.351" end="1025.625" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u143">
+      <orthography>
+        <u>
+          <w>tu</w>
+          <w>t'</w>
+          <w>arrêteras</w>
+          <w>là</w>
+          <w>bas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1025.625" end="1029.962" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u144">
+      <orthography>
+        <u>
+          <e><action/></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1029.962" end="1043.228" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>fait</tw><tw>rouler</tw><tw>une</tw><tw>voiture</tw><tw>à</tw><tw>remonter</tw><tw>et</tw><tw>la</tw><tw>reprend</tw><tw>après</tw><tw>qu'elle</tw><tw>ait</tw><tw>heurté</tw><tw>l'armoire</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u145">
+      <orthography>
+        <u>
+          <e><action/></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1043.228" end="1058.484" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>remonte</tw><tw>la</tw><tw>voiture</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u146">
+      <orthography>
+        <u>
+          <g><w>han</w><ga type="paralinguistics">mimique</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1058.484" end="1063.868" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>la</tw><tw>voiture</tw><tw>arrive</tw><tw>pile</tw><tw>sur</tw><tw>la</tw><tw>construction</tw><tw>legos</tw><tw>réalisée</tw><tw>par</tw><tw>CHI</tw><tw>en</tw><tw>début</tw><tw>de</tw><tw>film</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u147">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <e><action/><ga type="paralinguistics">mimique</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1063.868" end="1073.828" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>vient</tw><tw>en</tw><tw>courant</tw><tw>voir</tw><tw>la</tw><tw>voiture</tw><tw>et</tw><tw>la</tw><tw>construction</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u148">
+      <orthography>
+        <u>
+          <w>laissez</w>
+          <w>passer</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1073.828" end="1079.863" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u149">
+      <orthography>
+        <u>
+          <w>i<shortening>l</shortening></w>
+          <w>doit</w>
+          <w>aller</w>
+          <w>jusque</w>
+          <w>là</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u150">
+      <orthography>
+        <u>
+          <w>avant</w>
+          <w>d'</w>
+          <w>aller</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1079.863" end="1083.451" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u151">
+      <orthography>
+        <u>
+          <w>tu</w>
+          <w>as</w>
+          <w>déplacé</w>
+          <w>j<shortening>e</shortening></w>
+          <w>t'</w>
+          <w>avais</w>
+          <w>laissé</w>
+          <w>passer</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u152">
+      <orthography>
+        <u>
+          <w>tiens</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1083.451" end="1084.584" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u153">
+      <orthography>
+        <u>
+          <w>ce</w>
+          <w>n'est</w>
+          <w>pas</w>
+          <w>gentil</w>
+          <w>ça</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1084.584" end="1088.738" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u154">
+      <orthography>
+        <u>
+          <w>attention</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1088.738" end="1095.052" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>a</tw><tw>repris</tw><tw>la</tw><tw>voiture</tw><tw>et</tw><tw>s'apprête</tw><tw>à</tw><tw>la</tw><tw>faire</tw><tw>rouler</tw><tw>de</tw><tw>nouveau</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u155">
+      <orthography>
+        <u>
+          <e><action/></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1095.052" end="1108.904" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u156">
+      <orthography>
+        <u>
+          <g><w>han</w><ga type="paralinguistics">mimique</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1108.904" end="1112.664" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>court</tw><tw>vers</tw><tw>la</tw><tw>voiture</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u157">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga><ga type="paralinguistics">mimique</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1112.664" end="1121.018" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>ramasse</tw><tw>la</tw><tw>voiture</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u158">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <pause symbolic-length="simple"/>
+          <w>Andréa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1120.700" end="1123.857" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>ramasse</tw><tw>un</tw><tw>personnage</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u159">
+      <orthography>
+        <u>
+          <w>prends</w>
+          <w>ton</w>
+          <w>pistolet</w>
+          <w>tue</w>
+          <w>la</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1123.857" end="1127.466" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u160">
+      <orthography>
+        <u>
+          <w>elle</w>
+          <w>va</w>
+          <w>être</w>
+          <w>tuée</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1127.466" end="1130.293" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u161">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1130.293" end="1135.966" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u162">
+      <orthography>
+        <u>
+          <w>hop</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u163">
+      <orthography>
+        <u>
+          <g><w untranscribed="unintelligible">xxx</w><ga type="paralinguistics">chuchote</ga></g>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1135.966" end="1141.201" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u164">
+      <orthography>
+        <u>
+          <w>il</w>
+          <w>est</w>
+          <w>juste</w>
+          <w>de</w>
+          <w>la</w>
+          <w>police</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1141.201" end="1145.540" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u165">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>qui</w>
+          <w>je</w>
+          <w>veux</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>méchants</w>
+          <w>qui</w>
+          <w>font</w>
+          <w>mal</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1145.540" end="1151.390" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u166">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1151.390" end="1154.829" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u167">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1154.829" end="1156.939" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u168">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1156.939" end="1162.322" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u169">
+      <orthography>
+        <u>
+          <w>comme</w>
+          <w>madame</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1162.322" end="1165.214" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u170">
+      <orthography>
+        <u>
+          <w>vous</w>
+          <w>qui</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>arrêtez</w>
+          <w>tout</w>
+          <w>le</w>
+          <w>temps</w>
+          <w>mon</w>
+          <w>petit</w>
+          <w>fils</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1165.214" end="1169.860" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u171">
+      <orthography>
+        <u>
+          <w>regarde</w>
+          <w>comme</w>
+          <w>il</w>
+          <w>est</w>
+          <w>tout</w>
+          <w>seul</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1169.860" end="1176.500" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u172">
+      <orthography>
+        <u>
+          <w>il</w>
+          <w>est</w>
+          <w>même</w>
+          <w>plus</w>
+          <w>grand</w>
+          <w>que</w>
+          <w>toi</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u173">
+      <orthography>
+        <u>
+          <w>il</w>
+          <w>est</w>
+          <w>vraiment</w>
+          <w>plus</w>
+          <w>petit</w>
+          <w>que</w>
+          <w>moi</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u174">
+      <orthography>
+        <u>
+          <w>car</w>
+          <w>je</w>
+          <w>suis</w>
+          <w>un</w>
+          <w>géant</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1176.500" end="1178.339" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>liaison</tw><tw>erronée</tw></tierData>
+      </userTier>
+      <userTier name="pho">
+        <tierData><tw>kaʁ</tw><tw>ʒə</tw><tw>sɥi</tw><tw>tœ̃</tw><tw>ʒeɑ̃</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u175">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">tousse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1178.339" end="1182.053" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u176">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1182.053" end="1189.984" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u177">
+      <orthography>
+        <u>
+          <w>en</w>
+          <w>plein</w>
+          <w>j'</w>
+          <w>ai</w>
+          <w>tiré</w>
+          <w>comme</w>
+          <w>ça</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1189.984" end="1194.135" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u178">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1194.135" end="1198.237" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u179">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>voilà</w>
+          <w>l<shortening>e</shortening></w>
+          <w>travail</w>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1198.237" end="1206.747" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u180">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <e><action/><ga type="paralinguistics">bruits de voiture</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1206.747" end="1212.199" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u181">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1212.199" end="1217.039" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u182">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1217.039" end="1227.192" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u183">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>super</w>
+          <w>vite</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>remonte</tw><tw>la</tw><tw>voiture</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u184">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">soupire</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1227.192" end="1234.717" unit="s"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>fait</tw><tw>rouler</tw><tw>la</tw><tw>voiture</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u185">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petit bruit</ga></e>
+          <g><w>mon</w><w>fils</w><k type="retracing"/></g>
+          <w>mon</w>
+          <w>fils</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1234.717" end="1238.112" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u186">
+      <orthography>
+        <u>
+          <w>Aurore</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1238.112" end="1238.982" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u187">
+      <orthography>
+        <u>
+          <w>qu'</w>
+          <w>est</w>
+          <w>ce</w>
+          <w>que</w>
+          <w>tu</w>
+          <w>as</w>
+          <w>fait</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1238.982" end="1241.033" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u188">
+      <orthography>
+        <u>
+          <w>j'</w>
+          <w>ai</w>
+          <w>rien</w>
+          <w>fait</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1241.033" end="1244.793" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u189">
+      <orthography>
+        <u>
+          <w>ses</w>
+          <w>parents</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>doute</tw><tw>sur</tw><tw>cet</tw><tw>énoncé</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u190">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1244.793" end="1252.902" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u191">
+      <orthography>
+        <u>
+          <w>ton</w>
+          <w>papa</w>
+          <w>et</w>
+          <w>sa</w>
+          <w>femme</w>
+          <w>est</w>
+          <w>sur</w>
+          <w>son</w>
+          <w>dos</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u192">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>j<shortening>e</shortening></w>
+          <w>dois</w>
+          <w>papoter</w>
+          <w>avec</w>
+          <w>lui</w>
+          <w>maintenant</w>
+          <w>et</w>
+          <w>je</w>
+          <w>dois</w>
+          <w>lui</w>
+          <w>expliquer</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1252.902" end="1260.127" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u193">
+      <orthography>
+        <u>
+          <w>quoi</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1260.127" end="1260.595" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u194">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>est</w>
+          <w>sur</w>
+          <w>mon</w>
+          <w>dos</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1260.595" end="1262.320" unit="s"/>
+      <userTier name="int">
+        <tierData><tw>ma</tw><tw>femme/3/</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u195">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1262.320" end="1263.650" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u196">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1263.650" end="1269.535" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u197">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1269.535" end="1273.222" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u198">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>Catherine</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1273.222" end="1279.035" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u199">
+      <orthography>
+        <u>
+          <w>tu</w>
+          <w>voulais</w>
+          <w>juste</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u200">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w>je</w>
+          <w>sais</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>là</w>
+          <w>mais</w>
+          <w>tu</w>
+          <w>peux</w>
+          <w>jamais</w>
+          <w>faire</w>
+          <w>ça</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1279.035" end="1287.260" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u201">
+      <orthography>
+        <u>
+          <w>nous</w>
+          <w>avons</w>
+          <w>une</w>
+          <w>petite</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>qui</w>
+          <w>va</w>
+          <w>devenir</w>
+          <w>un</w>
+          <w>bonhomme</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1287.260" end="1291.422" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u202">
+      <orthography>
+        <u>
+          <w>euh</w>
+          <w>elle</w>
+          <w>est</w>
+          <w>pas</w>
+          <w>amoureux</w>
+          <w>de</w>
+          <w>nous</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1291.422" end="1294.620" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u203">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>devenir</w>
+          <w>l'</w>
+          <w>enfant</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1294.420" end="1297.939" unit="s"/>
+      <userTier name="int">
+        <tierData><tw>ps/3/-va/3/</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u204">
+      <orthography>
+        <u>
+          <w>ouais</w>
+          <w>merci</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u205">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">chantonne</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1297.939" end="1300.845" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u206">
+      <orthography>
+        <u>
+          <w>allez</w>
+          <w>dis</w>
+          <w>moi</w>
+          <w>que</w>
+          <w>c'est</w>
+          <w>toi</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1300.845" end="1304.593" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u207">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1304.593" end="1312.368" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u208">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1312.368" end="1319.748" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u209">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1319.748" end="1324.487" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u210">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1324.487" end="1334.353" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u211">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1334.353" end="1338.394" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u212">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1338.394" end="1342.566" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u213">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1342.566" end="1348.966" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u214">
+      <orthography>
+        <u>
+          <w>nous</w>
+          <w>allons</w>
+          <w>faire</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u215">
+      <orthography>
+        <u>
+          <w>en</w>
+          <w>faisant</w>
+          <w>attention</w>
+          <w>parce</w>
+          <w>que</w>
+          <w>c'est</w>
+          <w>pour</w>
+          <pause symbolic-length="simple"/>
+          <w>les</w>
+          <w>adultes</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1348.966" end="1358.982" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u216">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>les</w>
+          <w>enfants</w>
+          <w>très</w>
+          <w>grands</w>
+          <w>peuvent</w>
+          <w>pas</w>
+          <w>regarder</w>
+          <w>ça</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1358.982" end="1363.479" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u217">
+      <orthography>
+        <u>
+          <w>c'est</w>
+          <w>vraiment</w>
+          <w>très</w>
+          <w>très</w>
+          <w>très</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1363.479" end="1370.062" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u218">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>en</w>
+          <w>plus</w>
+          <w>ça</w>
+          <w>bouge</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1370.062" end="1372.299" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u219">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1372.299" end="1374.675" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u220">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>ça</w>
+          <w>a</w>
+          <w>avoir</w>
+          <w>une</w>
+          <w>chaîne</w>
+          <w>de</w>
+          <w>train</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1374.675" end="1378.727" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u221">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>chaîne</w>
+          <w>de</w>
+          <w>train</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1378.727" end="1380.601" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u222">
+      <orthography>
+        <u>
+          <w>ha</w>
+          <w>ha</w>
+          <w>arrive</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1380.601" end="1383.687" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u223">
+      <orthography>
+        <u>
+          <w>chaîne</w>
+          <w>de</w>
+          <w>train</w>
+          <w>ha</w>
+          <w>ha</w>
+          <w>ha</w>
+          <w>arrive</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1383.687" end="1386.667" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u224">
+      <orthography>
+        <u>
+          <w>chaîne</w>
+          <w>de</w>
+          <w>train</w>
+          <w>arrive</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1386.667" end="1389.590" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u225">
+      <orthography>
+        <u>
+          <w>chaîne</w>
+          <w>d</w>
+          <w>etrain</w>
+          <w>viens</w>
+          <w>tout</w>
+          <w>de</w>
+          <w>suite</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1389.590" end="1393.897" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u226">
+      <orthography>
+        <u>
+          <w>chaîne</w>
+          <w>de</w>
+          <w>train</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u227">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1393.897" end="1397.714" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u228">
+      <orthography>
+        <u>
+          <w>on</w>
+          <w>doit</w>
+          <w>passer</w>
+          <w>sous</w>
+          <w>le</w>
+          <w>bras</w>
+          <w>de</w>
+          <w>notre</w>
+          <w>père</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1397.714" end="1404.299" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u229">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1404.299" end="1481.449" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u230">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">renifle</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1481.449" end="1492.325" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u231">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1492.325" end="1505.835" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u232">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <e><action/><ga type="paralinguistics">renifle</ga></e>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <e><action/><ga type="paralinguistics">renifle</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1505.835" end="1516.796" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u233">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1516.796" end="1557.214" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u234">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">chantonne</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1557.214" end="1563.780" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u235">
+      <orthography>
+        <u>
+          <g><w untranscribed="unintelligible">xxx</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1563.780" end="1568.875" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u236">
+      <orthography>
+        <u>
+          <g><w>parce</w><w>que</w><w>regardez</w><w>ça</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1568.875" end="1571.405" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u237">
+      <orthography>
+        <u>
+          <w>en</w>
+          <w>passant</w>
+          <w>y</w>
+          <w>a</w>
+          <w>la</w>
+          <w>petite</w>
+          <w>plaque</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1571.405" end="1577.904" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u238">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1577.904" end="1583.049" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u239">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>pour</w>
+          <w>le</w>
+          <w>moment</w>
+          <w>y</w>
+          <w>a</w>
+          <w>des</w>
+          <w>épreuves</w>
+          <w>difficiles</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1583.049" end="1588.827" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u240">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>c'est</w>
+          <w>trop</w>
+          <w>dur</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1588.827" end="1591.575" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u241">
+      <orthography>
+        <u>
+          <w>purée</w>
+          <w>c'est</w>
+          <w>trop</w>
+          <w>dur</w>
+          <w>trop</w>
+          <w>dur</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1591.575" end="1595.333" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>change</tw><tw>de</tw><tw>voix</tw><tw>selon</tw><tw>le</tw><tw>personnage</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u242">
+      <orthography>
+        <u>
+          <w>oh</w>
+          <w>non</w>
+          <w>tu</w>
+          <w>seras</w>
+          <w>obligé</w>
+          <w>de</w>
+          <w>venir</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1595.333" end="1600.508" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u243">
+      <orthography>
+        <u>
+          <w>d'accord</w>
+          <w>je</w>
+          <w>vais</w>
+          <w>venir</w>
+          <w>avec</w>
+          <w>ma</w>
+          <w>maman</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1600.508" end="1605.525" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u244">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>ici</w>
+          <w>et</w>
+          <w>voilà</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1605.525" end="1612.900" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u245">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>pour</w>
+          <w>ça</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u246">
+      <orthography>
+        <u>
+          <w>d'accord</w>
+          <w>ma</w>
+          <w>maman</w>
+          <w>a</w>
+          <w>c<shortening>e</shortening></w>
+          <w>qu'</w>
+          <w>i<shortening>l</shortening></w>
+          <w>faut</w>
+          <w>et</w>
+          <w>paiera</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1612.900" end="1618.197" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u247">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1618.197" end="1625.815" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u248">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1625.815" end="1631.813" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u249">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <e><action/><ga type="paralinguistics">bruit</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1631.813" end="1637.779" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u250">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1637.779" end="1639.323" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u251">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1639.323" end="1643.243" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u252">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1643.243" end="1644.160" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u253">
+      <orthography>
+        <u>
+          <w>coeur</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1644.160" end="1651.552" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u254">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>on</w>
+          <w>a</w>
+          <w>gardé</w>
+          <w>Ambre</w>
+          <w>pour</w>
+          <w>faire</w>
+          <w>croire</w>
+          <w>que</w>
+          <w>tu</w>
+          <w>as</w>
+          <g><w>un</w><k type="retracing with correction"/></g>
+          <w>des</w>
+          <w>cheveux</w>
+          <w>bêtes</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u255">
+      <orthography>
+        <u>
+          <w>hum</w>
+          <w>merci</w>
+          <w>merci</w>
+          <w>merci</w>
+          <w>mais</w>
+          <w>comment</w>
+          <w>ça</w>
+          <w>marche</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1651.552" end="1658.119" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u256">
+      <orthography>
+        <u>
+          <w>comme</w>
+          <w>ça</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1658.119" end="1659.750" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u257">
+      <orthography>
+        <u>
+          <w>tu</w>
+          <w>dois</w>
+          <w>tenir</w>
+          <w>tes</w>
+          <w>cheveux</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1659.750" end="1662.583" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u258">
+      <orthography>
+        <u>
+          <w>bien</w>
+          <w>sûr</w>
+          <w>bien</w>
+          <w>sûr</w>
+          <w>bien</w>
+          <w>sûr</w>
+          <w>je</w>
+          <w>ferai</w>
+          <w>tenir</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>mes</w>
+          <w>cheveux</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1662.583" end="1669.917" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u259">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>tiendrai</w>
+          <w>mes</w>
+          <w>cheveux</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1669.917" end="1677.598" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u260">
+      <orthography>
+        <u>
+          <w>faire</w>
+          <w>semblant</w>
+          <w>que</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>parce</w>
+          <w>qu'</w>
+          <w>i<shortening>l</shortening>s</w>
+          <w>adorent</w>
+          <w>les</w>
+          <w>filles</w>
+          <w>comme</w>
+          <w>ça</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1677.598" end="1687.270" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u261">
+      <orthography>
+        <u>
+          <w>j'</w>
+          <w>en</w>
+          <w>ai</w>
+          <w>déjà</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u262">
+      <orthography>
+        <u>
+          <w>comme</w>
+          <w>ça</w>
+          <w>tous</w>
+          <w>les</w>
+          <w>garçons</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>embrasser</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1687.270" end="1693.328" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u263">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u264">
+      <orthography>
+        <u>
+          <w>heureusement</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>amoureuse</w>
+          <w>tu</w>
+          <w>vois</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1693.328" end="1696.874" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u265">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>en</w>
+          <w>fait</w>
+          <w>j'</w>
+          <w>aimerais</w>
+          <w>tomber</w>
+          <w>amoureux</w>
+          <w>de</w>
+          <w>elle</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1696.874" end="1699.175" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u266">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>elles</w>
+          <w>ont</w>
+          <w>réussi</w>
+          <w>à</w>
+          <w>mettre</w>
+          <w>mes</w>
+          <w>cheveux</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1699.175" end="1701.795" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u267">
+      <orthography>
+        <u>
+          <w>moi</w>
+          <w>aussi</w>
+          <w>j<shortening>e</shortening></w>
+          <w>veux</w>
+          <w>déjà</w>
+          <w>être</w>
+          <w>amoureux</w>
+          <w>d<shortening>e</shortening></w>
+          <w>quelqu'un</w>
+          <w>mais</w>
+          <w>personne</w>
+          <w>ne</w>
+          <w>veut</w>
+          <w>jamais</w>
+          <w>être</w>
+          <w>amoureux</w>
+          <w>d<shortening>e</shortening></w>
+          <w>moi</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1701.795" end="1706.489" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u268">
+      <orthography>
+        <u>
+          <w>à</w>
+          <w>part</w>
+          <w>quand</w>
+          <w>on</w>
+          <w>a</w>
+          <w>des</w>
+          <w>personnes</w>
+          <w>comme</w>
+          <w>ça</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1706.489" end="1708.514" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u269">
+      <orthography>
+        <u>
+          <w>alors</w>
+          <w>qu'</w>
+          <w>est</w>
+          <w>ce</w>
+          <w>que</w>
+          <w>t<shortening>u</shortening></w>
+          <w>attends</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1708.514" end="1710.760" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u270">
+      <orthography>
+        <u>
+          <g><w>tu</w><w>sauras</w><w>faire</w><w>c<shortening>e</shortening></w><w>que</w><w>tu</w><w>veux</w><w>avec</w><w>ce</w><w untranscribed="unintelligible">xxx</w><ga type="paralinguistics">chantonne</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1710.760" end="1717.349" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u271">
+      <orthography>
+        <u>
+          <w>tu</w>
+          <w>adores</w>
+          <w>ça</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1717.349" end="1719.225" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u272">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>vais</w>
+          <w>t'</w>
+          <w>amener</w>
+          <w>un</w>
+          <w>cheval</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u273">
+      <orthography>
+        <u>
+          <w>cheval</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>venez</w>
+          <w>vite</w>
+          <w>attention</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1719.225" end="1725.135" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u274">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1725.135" end="1732.269" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u275">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>peux</w>
+          <w>y</w>
+          <w>aller</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1732.269" end="1736.974" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u276">
+      <orthography>
+        <u>
+          <w>merci</w>
+          <w>beaucoup</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1736.974" end="1739.577" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u277">
+      <orthography>
+        <u>
+          <w>de</w>
+          <w>rien</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1739.577" end="1742.465" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u278">
+      <orthography>
+        <u>
+          <w>de</w>
+          <w>rien</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1742.465" end="1744.775" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u279">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>où</w>
+          <w>es</w>
+          <w>tu</w>
+          <w>ouais</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1744.775" end="1748.158" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u280">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1748.158" end="1752.215" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u281">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1752.215" end="1754.240" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u282">
+      <orthography>
+        <u>
+          <w>tiens</w>
+          <w>madame</w>
+          <w>pourriez</w>
+          <w>vous</w>
+          <w>euh</w>
+          <w>venir</w>
+          <w>avec</w>
+          <w>nous</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1754.240" end="1758.123" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u283">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>non</w>
+          <w>merci</w>
+          <w>non</w>
+          <w>merci</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1758.123" end="1760.924" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u284">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>non</w>
+          <w>merci</w>
+          <w>non</w>
+          <w>non</w>
+          <w>non</w>
+          <w>non</w>
+          <w>merci</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1760.924" end="1766.212" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u285">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>non</w>
+          <w>merci</w>
+          <w>je</w>
+          <w>dois</w>
+          <w>aller</w>
+          <w>quelque</w>
+          <w>part</w>
+          <w>d'</w>
+          <w>autre</w>
+          <e><action/><ga type="paralinguistics">petit bruit</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1766.212" end="1770.634" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u286">
+      <orthography>
+        <u>
+          <w>j'</w>
+          <w>ai</w>
+          <w>une</w>
+          <w>charmante</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>panier</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1770.634" end="1776.975" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u287">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1776.975" end="1780.718" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u288">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1780.718" end="1783.729" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u289">
+      <orthography>
+        <u>
+          <w>euh</w>
+          <w>oui</w>
+          <w>oui</w>
+          <w>oui</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1783.729" end="1785.455" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u290">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>viendrai</w>
+          <w>plus</w>
+          <w>tard</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1785.455" end="1788.951" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u291">
+      <orthography>
+        <u>
+          <w>d'accord</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u292">
+      <orthography>
+        <u>
+          <w>euh</w>
+          <w>d'accord</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u293">
+      <orthography>
+        <u>
+          <w>oh</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>à</w>
+          <w>plus</w>
+          <w>tard</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1788.951" end="1794.317" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u294">
+      <orthography>
+        <u>
+          <w>oui</w>
+          <w>oui</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u295">
+      <orthography>
+        <u>
+          <w>bien</w>
+          <w>sûr</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1794.317" end="1799.148" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u296">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1799.148" end="1803.138" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u297">
+      <orthography>
+        <u>
+          <w>désolée</w>
+          <w>je</w>
+          <w>dois</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1803.138" end="1813.301" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u298">
+      <orthography>
+        <u>
+          <w>qu</w>
+          <w>'est</w>
+          <w>ce</w>
+          <w>que</w>
+          <w>vous</w>
+          <w>êtes</w>
+          <w>belle</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u299">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>merci</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u300">
+      <orthography>
+        <u>
+          <w>tu</w>
+          <w>veux</w>
+          <w>pas</w>
+          <w>être</w>
+          <w>amoureux</w>
+          <w>de</w>
+          <w>personne</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1813.301" end="1815.904" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u301">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1815.904" end="1818.796" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u302">
+      <orthography>
+        <u>
+          <w>euh</w>
+          <w>je</w>
+          <w>vais</w>
+          <w>aller</w>
+          <w>l<shortening>e</shortening></w>
+          <w>proposer</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1818.796" end="1823.502" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u303">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petit bruit</ga></e>
+          <w>euh</w>
+          <w>bonjour</w>
+          <w>madame</w>
+          <w>voulez</w>
+          <w>bien</w>
+          <w>venir</w>
+          <w>euh</w>
+          <w>chez</w>
+          <w>nous</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1823.502" end="1830.129" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u304">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>moi</w>
+          <w>y</w>
+          <w>a</w>
+          <w>charmant</w>
+          <w>James</w>
+          <w>qui</w>
+          <w>pourrait</w>
+          <w>être</w>
+          <w>amoureux</w>
+          <w>de</w>
+          <w>vous</w>
+          <w>tellement</w>
+          <w>vous</w>
+          <w>êtes</w>
+          <w>belles</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1830.129" end="1838.607" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u305">
+      <orthography>
+        <u>
+          <w>oui</w>
+          <w>oui</w>
+          <w>bien</w>
+          <w>sûr</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1838.607" end="1840.956" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u306">
+      <orthography>
+        <u>
+          <w>entrez</w>
+          <w>entrez</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1840.956" end="1843.717" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u307">
+      <orthography>
+        <u>
+          <w>j'</w>
+          <w>ai</w>
+          <w>beaucoup</w>
+          <w>de</w>
+          <w>charmants</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1843.717" end="1850.145" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u308">
+      <orthography>
+        <u>
+          <w>j'</w>
+          <w>essaie</w>
+          <g><w>de</w><k type="retracing with correction"/></g>
+          <w>que</w>
+          <w>quelqu'un</w>
+          <w>veuille</w>
+          <w>bien</w>
+          <w>que</w>
+          <w>j'</w>
+          <w>habite</w>
+          <w>avec</w>
+          <w>lui</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u309">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w>bien</w>
+          <w>sûr</w>
+          <w>tu</w>
+          <w>peux</w>
+          <w>venir</w>
+          <w>Ambre</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1850.145" end="1853.620" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u310">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">baiser sonore</ga></e>
+          <w>laisse</w>
+          <w>ton</w>
+          <w>carrosse</w>
+          <w>ici</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1853.620" end="1858.472" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u311">
+      <orthography>
+        <u>
+          <w>attendez</w>
+          <w>j'</w>
+          <w>ai</w>
+          <w>beaucoup</w>
+          <w>d'</w>
+          <w>affaires</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u312">
+      <orthography>
+        <u>
+          <w>une</w>
+          <w>brosse</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1858.472" end="1862.037" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u313">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>appareil</w>
+          <w>photo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1862.037" end="1871.455" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u314">
+      <orthography>
+        <u>
+          <linker type="lazy overlap mark"/>
+          <w>Philippine</w>
+          <w>je</w>
+          <w>vais</w>
+          <w>chercher</w>
+          <w>Julie</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>on</tw><tw>entend</tw><tw>MOT</tw><tw>appeler</tw><tw>au</tw><tw>loin</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u315">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>un</w>
+          <w>truc</w>
+          <w>de</w>
+          <w>chance</w>
+          <w>pour</w>
+          <w>euh</w>
+          <w>appeler</w>
+          <w>et</w>
+          <w>une</w>
+          <w>lampe</w>
+          <w>de</w>
+          <w>poche</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>ne</tw><tw>prête</tw><tw>pas</tw><tw>attention</tw><tw>à</tw><tw>MOT</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u316">
+      <orthography>
+        <u>
+          <w>Philippine</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1871.455" end="1874.472" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u317">
+      <orthography>
+        <u>
+          <linker type="lazy overlap mark"/>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u318">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w>y</w>
+          <w>a</w>
+          <w>quelqu'un</w>
+          <w>qui</w>
+          <w>ne</w>
+          <w>touche</w>
+          <w>pas</w>
+          <w>ses</w>
+          <w>affaires</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1874.472" end="1882.332" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u319">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w>i<shortening>ls</shortening></w>
+          <w>sont</w>
+          <w>trop</w>
+          <w>nuls</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u320">
+      <orthography>
+        <u>
+          <w>ce</w>
+          <w>n'est</w>
+          <w>pas</w>
+          <w>à</w>
+          <w>nous</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u321">
+      <orthography>
+        <u>
+          <w>oh</w>
+          <w>tant</w>
+          <w>pis</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1882.332" end="1883.038" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u322">
+      <orthography>
+        <u>
+          <w>c'est</w>
+          <w>à</w>
+          <w>une</w>
+          <w>merveilleuse</w>
+          <w>dame</w>
+          <w>qui</w>
+          <w>va</w>
+          <w>habiter</w>
+          <w>avec</w>
+          <w>nous</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1883.038" end="1887.586" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u323">
+      <orthography>
+        <u>
+          <w>une</w>
+          <w>dame</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1887.586" end="1888.896" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u324">
+      <orthography>
+        <u>
+          <w>qui</w>
+          <w>a</w>
+          <w>un</w>
+          <w>merveilleux</w>
+          <w>carrosse</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1888.896" end="1893.238" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u325">
+      <orthography>
+        <u>
+          <w>bon</w>
+          <w>je</w>
+          <w>ferme</w>
+          <w>la</w>
+          <w>porte</w>
+          <e><action/><ga type="paralinguistics">bruit</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u326">
+      <orthography>
+        <u>
+          <w>j<shortening>e</shortening></w>
+          <w>vais</w>
+          <w>aller</w>
+          <w>chercher</w>
+          <w>les</w>
+          <w>autres</w>
+          <w>choses</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1893.238" end="1896.322" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u327">
+      <orthography>
+        <u>
+          <w>bien</w>
+          <w>sûr</w>
+          <w>et</w>
+          <w>revenez</w>
+          <w>ici</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1896.322" end="1899.866" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u328">
+      <orthography>
+        <u>
+          <w>quand</w>
+          <w>voulez</w>
+          <w>vous</w>
+          <w>pourrez</w>
+          <w>venir</w>
+          <w>essayer</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <e><action/><ga type="paralinguistics">chantonne</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1899.866" end="1908.164" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u329">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">muse</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1908.164" end="1911.107" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u330">
+      <orthography>
+        <u>
+          <w>attention</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1911.107" end="1920.030" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u331">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>suis</w>
+          <w>je</w>
+          <w>viendrai</w>
+          <w>chercher</w>
+          <w>des</w>
+          <w>affaires</w>
+          <w>qui</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u332">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">chantonne</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1920.030" end="1947.701" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u333">
+      <orthography>
+        <u>
+          <w>voyons</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1947.701" end="1953.952" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u334">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>chercher</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1953.952" end="1957.404" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u335">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1957.404" end="1966.423" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u336">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1966.423" end="1970.064" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u337">
+      <orthography>
+        <u>
+          <w>on</w>
+          <w>va</w>
+          <w>habiter</w>
+          <w>chez</w>
+          <w>quelqu'un</w>
+          <w>d'</w>
+          <w>autre</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1970.064" end="1972.437" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u338">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>bien</w>
+          <w>sûr</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1972.437" end="1975.495" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u339">
+      <orthography>
+        <u>
+          <w>qu'</w>
+          <w>est</w>
+          <w>ce</w>
+          <w>que</w>
+          <w>vous</w>
+          <w>attendez</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1975.495" end="1979.444" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u340">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>non</w>
+          <w>pas</w>
+          <w>encore</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1979.444" end="1988.820" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u341">
+      <orthography>
+        <u>
+          <linker type="lazy overlap mark"/>
+          <w>dis</w>
+          <w>je</w>
+          <w>vais</w>
+          <w>chercher</w>
+          <w>Julie</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u342">
+      <orthography>
+        <u>
+          <w>est</w>
+          <w>ce</w>
+          <w>que</w>
+          <w>tu</w>
+          <w>restes</w>
+          <w>ici</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u343">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>viens</w>
+          <w>avec</w>
+          <w>toi</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u344">
+      <orthography>
+        <u>
+          <w>tu</w>
+          <w>viens</w>
+          <w>avce</w>
+          <w>moi</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1988.820" end="1990.310" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u345">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>viens</w>
+          <w>alors</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u346">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>je</w>
+          <w>vais</w>
+          <w>mettre</w>
+          <w>mes</w>
+          <w>bottines</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1990.310" end="1994.361" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u347">
+      <orthography>
+        <u>
+          <w>mets</w>
+          <w>tes</w>
+          <w>bottines</w>
+          <w>comme</w>
+          <w>ça</w>
+          <w>ce</w>
+          <w>sera</w>
+          <w>beaucoup</w>
+          <w>plus</w>
+          <w>simple</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u348">
+      <orthography>
+        <u>
+          <w>ou</w>
+          <w>je</w>
+          <w>mets</w>
+          <w>mes</w>
+          <w>ballerines</w>
+          <w>plutôt</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1994.361" end="1999.718" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u349">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>non</w>
+          <w>les</w>
+          <w>ballerines</w>
+          <w>i<shortening>l</shortening></w>
+          <w>fait</w>
+          <w>pas</w>
+          <w>assez</w>
+          <w>chaud</w>
+          <w>pour</w>
+          <w>mettre</w>
+          <w>les</w>
+          <w>ballerines</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u350">
+      <orthography>
+        <u>
+          <linker type="lazy overlap mark"/>
+          <w>hop</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u351">
+      <orthography>
+        <u>
+          <w>j'</w>
+          <w>avais</w>
+          <w>justement</w>
+          <w>envie</w>
+          <w>d<shortening>e</shortening></w>
+          <w>venir</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1999.718" end="2003.560" unit="s"/>
+    </r>
+  </transcript>
+</session>

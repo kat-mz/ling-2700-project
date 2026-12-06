@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>2015-04-11</date>
+  <languages>fra</languages>
+  <mediaLocation>050114</mediaLocation>
+  <metadata>
+    <md key="PID">11312/a-00064883-1</md>
+    <md key="CHATCorpus">Paris</md>
+    <md key="Mediatypes">video</md>
+  </metadata>
+  <participants>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <sex>female</sex>
+      <birthday>2010-02-28</birthday>
+      <age>P5Y1M14D</age>
+    </participant>
+    <participant id="BRO">
+      <role>Brother</role>
+      <sex>male</sex>
+      <age>P9Y7M17D</age>
+    </participant>
+    <participant id="SIS">
+      <role>Sister</role>
+      <sex>female</sex>
+      <age>P8Y4M1D</age>
+    </participant>
+    <participant id="MOT">
+      <role>Mother</role>
+      <sex>female</sex>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+    <td tierName="mon" type="default" excludeFromAlignment="true"/>
+    <td tierName="pho" type="default" excludeFromAlignment="true"/>
+    <td tierName="Situation" type="default" excludeFromAlignment="true"/>
+    <td tierName="Actions" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="mon" visible="true" locked="false" font="default"/>
+    <tierView tierName="pho" visible="true" locked="false" font="default"/>
+    <tierView tierName="Situation" visible="true" locked="false" font="default"/>
+    <tierView tierName="Actions" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <transcript>
+    <comment type="Location">
+      <tierData><tw>CHI's</tw><tw>home</tw></tierData>
+    </comment>
+    <comment type="Generic">
+      <tierData><tw>Coder</tw><tw>-</tw><tw>Françoise</tw><tw>Bourdoux</tw><tw>(April</tw><tw>2015)</tw></tierData>
+    </comment>
+    <comment type="Situation">
+      <tierData><tw>la</tw><tw>famille</tw><tw>regarde</tw><tw>la</tw><tw>télévision,</tw><tw>Philippine</tw><tw>regarde</tw><tw>un</tw><tw>livre</tw><tw>et</tw><tw>se</tw><tw>met</tw><tw>à</tw><tw>le</tw><tw>"lire"</tw><tw>à</tw><tw>haute</tw><tw>voix</tw><tw>pour</tw><tw>elle</tw><tw>même</tw><tw>indépendamment</tw><tw>du</tw><tw>contexte,</tw><tw>sa</tw><tw>mère</tw><tw>la</tw><tw>filme</tw><tw>avec</tw><tw>son</tw><tw>téléphone</tw><tw>portable</tw><tw>à</tw><tw>son</tw><tw>insu</tw></tierData>
+    </comment>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u0">
+      <orthography>
+        <u>
+          <w>regarde</w>
+          <w>la</w>
+          <w>reine</w>
+          <w>Milo</w>
+          <w>Fabiola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.000" end="7.927" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>il</tw><tw>est</tw><tw>probable</tw><tw>que</tw><tw>ça</tw><tw>soit</tw><tw>Fabiola</tw><tw>vu</tw><tw>que</tw><tw>c'est</tw><tw>une</tw><tw>reine</tw><tw>des</tw><tw>belges</tw></tierData>
+      </userTier>
+      <userTier name="mon">
+        <tierData><tw>CHI</tw><tw>lit</tw><tw>le</tw><tw>livre</tw><tw>pour</tw><tw>elle</tw><tw>même</tw><tw>à</tw><tw>voix</tw><tw>haute</tw><tw>et</tw><tw>semble</tw><tw>imiter</tw><tw>une</tw><tw>lecture</tw><tw>car</tw><tw>elle</tw><tw>décompose</tw><tw>les</tw><tw>mots</tw><tw>en</tw><tw>syllabes</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u1">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>le</w>
+          <w>roi</w>
+          <w>Violo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="7.927" end="14.562" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>le</tw><tw>livre</tw><tw>regardé</tw><tw>est</tw><tw>une</tw><tw>sorte</tw><tw>d'atlas</tw><tw>mondial</tw><tw>avec</tw><tw>des</tw><tw>illustrations</tw><tw>en</tw><tw>personnages</tw><tw>playmobil</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u2">
+      <orthography>
+        <u>
+          <e><action/><ga type="paralinguistics">petits bruits</ga></e>
+          <w>hum</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="14.562" end="18.761" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u3">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>famille</w>
+          <w>des</w>
+          <w>crocodiles</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="22.247" end="27.561" unit="s"/>
+      <userTier name="mon">
+        <tierData><tw>à</tw><tw>partir</tw><tw>de</tw><tw>ce</tw><tw>moment,</tw><tw>elle</tw><tw>ne</tw><tw>"lit"</tw><tw>plus</tw><tw>une</tw><tw>histoire</tw><tw>mais</tw><tw>énumère</tw><tw>les</tw><tw>éléments</tw><tw>qu'elle</tw><tw>voit</tw><tw>sur</tw><tw>le</tw><tw>livre</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BRO" id="u4">
+      <orthography>
+        <u>
+          <w>comment</w>
+          <w>on</w>
+          <w>pirate</w>
+          <w>des</w>
+          <w>choses</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="27.561" end="29.294" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>BRO</tw><tw>pose</tw><tw>une</tw><tw>question</tw><tw>en</tw><tw>lien</tw><tw>avec</tw><tw>le</tw><tw>reportage</tw><tw>qui</tw><tw>passe</tw><tw>à</tw><tw>la</tw><tw>télévision</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="SIS" id="u5">
+      <orthography>
+        <u>
+          <w>on</w>
+          <w>est</w>
+          <w>piraté</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="29.294" end="34.522" unit="s"/>
+    </r>
+    <r speaker="MOT" id="u6">
+      <orthography>
+        <u>
+          <linker type="lazy overlap mark"/>
+          <w>c'est</w>
+          <w>du</w>
+          <w>piratage</w>
+          <w>informatique</w>
+          <w>Ulysse</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u7">
+      <orthography>
+        <u>
+          <w>c'est</w>
+          <t type="interruption"/>
+        </u>
+      </orthography>
+      <segment start="34.522" end="43.880" unit="s"/>
+    </r>
+    <r speaker="BRO" id="u8">
+      <orthography>
+        <u>
+          <w>mais</w>
+          <w>comment</w>
+          <w>on</w>
+          <w>peut</w>
+          <w>faire</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u9">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w>c'est</w>
+          <w>très</w>
+          <w>difficile</w>
+          <w>c'est</w>
+          <g><w>des</w><k type="retracing"/></g>
+          <w>des</w>
+          <w>personnes</w>
+          <g><w>qui</w><k type="retracing"/></g>
+          <w>qui</w>
+          <w>savent</w>
+          <w>détourner</w>
+          <w>les</w>
+          <w>ordinateurs</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u10">
+      <orthography>
+        <u>
+          <linker type="lazy overlap mark"/>
+          <w>et</w>
+          <w>la</w>
+          <w>famille</w>
+          <w>dauphin</w>
+          <w>qui</w>
+          <w>plongent</w>
+          <w>près</w>
+          <w>de</w>
+          <w>leur</w>
+          <w>maître</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>fin</tw><tw>de</tw><tw>la</tw><tw>"lecture"</tw><tw>syllabique</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u11">
+      <orthography>
+        <u>
+          <w>géant</w>
+          <w>maître</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="43.880" end="47.880" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>ne</tw><tw>dit</tw><tw>pas</tw><tw>géomètre,</tw><tw>c'est</tw><tw>un</tw><tw>mot</tw><tw>absent</tw><tw>de</tw><tw>son</tw><tw>vocabulaire</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u12">
+      <orthography>
+        <u>
+          <g><w>la</w><k type="retracing"/></g>
+          <pause symbolic-length="simple"/>
+          <w>la</w>
+          <w>famille</w>
+          <w>karaté</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="47.880" end="52.127" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u13">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>dans</w>
+          <w>ce</w>
+          <w>pays</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="52.127" end="61.521" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u14">
+      <orthography>
+        <u>
+          <w>le</w>
+          <w>pays</w>
+          <w>des</w>
+          <w>footballs</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="61.521" end="64.539" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u15">
+      <orthography>
+        <u>
+          <w>le</w>
+          <w>pays</w>
+          <w>des</w>
+          <w>étoiles</w>
+          <w>euh</w>
+          <w>non</w>
+          <w>les</w>
+          <w>pays</w>
+          <w>des</w>
+          <w>sirènes</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="64.539" end="70.791" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u16">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>les</w>
+          <w>pays</w>
+          <w>des</w>
+          <w>poissons</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="70.791" end="79.814" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u17">
+      <orthography>
+        <u>
+          <w>le</w>
+          <w>pays</w>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <w>e</w>
+          <w>ortues</w>
+          <w>t</w>
+          <w>equins</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="pho">
+        <tierData><tw>lə</tw><tw>pei</tw><tw>na</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u18">
+      <orthography>
+        <u>
+          <w>le</w>
+          <w>pays</w>
+          <w>des</w>
+          <w>kangourous</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="79.814" end="82.933" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u19">
+      <orthography>
+        <u>
+          <w>le</w>
+          <w>pays</w>
+          <w>des</w>
+          <w>moutons</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="82.933" end="85.602" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u20">
+      <orthography>
+        <u>
+          <w>le</w>
+          <w>pays</w>
+          <w>des</w>
+          <t type="self interruption"/>
+        </u>
+      </orthography>
+      <segment start="85.602" end="88.876" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u21">
+      <orthography>
+        <u>
+          <w>tous</w>
+          <w>les</w>
+          <w>pays</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u22">
+      <orthography>
+        <u>
+          <w>le</w>
+          <w>pays</w>
+          <w>des</w>
+          <w>perroquets</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="88.876" end="92.643" unit="s"/>
+      <userTier name="Comments">
+        <tierData><tw>CHI</tw><tw>met</tw><tw>de</tw><tw>l'intonation</tw><tw>dans</tw><tw>son</tw><tw>énumération</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u23">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>des</w>
+          <w>singes</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="92.576" end="94.219" unit="s"/>
+      <userTier name="Situation">
+        <tierData><tw>BRO</tw><tw>est</tw><tw>penché</tw><tw>pour</tw><tw>regarder</tw><tw>le</tw><tw>livre</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BRO" id="u24">
+      <orthography>
+        <u>
+          <w>Philippine</w>
+          <w>c'est</w>
+          <w>mon</w>
+          <w>livre</w>
+          <w>donc</w>
+          <w>j'</w>
+          <w>ai</w>
+          <w>l<shortening>e</shortening></w>
+          <w>droit</w>
+          <w>d<shortening>e</shortening>regarder</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="94.219" end="104.361" unit="s"/>
+      <userTier name="Situation">
+        <tierData><tw>CHI</tw><tw>referme</tw><tw>le</tw><tw>livre</tw></tierData>
+      </userTier>
+      <userTier name="Actions">
+        <tierData><tw>BRO</tw><tw>essaie</tw><tw>de</tw><tw>prendre</tw><tw>le</tw><tw>livre</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u25">
+      <orthography>
+        <u>
+          <w>hé</w>
+          <w>hé</w>
+          <w>ne</w>
+          <w>lui</w>
+          <w>arrache</w>
+          <w>pas</w>
+          <w>s'</w>
+          <w>il</w>
+          <w>te</w>
+          <w>plaît</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u26">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>peux</w>
+          <g><w>re<shortening>garder</shortening></w><k type="retracing"/></g>
+          <g><w>re<shortening>garder</shortening></w><k type="retracing reformulation"/></g>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>dire</w>
+          <w>les</w>
+          <t type="interruption"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u27">
+      <orthography>
+        <u>
+          <w>elle</w>
+          <w>peut</w>
+          <w>regarder</w>
+          <w>hein</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BRO" id="u28">
+      <orthography>
+        <u>
+          <w>je</w>
+          <w>regardais</w>
+          <w>elle</w>
+          <w>m'</w>
+          <w>embête</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="104.361" end="106.865" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u29">
+      <orthography>
+        <u>
+          <w>euh</w>
+          <w>la</w>
+          <w>famille</w>
+          <w>des</w>
+          <w>dauphins</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="106.865" end="115.014" unit="s"/>
+      <userTier name="mon">
+        <tierData><tw>CHI</tw><tw>reprend</tw><tw>son</tw><tw>énumération</tw><tw>des</tw><tw>personnages</tw><tw>du</tw><tw>livre</tw><tw>sans</tw><tw>prêter</tw><tw>attention</tw><tw>au</tw><tw>contexte</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u30">
+      <orthography>
+        <u>
+          <w>et</w>
+          <w>des</w>
+          <w>pandas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u31">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>famille</w>
+          <w>des</w>
+          <w>pandas</w>
+          <w>j<shortening>e</shortening></w>
+          <w>veux</w>
+          <w>dire</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="115.014" end="117.137" unit="s"/>
+      <userTier name="Situation">
+        <tierData><tw>BRO</tw><tw>regarde</tw><tw>plusieurs</tw><tw>fois</tw><tw>vers</tw><tw>MOT</tw><tw>et</tw><tw>la</tw><tw>caméra</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u32">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>famille</w>
+          <w>des</w>
+          <w>dragons</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="117.137" end="119.365" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u33">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>famille</w>
+          <w>des</w>
+          <w>karaté</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="119.365" end="120.653" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u34">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>famille</w>
+          <w>des</w>
+          <w>ours</w>
+          <w>euh</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="120.653" end="122.772" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u35">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>famille</w>
+          <w>des</w>
+          <w>tigres</w>
+          <w>blancs</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="122.772" end="125.000" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u36">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>famille</w>
+          <w>des</w>
+          <w>chevals</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="125.000" end="134.215" unit="s"/>
+    </r>
+    <r speaker="CHI" id="u37">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>famille</w>
+          <w>des</w>
+          <t type="interruption"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>CHI</tw><tw>regarde</tw><tw>vers</tw><tw>la</tw><tw>télévision</tw></tierData>
+      </userTier>
+    </r>
+  </transcript>
+</session>
