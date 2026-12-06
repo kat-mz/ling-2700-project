@@ -1,19 +1,11 @@
 #!/usr/bin/env python3
 """
-Extract candidate gender-agreement tokens from CHILDES .cha files.
+Extract candidate gender-agreement tokens from CHILDES .cha files (primary tier only).
 
-Optional:
-    --max-age-months 72     drop children older than 6;0
+Usage:
+  python3 extract_tokens.py --lang fr --root DIR --out FILE.csv [--min-age-months X] [--max-age-months Y]
 
-What it does:
-  * walks every .cha file under --root (all subfolders)
-  * keeps only utterances by the child (speaker CHI)
-  * finds each gender-marked determiner and takes the NEXT word as the candidate noun
-  * pre-fills columns from the codebook; you fill in the rest by hand
-  * prints a token count per corpus x age bin x child count (your pre-check)
-
-Every row is a CANDIDATE. The next word is not always a noun (for example
-French "le" can be a pronoun). You still verify each row against the codebook.
+Every row is a CANDIDATE; verify against the codebook.
 """
 import argparse, csv, os, re, sys
 from collections import defaultdict
@@ -34,43 +26,61 @@ DETS = {
         "ese": "demonstrative", "esa": "demonstrative",
         "aquel": "demonstrative", "aquella": "demonstrative",
         "nuestro": "possessive", "nuestra": "possessive",
-        # Spanish gendered plurals (flagged with plural_flag = 1)
         "los": "article_def", "las": "article_def",
         "unos": "article_indef", "unas": "article_indef",
     },
 }
 SP_PLURAL = {"los", "las", "unos", "unas"}
-FR_ELISION_DETS = {"mon", "ton", "son", "cet"}   # codebook E1 when next word starts with a vowel
-VOWELS = "aeiouyhàâäéèêëîïôöùûüœ"
+
+# French vowel-initial (h excluded: h muet vs h aspire must be checked by hand)
+FR_VOWELS = "aeiouàâäéèêëîïôöùûüœ"
+FR_ELISION_DETS = {"mon", "ton", "son", "cet"}
+
+# Prenominal adjectives: skipped so the NEXT word is the noun (le petit chat -> chat)
+PRENOM_ADJ = {
+    "fr": set("petit petite grand grande gros grosse beau bel belle nouveau nouvelle "
+              "vieux vieil vieille bon bonne joli jolie autre même mauvais mauvaise "
+              "gentil gentille jeune long longue".split()),
+    "es": set("otro otra otros otras pequeño pequeña pequeños pequeñas gran grande grandes "
+              "buen buena buenos buenas mal mala nuevo nueva nuevos nuevas viejo vieja "
+              "viejos viejas bonito bonita lindo linda mismo misma primer primera".split()),
+}
+# Next word is clearly not a noun -> det is a pronoun/numeral/etc. (E9)
+NOT_NOUN = {
+    "fr": set("est a as ai fait fais veux veut peux peut met mets vois voit prends prend "
+              "que qui qu là de du à au dans sur pas y en et ou je tu il elle on nous vous "
+              "ils moi toi ça ca c se me te ne n deux trois quatre cinq six sept huit neuf dix".split()),
+    "es": set("es está son hay que qué quién de del a al en y o no se me te lo le más mas "
+              "uno dos tres cuatro cinco seis siete ocho nueve diez poco ya aquí allí ahí muy "
+              "también pero con por para".split()),
+}
+UNINTEL = {"xxx", "yyy", "www"}
 
 COLUMNS = [
-    "token_id", "language", "corpus", "file", "child_id", "age_months", "age_bin",
+    "token_id", "language", "corpus", "file", "child", "age_months", "age_bin",
     "line_number", "utterance", "category", "child_form", "noun", "noun_lemma",
-    "gold_gender", "gold_source", "expected_form", "correct", "error_type",
-    "noun_ending", "predictable", "plural_flag", "self_corrected",
-    "excluded", "exclusion_code", "coder", "notes",
+    "noun_gender", "expected_form", "correct", "error_direction",
+    "noun_cue", "cue_support", "pred_class", "stressed_a", "is_plural",
+    "excluded", "exclusion_code", "notes",
 ]
 
-def parse_age(age_str):
-    """'1;09.28' -> months (floor). Returns None if unparseable."""
-    m = re.match(r"^\s*(\d+);(\d+)?(?:\.(\d+))?", age_str or "")
+def parse_age(s):
+    """'2;06.15' -> 30.49 months (decimal, never floored). None if unparseable."""
+    m = re.match(r"^\s*(\d+);(\d+)?(?:\.(\d+))?", s or "")
     if not m:
         return None
-    return int(m.group(1)) * 12 + int(m.group(2) or 0)
+    return round(int(m.group(1)) * 12 + int(m.group(2) or 0) + int(m.group(3) or 0) / 30.4375, 2)
 
 def age_bin(months):
-    if months is None: return "unknown"
-    if months < 30: return "<2;6"
-    if months < 36: return "2;6-2;11"
-    if months < 42: return "3;0-3;5"
-    if months < 48: return "3;6-3;11"
-    if months < 60: return "4;0-4;11"
-    return "5;0+"
+    """6-month bins, e.g. 2;06-2;11."""
+    if months is None:
+        return "unknown"
+    s = int(months // 6) * 6
+    e = s + 5
+    return f"{s // 12};{s % 12:02d}-{e // 12};{e % 12:02d}"
 
 def read_cha(path):
-    """Return (header_lines, [(line_number, speaker, text), ...])."""
-    headers, utts = [], []
-    cur = None
+    headers, utts, cur = [], [], None
     with open(path, encoding="utf-8", errors="replace") as f:
         for n, raw in enumerate(f, 1):
             line = raw.rstrip("\n")
@@ -81,9 +91,9 @@ def read_cha(path):
                 m = re.match(r"^\*([A-Za-z0-9]+):\s*(.*)$", line)
                 cur = [n, m.group(1), m.group(2)] if m else None
             elif line.startswith("%"):
-                continue                      # dependent tier
+                continue
             elif line.startswith("\t") or line.startswith(" "):
-                if cur: cur[2] += " " + line.strip()   # continuation line
+                if cur: cur[2] += " " + line.strip()
         if cur: utts.append(cur)
     return headers, [tuple(u) for u in utts]
 
@@ -97,66 +107,79 @@ def child_info(headers, fname, corpus):
             m = re.search(r"CHI\s+(\S+)\s+(?:Target_Child|Child)", h)
             if m and m.group(1) not in ("Target_Child", "Child"): name = m.group(1)
     if not name:
-        stem = re.sub(r"\d+.*$", "", os.path.splitext(fname)[0])  # clemence42 -> clemence
-        name = stem or corpus
+        name = re.sub(r"\d+.*$", "", os.path.splitext(fname)[0]) or corpus
     return age, name
 
 def tokenize(text):
     text = re.sub(r"\x15[^\x15]*\x15", " ", text)       # timing bullets
-    text = re.sub(r"\[[^\]]*\]", " ", text)             # [: x] [/] etc.
+    text = re.sub(r"\[[^\]]*\]", " ", text)             # [: x] [/] [*] etc.
     text = re.sub(r"[<>]", " ", text)
     text = re.sub(r"&=\S+|&[-~+]?\S+", " ", text)       # gestures / fragments
     text = re.sub(r"[.!?,;:\"“”]+", " ", text)
-    return text.split()
+    return [t for t in text.split() if re.search(r"\w", t)]
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", choices=["fr", "es"], required=True)
     ap.add_argument("--root", required=True)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--max-age-months", type=int, default=None)
+    ap.add_argument("--min-age-months", type=float, default=None)
+    ap.add_argument("--max-age-months", type=float, default=None)
     a = ap.parse_args()
 
-    dets = DETS[a.lang]
+    dets, adjs, nonnoun = DETS[a.lang], PRENOM_ADJ[a.lang], NOT_NOUN[a.lang]
     prefix = "FR" if a.lang == "fr" else "SP"
-    rows, counts, kids = [], defaultdict(int), defaultdict(set)
-    nfiles = 0
+    rows, counts, kids, ages, nfiles = [], defaultdict(int), defaultdict(set), defaultdict(list), 0
 
     for dirpath, _, files in os.walk(a.root):
         for fn in sorted(files):
             if not fn.endswith(".cha"): continue
             nfiles += 1
-            path = os.path.join(dirpath, fn)
             corpus = os.path.basename(dirpath)
-            headers, utts = read_cha(path)
+            headers, utts = read_cha(os.path.join(dirpath, fn))
             months, child = child_info(headers, fn, corpus)
-            if a.max_age_months is not None and months is not None and months > a.max_age_months:
-                continue
+            if months is not None:
+                ages[corpus].append(months)
+                if a.min_age_months is not None and months < a.min_age_months: continue
+                if a.max_age_months is not None and months > a.max_age_months: continue
             for ln, spk, text in utts:
                 if spk != "CHI": continue
                 toks = tokenize(text)
                 for i, tok in enumerate(toks[:-1]):
                     low = tok.lower()
                     if low not in dets: continue
-                    noun = toks[i + 1]
+                    cat = dets[low]
+                    j, skipped = i + 1, []
+                    while j < len(toks) - 1 and toks[j].lower() in adjs:   # skip prenominal adjective
+                        skipped.append(toks[j]); j += 1
+                    noun = re.sub(r"@\w+$", "", toks[j])
+                    nl = noun.lower()
+                    # det followed by another det = repetition / false start -> not a token
+                    if nl in dets and cat != "possessive" and dets[nl] != "possessive":
+                        continue
                     excl, code, note = 0, "", []
-                    if re.search(r"\b(xxx|yyy|www)\b", text): excl, code = 1, "E3"
+                    if skipped: note.append("adjective skipped: " + " ".join(skipped))
+                    if nl in UNINTEL:
+                        excl, code = 1, "E3"
+                    elif nl in nonnoun:
+                        excl, code = 1, "E2"; note.append("next word not a noun (pronoun/numeral?)")
+                    elif a.lang == "fr" and low in FR_ELISION_DETS:
+                        if nl[:1] in FR_VOWELS:
+                            excl, code = 1, "E1"
+                        elif nl[:1] == "h":
+                            note.append("h-initial: check h muet (E1) vs h aspire (keep)")
                     if "(" in tok or "(" in noun or ")" in noun:
                         note.append("parentheses: check transcriber convention")
-                    if a.lang == "fr" and low in FR_ELISION_DETS and noun[:1].lower() in VOWELS:
-                        excl, code = 1, "E1"
-                    rid = f"{prefix}_{len(rows) + 1:05d}"
                     rows.append({
-                        "token_id": rid, "language": prefix, "corpus": corpus, "file": fn,
-                        "child_id": child, "age_months": months if months is not None else "",
+                        "token_id": f"{prefix}_{corpus}_{len(rows) + 1:05d}", "language": prefix,
+                        "corpus": corpus, "file": fn, "child": child,
+                        "age_months": months if months is not None else "",
                         "age_bin": age_bin(months), "line_number": ln, "utterance": text,
-                        "category": dets[low], "child_form": low, "noun": noun,
-                        "noun_lemma": "", "gold_gender": "", "gold_source": "",
-                        "expected_form": "", "correct": "", "error_type": "",
-                        "noun_ending": noun[-1:].lower(), "predictable": "",
-                        "plural_flag": 1 if (a.lang == "es" and low in SP_PLURAL) else 0,
-                        "self_corrected": "", "excluded": excl, "exclusion_code": code,
-                        "coder": "", "notes": "; ".join(note),
+                        "category": cat, "child_form": low, "noun": noun,
+                        "noun_lemma": "", "noun_gender": "", "expected_form": "", "correct": "",
+                        "error_direction": "", "noun_cue": "", "cue_support": "", "pred_class": "",
+                        "stressed_a": "", "is_plural": 1 if (a.lang == "es" and low in SP_PLURAL) else 0,
+                        "excluded": excl, "exclusion_code": code, "notes": "; ".join(note),
                     })
                     counts[(corpus, age_bin(months))] += 1
                     kids[(corpus, age_bin(months))].add(child)
@@ -166,7 +189,10 @@ def main():
         w.writeheader(); w.writerows(rows)
 
     print(f"\nRead {nfiles} .cha files -> {len(rows)} candidate tokens -> {a.out}\n")
-    print(f"{'corpus':<20}{'age bin':<12}{'tokens':>8}{'children':>10}")
+    print("File ages per corpus (months, before any cap):")
+    for c in sorted(ages):
+        print(f"  {c:<20} min {min(ages[c]):.2f}  max {max(ages[c]):.2f}  files {len(ages[c])}")
+    print(f"\n{'corpus':<20}{'age bin':<12}{'tokens':>8}{'children':>10}")
     for (c, b) in sorted(counts):
         print(f"{c:<20}{b:<12}{counts[(c, b)]:>8}{len(kids[(c, b)]):>10}")
 
