@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="010108" corpus="Ines" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>010108</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045108-1</md>
+  </metadata>
+  <participants>
+    <participant id="MOT">
+      <role>Mother</role>
+      <name>Mutter von Ines</name>
+      <sex>female</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>Ines</name>
+      <age>P1Y1M8D</age>
+    </participant>
+    <participant id="ADU">
+      <role>Target_Adult</role>
+      <name>Interviewer</name>
+      <sex>female</sex>
+      <languages>spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="MOT" id="u0">
+      <orthography>
+        <u>
+          <w>Deja</w>
+          <w>la</w>
+          <w>alfombra</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="2000.0" end="8699.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u1">
+      <orthography>
+        <u>
+          <w>Ah</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="8699.0" end="11892.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u2">
+      <orthography>
+        <u>
+          <w>Tu</w>
+          <w>te</w>
+          <w>das</w>
+          <w>cuenta</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="8699.0" end="11892.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u3">
+      <orthography>
+        <u>
+          <w>Ah</w>
+          <w>ven</w>
+          <w>aquí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="11892.0" end="1899050.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u4">
+      <orthography>
+        <u>
+          <w untranscribed="untranscribed">www</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="11892.0" end="1899050.0" unit="ms"/>
+    </r>
+  </transcript>
+</session>

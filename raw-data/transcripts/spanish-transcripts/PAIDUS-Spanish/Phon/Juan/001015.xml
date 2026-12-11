@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="001015" corpus="Juan" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>001015</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045163-1</md>
+  </metadata>
+  <participants>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>Juan</name>
+      <age>P10M15D</age>
+    </participant>
+    <participant id="MOT">
+      <role>Mother</role>
+      <name>Mutter von uan</name>
+      <sex>female</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="ANO">
+      <role>Adult</role>
+      <name>Antonio</name>
+      <sex>male</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+    <td tierName="lang" type="default" excludeFromAlignment="true"/>
+    <td tierName="type" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+    <tierView tierName="lang" visible="true" locked="false" font="default"/>
+    <tierView tierName="type" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Situation">
+      <tierData><tw>Maher</tw><tw>und</tw><tw>die</tw><tw>Mutter</tw><tw>sitzen</tw><tw>am</tw><tw>Boden.</tw><tw>Sie</tw><tw>spielen</tw><tw>mit</tw><tw>kleinen</tw><tw>Plastikgefäßen.</tw><tw>Maher</tw><tw>schaut</tw><tw>Int.</tw><tw>an.</tw></tierData>
+    </comment>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u0">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <w>Maher</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="144001.0" end="145641.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u1">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>tal</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="145641.0" end="147281.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u2">
+      <orthography>
+        <u>
+          <w>Dí</w>
+          <w>hola</w>
+          <w>hijo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="148101.0" end="397038.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u3">
+      <orthography>
+        <u>
+          <w>Dí</w>
+          <w>hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="397038.0" end="562996.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u4">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <w>y</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="728955.0" end="773554.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u5">
+      <orthography>
+        <u>
+          <w>Ya</w>
+          <w>está</w>
+          <w>todavia</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="818154.0" end="818956.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u6">
+      <orthography>
+        <u>
+          <w type="omission" untranscribed="untranscribed">www</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="818956.0" end="922759.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+  </transcript>
+</session>

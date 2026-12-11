@@ -1,0 +1,746 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="010201" corpus="Miguel" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>010201</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045225-1</md>
+  </metadata>
+  <participants>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>Miguel</name>
+      <sex>male</sex>
+      <age>P1Y2M1D</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="IN1">
+      <role>Investigator</role>
+      <name>INT1</name>
+      <sex>female</sex>
+      <languages>spa</languages>
+    </participant>
+    <participant id="IN2">
+      <role>Investigator</role>
+      <name>INT2</name>
+      <sex>female</sex>
+      <languages>spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+    <td tierName="type" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+    <tierView tierName="type" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="IN2" id="u0">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>Sacar</w>
+          <w>tu</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="1999.0" unit="ms"/>
+    </r>
+    <r speaker="IN1" id="u1">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>bonito</w>
+          <w>es</w>
+          <w>esto</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1999.0" end="4201.0" unit="ms"/>
+    </r>
+    <r speaker="IN1" id="u2">
+      <orthography>
+        <u>
+          <w>Ah</w>
+          <w>qué</w>
+          <w>es</w>
+          <w>esto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="4201.0" end="7500.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u3">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="7500.0" end="10411.0" unit="ms"/>
+    </r>
+    <r speaker="IN1" id="u4">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>poco</w>
+          <w>ma</w>
+          <w>durovamos</w>
+          <w>a</w>
+          <w>ver</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="10411.0" end="30789.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u5">
+      <orthography>
+        <u>
+          <w>Jahaha</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="30789.0" end="31586.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u6">
+      <orthography>
+        <u>
+          <w>aha</w>
+          <w>Que</w>
+          <w>es</w>
+          <w>estos</w>
+          <w>Miguel</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="31586.0" end="35569.0" unit="ms"/>
+    </r>
+    <r speaker="IN1" id="u7">
+      <orthography>
+        <u>
+          <w>aver</w>
+          <w>aver</w>
+          <w>otra</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="35569.0" end="37959.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u8">
+      <orthography>
+        <u>
+          <w>hmrrrrr</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="37959.0" end="40534.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u9">
+      <orthography>
+        <u>
+          <w>Es</w>
+          <w>una</w>
+          <w>torre</w>
+          <w>Aver</w>
+          <w>mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="40534.0" end="53412.0" unit="ms"/>
+    </r>
+    <r speaker="IN2" id="u10">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>Miguel</w>
+          <w>busca</w>
+          <w>el</w>
+          <w>pájaro</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="53412.0" end="66290.0" unit="ms"/>
+    </r>
+    <r speaker="IN1" id="u11">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>cebra</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="66290.0" end="71441.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u12">
+      <orthography>
+        <u>
+          <w>eheee</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="71441.0" end="73455.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u13">
+      <orthography>
+        <u>
+          <w>Que</w>
+          <w>es</w>
+          <w>esto</w>
+          <w>Miguel</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="73455.0" end="81509.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u14">
+      <orthography>
+        <u>
+          <w>Jahma</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="81509.0" end="87687.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u15">
+      <orthography>
+        <u>
+          <w>Muchas</w>
+          <w>gracias</w>
+          <w>Esto</w>
+          <w>es</w>
+          <w>un</w>
+          <w>tigre</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="87687.0" end="124752.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u16">
+      <orthography>
+        <u>
+          <w>uhmmi</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="124752.0" end="132762.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Miguel</tw><tw>sagt</tw><tw>nur</tw><tw>Laute</tw></tierData>
+    </comment>
+    <r speaker="IN1" id="u17">
+      <orthography>
+        <u>
+          <w>Este</w>
+          <w>es</w>
+          <w>el</w>
+          <w>elefante</w>
+          <w>Y</w>
+          <w>ahora</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="132762.0" end="180820.0" unit="ms"/>
+    </r>
+    <r speaker="IN2" id="u18">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>girafa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="180820.0" end="196839.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u19">
+      <orthography>
+        <u>
+          <w>haiiii</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="196839.0" end="200196.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u20">
+      <orthography>
+        <u>
+          <w>aqui</w>
+          <w>hay</w>
+          <w>dibujos</w>
+          <w>pintados</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="200196.0" end="213624.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u21">
+      <orthography>
+        <u>
+          <w>mmmm</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="213624.0" end="213919.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u22">
+      <orthography>
+        <u>
+          <w>esto</w>
+          <w>es</w>
+          <w>una</w>
+          <w>escalera</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="213919.0" end="215100.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u23">
+      <orthography>
+        <u>
+          <w>prrrrnnprnnnnn</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="215100.0" end="246668.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Miguel</tw><tw>macht</tw><tw>so</tw><tw>wie</tw><tw>ein</tw><tw>Motorad</tw></tierData>
+    </comment>
+    <r speaker="IN1" id="u24">
+      <orthography>
+        <u>
+          <w>estos</w>
+          <w>son</w>
+          <w>los</w>
+          <w>microfonos</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="246668.0" end="274890.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u25">
+      <orthography>
+        <u>
+          <w>hmmm</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="274890.0" end="290496.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u26">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>payaso</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="290496.0" end="321708.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u27">
+      <orthography>
+        <u>
+          <w>hmmmneniiikmmmm</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="321708.0" end="358414.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u28">
+      <orthography>
+        <u>
+          <w>Y</w>
+          <w>esto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="358414.0" end="387159.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u29">
+      <orthography>
+        <u>
+          <w>Jamii</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="387159.0" end="394759.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u30">
+      <orthography>
+        <u>
+          <w>florez</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="394759.0" end="402358.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u31">
+      <orthography>
+        <u>
+          <w>Jaaaaahimamá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="402358.0" end="430287.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u32">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>está</w>
+          <w>mamá</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="430287.0" end="434282.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u33">
+      <orthography>
+        <u>
+          <w>mmm</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="434282.0" end="437003.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u34">
+      <orthography>
+        <u>
+          <w>Quien</w>
+          <w>está</w>
+          <w>allí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="437003.0" end="445168.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u35">
+      <orthography>
+        <u>
+          <w>maprrrrrrraaaaaaaapirinminiimmmmmmaaaaaapruuun</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="445168.0" end="1085254.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u36">
+      <orthography>
+        <u>
+          <w>Aver</w>
+          <w>quién</w>
+          <w>es</w>
+          <w>el</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1085254.0" end="1131309.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u37">
+      <orthography>
+        <u>
+          <w>Mamámamá</w>
+          <w>mamáhemi</w>
+          <w>prr</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1131309.0" end="1208400.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u38">
+      <orthography>
+        <u>
+          <w>quién</w>
+          <w>es</w>
+          <w>esto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1208400.0" end="1226472.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u39">
+      <orthography>
+        <u>
+          <w>nena</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1226472.0" end="1258936.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u40">
+      <orthography>
+        <u>
+          <w>hola</w>
+          <w>cómo</w>
+          <w>hace</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1258936.0" end="1356326.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>sie</tw><tw>lesen</tw><tw>ein</tw><tw>Buch</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u41">
+      <orthography>
+        <u>
+          <w>hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1356326.0" end="1358572.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u42">
+      <orthography>
+        <u>
+          <w>muy</w>
+          <w>bien</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1358572.0" end="1363064.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u43">
+      <orthography>
+        <u>
+          <w>hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1363064.0" end="1402520.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u44">
+      <orthography>
+        <u>
+          <w>se</w>
+          <w>va</w>
+          <w>el</w>
+          <w>conejo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1402520.0" end="1560345.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Miguel</tw><tw>weint</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u45">
+      <orthography>
+        <u>
+          <w>mmmmmmm</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1599801.0" end="1606161.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u46">
+      <orthography>
+        <u>
+          <w>se</w>
+          <w>soltó</w>
+          <w>el</w>
+          <w>conejo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1606161.0" end="1631600.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u47">
+      <orthography>
+        <u>
+          <w>holaaaaaaaaaa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1631600.0" end="2004664.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u48">
+      <orthography>
+        <u>
+          <w>dónde</w>
+          <w>está</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="2004664.0" end="2126749.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u49">
+      <orthography>
+        <u>
+          <w>prrrrrrrmeome</w>
+          <w>prrnuwua</w>
+          <w>wuauwua</w>
+          <w>wuattami</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="2126749.0" end="2285100.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u50">
+      <orthography>
+        <u>
+          <w>como</w>
+          <w>hace</w>
+          <w>el</w>
+          <w>gato</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="2285100.0" end="2311447.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u51">
+      <orthography>
+        <u>
+          <w>mamea</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="2311447.0" end="2321060.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u52">
+      <orthography>
+        <u>
+          <w>omo</w>
+          <w>hace</w>
+          <w>el</w>
+          <w>perro</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="2321060.0" end="2359510.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u53">
+      <orthography>
+        <u>
+          <w>wua</w>
+          <w>wua</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="2359510.0" end="2378736.0" unit="ms"/>
+    </r>
+    <r speaker="IN1" id="u54">
+      <orthography>
+        <u>
+          <w>Que</w>
+          <w>es</w>
+          <w>esto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="2378736.0" end="2383093.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u55">
+      <orthography>
+        <u>
+          <w>mamimamia</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="2383093.0" end="2496010.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IN1" id="u56">
+      <orthography>
+        <u>
+          <w>que</w>
+          <w>es</w>
+          <w>esto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="2496010.0" end="2699843.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u57">
+      <orthography>
+        <u>
+          <w>Jagua</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="2699843.0" end="2700543.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+  </transcript>
+</session>

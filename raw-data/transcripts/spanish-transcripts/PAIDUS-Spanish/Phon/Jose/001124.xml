@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="001124" corpus="Jose" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>001124</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045146-1</md>
+  </metadata>
+  <participants>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>osé</name>
+      <age>P11M24D</age>
+    </participant>
+    <participant id="ANO">
+      <role>Adult</role>
+      <name>Antonio</name>
+      <sex>male</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Situation">
+      <tierData><tw>Die</tw><tw>Aufnahme</tw><tw>beginnt</tw><tw>im</tw><tw>Wohnzimmer.</tw><tw>Man</tw><tw>sieht</tw><tw>ein</tw><tw>großes</tw><tw>Puppenhaus</tw><tw>und</tw><tw>einen</tw><tw>Teddybären</tw><tw>am</tw><tw>Boden.</tw></tierData>
+    </comment>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u0">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>me</w>
+          <w>cojas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="4300.0" end="7500.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u1">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>Alberto</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="7500.0" end="11249.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u2">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="11249.0" end="13124.0" unit="ms"/>
+    </r>
+  </transcript>
+</session>

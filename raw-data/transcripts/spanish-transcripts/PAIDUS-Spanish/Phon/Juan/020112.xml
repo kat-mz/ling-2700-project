@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="020112" corpus="Juan" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>020112</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045172-1</md>
+  </metadata>
+  <participants>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>Juan</name>
+      <age>P2Y1M12D</age>
+    </participant>
+    <participant id="MOT">
+      <role>Mother</role>
+      <name>Mutter von uan</name>
+      <sex>female</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="ANO">
+      <role>Adult</role>
+      <name>Antonio</name>
+      <sex>male</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+    <td tierName="lang" type="default" excludeFromAlignment="true"/>
+    <td tierName="type" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+    <tierView tierName="lang" visible="true" locked="false" font="default"/>
+    <tierView tierName="type" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="MOT" id="u0">
+      <orthography>
+        <u>
+          <w>Pero</w>
+          <w>casi</w>
+          <w>se</w>
+          <w>vee</w>
+          <w>muy</w>
+          <w>mal</w>
+          <w>el</w>
+          <w>cuento</w>
+          <w>pon</w>
+          <w>el</w>
+          <w>derecho</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="900.0" end="3400.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u1">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="3400.0" end="5300.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u2">
+      <orthography>
+        <u>
+          <w>Al</w>
+          <w>revés</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="5300.0" end="6900.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u3">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="6900.0" end="8500.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u4">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>veo</w>
+          <w>no</w>
+          <w>veo</w>
+          <w>no</w>
+          <w>se</w>
+          <w>que</w>
+          <w>hay</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="8500.0" end="13033.0" unit="ms"/>
+    </r>
+  </transcript>
+</session>

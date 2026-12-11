@@ -1,0 +1,1518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="010300" corpus="Miguel" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>010300</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045226-1</md>
+  </metadata>
+  <participants>
+    <participant id="ALM">
+      <role>Adult</role>
+      <name>Almudena</name>
+      <sex>female</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>Miguel</name>
+      <age>P1Y3M</age>
+    </participant>
+    <participant id="ADU">
+      <role>Adult</role>
+      <name>Vater von María</name>
+      <sex>male</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+    <td tierName="syll" type="default" excludeFromAlignment="true"/>
+    <td tierName="type" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+    <tierView tierName="syll" visible="true" locked="false" font="default"/>
+    <tierView tierName="type" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Situation">
+      <tierData><tw>Schritte</tw></tierData>
+    </comment>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="ALM" id="u0">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="2000.9998779296875" end="9500.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Se</tw><tw>oye</tw><tw>lloriquear</tw><tw>a</tw><tw>Miguel;</tw><tw>Int</tw><tw>y</tw><tw>Moth</tw><tw>hablan.</tw></tierData>
+    </comment>
+    <r speaker="ALM" id="u1">
+      <orthography>
+        <u>
+          <w>Hm</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="17000.0" end="18201.0" unit="ms"/>
+    </r>
+    <r speaker="ALM" id="u2">
+      <orthography>
+        <u>
+          <w>La</w>
+          <w>pelota</w>
+          <w>el</w>
+          <w>teléfono</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="18201.0" end="23005.0" unit="ms"/>
+    </r>
+    <r speaker="ALM" id="u3">
+      <orthography>
+        <u>
+          <w>A</w>
+          <w>ver</w>
+          <w>me</w>
+          <w>vas</w>
+          <w>a</w>
+          <w>enseñar</w>
+          <w>al</w>
+          <w>nene</w>
+          <w>ese</w>
+          <w>que</w>
+          <w>te</w>
+          <w>gustaba</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="23005.0" end="37418.0" unit="ms"/>
+    </r>
+    <r speaker="ALM" id="u4">
+      <orthography>
+        <u>
+          <w>Venga</w>
+          <w>búscale</w>
+          <w>corre</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="37418.0" end="41021.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u5">
+      <orthography>
+        <u>
+          <w type="omission">El</w>
+          <w>nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>ɛ</base></ph><ph scType="coda"><base>ŋ</base></ph><stress type="primary"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>ɪ</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1 -1</top>
+          <bottom>0 1 2 3 4</bottom>
+        </pm>
+      </alignment>
+      <segment start="41021.0" end="43509.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CVC.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Se</tw><tw>oye</tw><tw>caer</tw><tw>algo.</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u6">
+      <orthography>
+        <u>
+          <w type="omission">Nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="43509.0" end="44622.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u7">
+      <orthography>
+        <u>
+          <w>Ay</w>
+          <w>el</w>
+          <w>nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="44622.0" end="47962.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Mig</tw><tw>e</tw><tw>Int</tw><tw>suspiran.</tw></tierData>
+    </comment>
+    <r speaker="ALM" id="u8">
+      <orthography>
+        <u>
+          <w>A</w>
+          <w>ver</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="49075.0" end="51301.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u9">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="51301.0" end="52036.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Mig</tw><tw>canta.</tw></tierData>
+    </comment>
+    <r speaker="ADU" id="u10">
+      <orthography>
+        <u>
+          <w>Es</w>
+          <w>que</w>
+          <w>yo</w>
+          <w>no</w>
+          <w>sé</w>
+          <w>si</w>
+          <w>está</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="52036.0" end="57182.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u11">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="57182.0" end="58801.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u12">
+      <orthography>
+        <u>
+          <w>Yo</w>
+          <w>creo</w>
+          <w>que</w>
+          <w>ese</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>no</w>
+          <w>se</w>
+          <w>entera</w>
+          <w>eh</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="58801.0" end="61004.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u13">
+      <orthography>
+        <u>
+          <w>me</w>
+          <w>parece</w>
+          <w>a</w>
+          <w>mí</w>
+          <w>que</w>
+          <w>lo</w>
+          <w>ha</w>
+          <w>dicho</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="61004.0" end="62963.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u14">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="62963.0" end="64410.00390625" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Se</tw><tw>oye</tw><tw>cerrar</tw><tw>una</tw><tw>puerta.</tw></tierData>
+    </comment>
+    <r speaker="ADU" id="u15">
+      <orthography>
+        <u>
+          <w>Mírame</w>
+          <w>a</w>
+          <w>mí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="64410.00390625" end="68751.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Überschneidung.</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u16">
+      <orthography>
+        <u>
+          <w>Nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>ɛ</base></ph><pp type="syllable break"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>ɛ</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="68751.0" end="70945.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u17">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>Mamá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph><base>*</base></ph></pw><pw><ph scType="onset"><base>m</base></ph><ph scType="nucleus"><base>a</base></ph><pp type="syllable break"/><ph scType="onset"><base>m</base></ph><ph scType="nucleus"><base>a</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1</top>
+          <bottom>0</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="70945.0" end="197516.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u18">
+      <orthography>
+        <u>
+          <w>no</w>
+          <w>hay</w>
+          <w>nada</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="197516.0" end="570513.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u19">
+      <orthography>
+        <u>
+          <w>Ah</w>
+          <w>no</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>ʔ</base></ph><ph scType="nucleus"><base>ɐ</base></ph></pw><pw><ph scType="onset"><base>l</base></ph><ph scType="nucleus"><base>o</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="570513.0" end="574070.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV</tw><tw>CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u20">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>el</w>
+          <w>amarillo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="574070.0" end="579406.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u21">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <w>No</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>h</base></ph><ph scType="nucleus"><base>ʊ</base></ph></pw><pw><stress type="primary"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>u</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="579406.0" end="596704.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CVːCV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u22">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>d</base></ph><ph scType="nucleus"><base>ʊ</base></ph><stress type="primary"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>u</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="596704.0" end="605354.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CVːCV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u23">
+      <orthography>
+        <u>
+          <w>Lo</w>
+          <w>abro</w>
+          <w>yo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="605354.0" end="631301.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u24">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>h</base></ph><ph scType="nucleus"><base>a</base></ph><stress type="primary"/><ph scType="onset"><base>m</base></ph><ph scType="nucleus"><base>ɪ</base></ph><ph scType="coda"><base>n</base></ph><pp type="syllable break"/><ph scType="onset"><base>l</base></ph><ph scType="nucleus"><base>a</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1 -1 -1 -1</top>
+          <bottom>0 1 2 3 4 5 6</bottom>
+        </pm>
+      </alignment>
+      <segment start="631301.0" end="654424.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CVC.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u25">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="654424.0" end="677547.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u26">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="677547.0" end="700670.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u27">
+      <orthography>
+        <u>
+          <w>Venga</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>v</base></ph><ph scType="nucleus"><base>ɛ</base></ph><ph scType="coda"><base>ŋ</base></ph><pp type="syllable break"/><ph scType="onset"><base>g</base></ph><ph scType="nucleus"><base>a</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1 -1</top>
+          <bottom>0 1 2 3 4</bottom>
+        </pm>
+      </alignment>
+      <segment start="700670.0" end="707087.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CVC.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ADU" id="u28">
+      <orthography>
+        <u>
+          <w>venga</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="707087.0" end="713503.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u29">
+      <orthography>
+        <u>
+          <w type="omission">Nada</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="713503.0" end="715293.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u30">
+      <orthography>
+        <u>
+          <w type="omission">Nada</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="717082.0" end="721592.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CːCV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u31">
+      <orthography>
+        <u>
+          <w>Hay</w>
+          <w>Nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>h</base></ph><ph scType="diphthong"><base>a</base></ph><ph scType="diphthong"><base>ɪ</base><combining>̯</combining></ph></pw><pw><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>ə</base></ph><pp type="syllable break"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>ɛ</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1</top>
+          <bottom>0 1 2</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="726102.0" end="728015.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CVG.CV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u32">
+      <orthography>
+        <u>
+          <w>Aver</w>
+          <w>el</w>
+          <w>nene</w>
+          <w>no</w>
+          <w>sale</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="728015.0" end="732795.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u33">
+      <orthography>
+        <u>
+          <w>El</w>
+          <w>nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>ʔ</base></ph><ph scType="nucleus"><base>ɛ</base></ph><ph scType="coda"><base>l</base></ph></pw><pw><ph scType="onset"><base>m</base></ph><ph scType="nucleus"><base>ɛ</base></ph><pp type="syllable break"/><ph scType="onset"><base>v</base></ph><ph scType="nucleus"><base>e</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1</top>
+          <bottom>0 1 2</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="732795.0" end="738103.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CVC.CV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u34">
+      <orthography>
+        <u>
+          <w>Nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>œ</base></ph><pp type="syllable break"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>ø</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="740758.0" end="745102.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u35">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>está</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="745102.0" end="753790.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u36">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>no</w>
+          <w>no</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>ʔ</base></ph><ph scType="nucleus"><base>œ</base></ph></pw><pw><stress type="primary"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>œ</base></ph></pw><pw><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>œ</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+        <pm target="-1" actual="2">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="753790.0" end="813738.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u37">
+      <orthography>
+        <u>
+          <w>No</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="813738.0" end="833720.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Miguel</tw><tw>nimmta</tw><tw>das</tw><tw>Telefon</tw><tw>und</tw><tw>wählt</tw><tw>eine</tw><tw>Nummern.</tw></tierData>
+    </comment>
+    <r speaker="ALM" id="u38">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>ojo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="853703.0" end="893668.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u39">
+      <orthography>
+        <u>
+          <w>mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="893668.0" end="911014.0" unit="ms"/>
+    </r>
+    <r speaker="ALM" id="u40">
+      <orthography>
+        <u>
+          <w>Que</w>
+          <w>es</w>
+          <w>esto</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="911014.0" end="963052.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u41">
+      <orthography>
+        <u>
+          <w>Reloj</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>h</base></ph><ph scType="nucleus"><base>œ</base></ph><pp type="syllable break"/><ph scType="onset"><base>l</base></ph><ph scType="nucleus"><base>ɔ</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="963052.0" end="968905.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u42">
+      <orthography>
+        <u>
+          <w>Tic-tac</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>k</base><suffix>ʲ</suffix></ph><ph scType="nucleus"><base>ɪ</base></ph><pp type="syllable break"/><ph scType="onset"><base>t</base><suffix>ʲ</suffix></ph><ph scType="nucleus"><base>ɪ</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="974758.0" end="991317.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u43">
+      <orthography>
+        <u>
+          <w>Está</w>
+          <w>Miguel</w>
+          <w>siß</w>
+          <w>Aver</w>
+          <w>Miguel</w>
+          <w untranscribed="untranscribed">www</w>
+          <w>Hola</w>
+          <w>Miguel</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="991317.0" end="1057555.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u44">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>h</base></ph><ph scType="nucleus"><base>a</base></ph><pp type="syllable break"/><ph scType="onset"><base>j</base></ph><ph scType="nucleus"><base>ɛ</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1057555.0" end="1062895.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u45">
+      <orthography>
+        <u>
+          <w>Hay</w>
+          <w>si</w>
+          <w>yo</w>
+          <w>tengo</w>
+          <w>una</w>
+          <w>casa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1062895.0" end="1094936.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u46">
+      <orthography>
+        <u>
+          <w type="omission">Y</w>
+          <w>ya</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>j</base></ph><ph scType="nucleus"><base>ɛ</base><combining>̯</combining></ph><ph scType="nucleus"><base>a</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1</top>
+          <bottom>0 1 2</bottom>
+        </pm>
+      </alignment>
+      <segment start="1094936.0" end="1095908.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CGVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u47">
+      <orthography>
+        <u>
+          <w>Ya</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>j</base></ph><ph scType="nucleus"><base>a</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="1096394.0" end="1100062.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u48">
+      <orthography>
+        <u>
+          <w>Ya</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>j</base></ph><ph scType="nucleus"><base>a</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="1103729.0" end="1104854.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u49">
+      <orthography>
+        <u>
+          <w>Y</w>
+          <w>ya</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="nucleus"><base>ɪ</base></ph></pw><pw><ph scType="onset"><base>j</base></ph><ph scType="nucleus"><base>ɐ</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1</top>
+          <bottom>0</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="1105978.0" end="1108226.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>V</tw><tw>CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u50">
+      <orthography>
+        <u>
+          <w>Y</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="nucleus"><base>ɪ</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1</top>
+          <bottom>0</bottom>
+        </pm>
+      </alignment>
+      <segment start="1109350.0" end="1139871.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>Vː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u51">
+      <orthography>
+        <u>
+          <w>preparados</w>
+          <w>listos</w>
+          <w>y</w>
+          <w>Algodón</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1139871.0" end="1261957.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u52">
+      <orthography>
+        <u>
+          <w>Ya</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>j</base></ph><ph scType="nucleus"><base>a</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="1261957.0" end="1275863.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u53">
+      <orthography>
+        <u>
+          <w>Mamá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>m</base></ph><ph scType="nucleus"><base>a</base></ph><pp type="syllable break"/><ph scType="onset"><base>m</base></ph><ph scType="nucleus"><base>a</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1289768.0" end="1298746.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Man</tw><tw>hört</tw><tw>eine</tw><tw>Plastiktüte</tw></tierData>
+    </comment>
+    <comment type="Situation">
+      <tierData><tw>es</tw><tw>hört</tw><tw>sich</tw><tw>ein</tw><tw>Flugzeug</tw><tw>im</tw><tw>Hintergrund</tw></tierData>
+    </comment>
+    <r speaker="ALM" id="u54">
+      <orthography>
+        <u>
+          <w>el</w>
+          <w>avión</w>
+          <w>se</w>
+          <w>ha</w>
+          <w>ido</w>
+          <w>por</w>
+          <w>la</w>
+          <w>ventana</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1316703.0" end="1388531.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u55">
+      <orthography>
+        <u>
+          <w>Allí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>ʔ</base></ph><ph scType="nucleus"><base>ɐ</base></ph><pp type="syllable break"/><ph scType="onset"><base>j</base></ph><ph scType="nucleus"><base>ɛ</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1388531.0" end="1390504.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u56">
+      <orthography>
+        <u>
+          <w>Y</w>
+          <w>Dónde</w>
+          <w>está</w>
+          <w>las</w>
+          <w>bolsa</w>
+          <w>de</w>
+          <w>las</w>
+          <w>bolas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1390504.0" end="1406284.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u57">
+      <orthography>
+        <u>
+          <w type="omission">y</w>
+          <w>yay</w>
+          <w>ya</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>ʔ</base></ph><ph scType="nucleus"><base>a</base></ph></pw><pw><ph scType="onset"><base>l</base><phlen>ː</phlen></ph><ph scType="nucleus"><base>ɐ</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="1406284.0" end="1409613.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CːV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u58">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>ya</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1409613.0" end="1411314.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u59">
+      <orthography>
+        <u>
+          <w>Canasta</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>k</base><suffix>ʰ</suffix></ph><ph scType="nucleus"><base>a</base></ph><pp type="syllable break"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>a</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1411314.0" end="1435692.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u60">
+      <orthography>
+        <u>
+          <w>Pies</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>ʔ</base></ph><ph scType="diphthong"><base>a</base></ph><ph scType="diphthong"><base>ɪ</base><combining>̯</combining></ph><ph scType="coda"><base>z</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1460070.0" end="1481768.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CVGCː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ADU" id="u61">
+      <orthography>
+        <u>
+          <w>guardalas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1481768.0" end="1503466.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u62">
+      <orthography>
+        <u>
+          <w>Mamá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>m</base></ph><ph scType="nucleus"><base>e</base></ph><pp type="syllable break"/><ph scType="onset"><base>m</base></ph><ph scType="nucleus"><base>ɐ</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1503466.0" end="1506950.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u63">
+      <orthography>
+        <u>
+          <w>Nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>e</base></ph><pp type="syllable break"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>ɛ</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1510434.0" end="1517742.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u64">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <w>Nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>m</base></ph><ph scType="nucleus"><base>e</base></ph></pw><pw><ph scType="onset"><base>v</base></ph><ph scType="nucleus"><base>e</base></ph><pp type="syllable break"/><ph scType="onset"><base>v</base></ph><ph scType="nucleus"><base>e</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1525050.0" end="1526192.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV</tw><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u65">
+      <orthography>
+        <u>
+          <w>mira</w>
+          <w>que</w>
+          <w>juego</w>
+          <w>más</w>
+          <w>bonito</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1526192.0" end="1531904.0" unit="ms"/>
+    </r>
+    <r speaker="ALM" id="u66">
+      <orthography>
+        <u>
+          <w>eso</w>
+          <w>que</w>
+          <w>es</w>
+          <w>una</w>
+          <w>vaca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1531904.0" end="1537617.0" unit="ms"/>
+    </r>
+    <r speaker="ALM" id="u67">
+      <orthography>
+        <u>
+          <w>Como</w>
+          <w>hace</w>
+          <w>la</w>
+          <w>vaca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1537617.0" end="1542186.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u68">
+      <orthography>
+        <u>
+          <w type="omission">mu</w>
+          <g><w>Be</w><ga type="explanation">! sonido de ovejita</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>b</base></ph><ph scType="nucleus"><base>e</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="1542186.0" end="1617886.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneousimitation</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u69">
+      <orthography>
+        <u>
+          <w>Ay</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>ʔ</base></ph><ph scType="diphthong"><base>ɑ</base></ph><ph scType="diphthong"><base>ɪ</base><combining>̯</combining></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1</top>
+          <bottom>0 1 2</bottom>
+        </pm>
+      </alignment>
+      <segment start="1624328.0" end="1668312.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CVG</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>die</tw><tw>Aufnahme</tw><tw>ist</tw><tw>sehr</tw><tw>leiser,</tw><tw>man</tw><tw>muss</tw><tw>genau</tw><tw>hinhören</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u70">
+      <orthography>
+        <u>
+          <w>Nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>e</base></ph><pp type="syllable break"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>e</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1712297.0" end="1719229.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u71">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>k</base></ph><ph scType="nucleus"><base>i</base><combining>̯</combining></ph><ph scType="nucleus"><base>ɛ</base></ph><ph scType="coda"><base>n</base></ph></pw><pw><ph scType="nucleus"><base>ɛ</base></ph><ph scType="coda"><base>s</base></ph></pw><pw><ph scType="nucleus"><base>ɛ</base></ph><ph scType="coda"><base>s</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+        <pm target="-1" actual="2">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="1726162.0" end="1733094.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CGVC</tw><tw>VC.VC</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ALM" id="u72">
+      <orthography>
+        <u>
+          <w>ese</w>
+          <w>quien</w>
+          <w>es</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1733094.0" end="1753891.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u73">
+      <orthography>
+        <u>
+          <w>Vaca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>v</base></ph><ph scType="nucleus"><base>a</base></ph><pp type="syllable break"/><ph scType="onset"><base>v</base></ph><ph scType="nucleus"><base>a</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1753891.0" end="1757755.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u74">
+      <orthography>
+        <u>
+          <w>Vaca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>v</base></ph><ph scType="nucleus"><base>ɐ</base></ph><pp type="syllable break"/><ph scType="onset"><base>g</base></ph><ph scType="nucleus"><base>ɐ</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1761618.0" end="1765481.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u75">
+      <orthography>
+        <u>
+          <g><w>Be</w><ga type="explanation">! sonido de ovejita</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>v</base></ph><ph scType="nucleus"><base>e</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+      </alignment>
+      <segment start="1769345.0" end="1774337.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u76">
+      <orthography>
+        <u>
+          <w>Nene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>ə</base></ph><pp type="syllable break"/><ph scType="onset"><base>n</base></ph><ph scType="nucleus"><base>e</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1775585.0" end="1891056.0" unit="ms"/>
+      <userTier name="syll">
+        <tierData><tw>CV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+  </transcript>
+</session>

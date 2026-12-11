@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="010209" corpus="Juan" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>010209</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045166-1</md>
+  </metadata>
+  <participants>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>Juan</name>
+      <age>P1Y2M9D</age>
+    </participant>
+    <participant id="MOT">
+      <role>Mother</role>
+      <name>Mutter von uan</name>
+      <sex>female</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="IN6">
+      <role>Investigator</role>
+      <name>Interviewer</name>
+      <sex>female</sex>
+      <languages>spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+    <td tierName="lang" type="default" excludeFromAlignment="true"/>
+    <td tierName="type" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+    <tierView tierName="lang" visible="true" locked="false" font="default"/>
+    <tierView tierName="type" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Situation">
+      <tierData><tw>Maher</tw><tw>nimmt</tw><tw>eine</tw><tw>Kassette</tw><tw>in</tw><tw>die</tw><tw>Hand</tw><tw>und</tw><tw>führt</tw><tw>sie</tw><tw>an</tw><tw>den</tw><tw>Mund.</tw><tw>Er</tw><tw>hält</tw><tw>der</tw><tw>Mutter</tw><tw>die</tw><tw>Cassette</tw><tw>hin,</tw><tw>sie</tw><tw>nimmt</tw><tw>die</tw><tw>Kassette.</tw></tierData>
+    </comment>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="MOT" id="u0">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>es</w>
+          <w>eso</w>
+          <w>Maher</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="17000.0" end="19034.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u1">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>es</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="19034.0" end="20050.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u2">
+      <orthography>
+        <u>
+          <w untranscribed="untranscribed">www</w>
+          <w>Dónde</w>
+          <w>se</w>
+          <w>pone</w>
+          <w>la</w>
+          <w>música</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="20050.0" end="23100.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u3">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="23100.0" end="26950.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Maher</tw><tw>krabbelt</tw><tw>durch</tw><tw>den</tw><tw>Raum</tw><tw>und</tw><tw>ergreift</tw><tw>ein</tw><tw>Auto</tw><tw>und</tw><tw>hält</tw><tw>es</tw><tw>der</tw><tw>Mutter</tw><tw>hin.</tw></tierData>
+    </comment>
+    <r speaker="MOT" id="u4">
+      <orthography>
+        <u>
+          <w>El</w>
+          <w>coche</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="30800.0" end="48564.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u5">
+      <orthography>
+        <u>
+          <w>Venga</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="48564.0" end="57445.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u6">
+      <orthography>
+        <u>
+          <w>Vamos</w>
+          <w>a</w>
+          <w>jugar</w>
+          <w>con</w>
+          <w>el</w>
+          <w>coche</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="57445.0" end="110737.0" unit="ms"/>
+    </r>
+    <r speaker="MOT" id="u7">
+      <orthography>
+        <u>
+          <w>Ven</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="110737.0" end="119619.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u8">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="128501.0078125" end="129300.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u9">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>te</w>
+          <w>enfandes</w>
+          <w>vamos</w>
+          <w>a</w>
+          <w>ver</w>
+          <w>el</w>
+          <w>tren</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="128501.0078125" end="194650.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u10">
+      <orthography>
+        <u>
+          <w>Ehhhhh</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="260000.0" end="260280.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u11">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>quieres</w>
+          <w>agua</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="260560.0" end="261400.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u12">
+      <orthography>
+        <u>
+          <w type="omission">Agua</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="261400.0" end="264150.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u13">
+      <orthography>
+        <u>
+          <w>Te</w>
+          <w>traigo</w>
+          <w>agua</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="266901.0" end="267801.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u14">
+      <orthography>
+        <u>
+          <w type="omission" untranscribed="untranscribed">www</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="267801.0" end="303350.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u15">
+      <orthography>
+        <u>
+          <w>Papá</w>
+          <w>abreme</w>
+          <w>la</w>
+          <w>puerta</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="338899.0" end="341000.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u16">
+      <orthography>
+        <u>
+          <w type="omission">Papá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="341000.0" end="344501.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u17">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>está</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="344501.0" end="345099.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u18">
+      <orthography>
+        <u>
+          <w type="omission">Papá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="345099.0" end="347499.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="MOT" id="u19">
+      <orthography>
+        <u>
+          <w>Papá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="347499.0" end="348200.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u20">
+      <orthography>
+        <u>
+          <w type="omission">Papá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="348200.0" end="454295.0" unit="ms"/>
+      <userTier name="lang">
+        <tierData><tw>Spanish</tw></tierData>
+      </userTier>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u21">
+      <orthography>
+        <u>
+          <w>Uhhhhhh</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="560391.0" end="636781.0" unit="ms"/>
+    </r>
+  </transcript>
+</session>

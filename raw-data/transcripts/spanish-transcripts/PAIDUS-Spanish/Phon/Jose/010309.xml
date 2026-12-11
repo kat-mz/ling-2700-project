@@ -1,0 +1,2896 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="010309" corpus="Jose" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>010309</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045149-1</md>
+  </metadata>
+  <participants>
+    <participant id="ANO">
+      <role>Adult</role>
+      <name>Antonio</name>
+      <sex>male</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>osé</name>
+      <age>P1Y3M9D</age>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+    <td tierName="type" type="default" excludeFromAlignment="true"/>
+    <td tierName="syll" type="default" excludeFromAlignment="true"/>
+    <td tierName="uttn" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+    <tierView tierName="type" visible="true" locked="false" font="default"/>
+    <tierView tierName="syll" visible="true" locked="false" font="default"/>
+    <tierView tierName="uttn" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u0">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="56846.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>sitzt</tw><tw>auf</tw><tw>dem</tw><tw>Sofa</tw><tw>und</tw><tw>zieht</tw><tw>den</tw><tw>Kinderstuhl,</tw><tw>der</tw><tw>davor</tw><tw>steht,</tw><tw>zu</tw><tw>sich</tw><tw>auf</tw><tw>das</tw><tw>Sofa.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u1">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>haces</w>
+          <w>con</w>
+          <w>la</w>
+          <w>silla</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="56846.0" end="57612.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>klettert</tw><tw>vom</tw><tw>Sofa</tw><tw>herunter.Antonio</tw><tw>zeigt</tw><tw>Alberto</tw><tw>ein</tw><tw>Bilderbuch</tw><tw>unde</tw><tw>deutet</tw><tw>auf</tw><tw>das</tw><tw>Bild</tw><tw>einer</tw><tw>Maus.</tw><tw>Alberto</tw><tw>sieht</tw><tw>nicht</tw><tw>in</tw><tw>das</tw><tw>Buch</tw><tw>und</tw><tw>hebt</tw><tw>vom</tw><tw>Boden</tw><tw>eine</tw><tw>Puppe</tw><tw>hoch</tw><tw>und</tw><tw>zeigt</tw><tw>sie</tw><tw>Antonio.</tw><tw>Antonio</tw><tw>nimmt</tw><tw>einen</tw><tw>Plüschhund</tw><tw>hoch</tw><tw>und</tw><tw>lässt</tw><tw>ihn</tw><tw>die</tw><tw>Puppe</tw><tw>begrüssen.</tw><tw>Alberto</tw><tw>läuft</tw><tw>durch</tw><tw>das</tw><tw>Zimmer.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u2">
+      <orthography>
+        <u>
+          <w>Eh</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="57612.0" end="57765.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u3">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>está</w>
+          <w>la</w>
+          <w>silla</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="57765.0" end="58377.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u4">
+      <orthography>
+        <u>
+          <w>Quién</w>
+          <w>es</w>
+          <w>éste</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="58377.0" end="58837.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u5">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="58837.0" end="58990.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u6">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>lo</w>
+          <w>que</w>
+          <w>hay</w>
+          <w>aquí</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="58990.0" end="59755.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u7">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>ɦ</base></ph><ph scType="nucleus"><base>i</base></ph></pw><pw><stress type="primary"/><ph scType="onset"><base>j</base></ph><ph scType="nucleus"><base>ɑ</base></ph><pp type="syllable break"/><ph scType="onset"><base>l</base></ph><ph scType="nucleus"><base>o</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1</top>
+          <bottom>0 1</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="59755.0" end="63474.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CV.CV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>3</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u8">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="63474.0" end="67192.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u9">
+      <orthography>
+        <u>
+          <w>A</w>
+          <w>ver</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="67192.0" end="74629.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u10">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <w>muñeca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="74629.0" end="82065.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u11">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="82065.0" end="85784.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u12">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><stress type="primary"/><ph scType="onset"><base>ʔ</base></ph><ph scType="nucleus"><base>u</base></ph><pp type="syllable break"/><ph scType="onset"><base>ɦ</base></ph><ph scType="nucleus"><base>ə</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="85784.0" end="89185.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>4</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u13">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="89185.0" end="92586.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u14">
+      <orthography>
+        <u>
+          <w>A</w>
+          <w>ver</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="92586.0" end="99387.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u15">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>h</base></ph><ph scType="nucleus"><base>ɐ</base></ph><pp type="syllable break"/><ph scType="onset"><base>j</base></ph><ph scType="nucleus"><base>æ</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="99387.0" end="119612.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>5</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u16">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>es</w>
+          <w>ésto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="119612.0" end="120608.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>hält</tw><tw>das</tw><tw>Buch</tw><tw>Alberto</tw><tw>aufgeschlagen</tw><tw>hin,</tw><tw>man</tw><tw>sieht</tw><tw>eine</tw><tw>Katze</tw><tw>und</tw><tw>einen</tw><tw>Hund.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u17">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>hay</w>
+          <w>aquí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="120608.0" end="121603.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u18">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>qué</w>
+          <pause symbolic-length="simple"/>
+          <w>qué</w>
+          <w>hay</w>
+          <w>aquí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="121603.0" end="126154.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u19">
+      <orthography>
+        <u>
+          <w>Quién</w>
+          <w>es</w>
+          <w>éste</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="126154.0" end="128429.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>deutet</tw><tw>auf</tw><tw>den</tw><tw>Hund.</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u20">
+      <orthography>
+        <u>
+          <w>Perro</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>b</base></ph><ph scType="onset"><base>l</base></ph><ph scType="nucleus"><base>ʊ</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1</top>
+          <bottom>0 1 2</bottom>
+        </pm>
+      </alignment>
+      <segment start="128429.0" end="129472.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CCVː</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>9</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>greift</tw><tw>nach</tw><tw>der</tw><tw>Seite</tw><tw>mit</tw><tw>dem</tw><tw>Hundebild</tw><tw>und</tw><tw>blättert</tw><tw>weiter.</tw><tw>Antonio</tw><tw>deutet</tw><tw>auf</tw><tw>das</tw><tw>Bild</tw><tw>von</tw><tw>der</tw><tw>Maus.</tw><tw>Alberto</tw><tw>zeigt</tw><tw>darauf.</tw><tw>Antonio</tw><tw>deutet</tw><tw>auf</tw><tw>das</tw><tw>Bild</tw><tw>von</tw><tw>einem</tw><tw>Kaninchen.</tw><tw>Alberto</tw><tw>greift</tw><tw>in</tw><tw>das</tw><tw>Buch</tw><tw>und</tw><tw>blättert</tw><tw>zurück.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u21">
+      <orthography>
+        <u>
+          <w>Un</w>
+          <w>perro</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="129472.0" end="131556.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u22">
+      <orthography>
+        <u>
+          <w>Y</w>
+          <w>éste</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="131556.0" end="133640.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u23">
+      <orthography>
+        <u>
+          <w>Es</w>
+          <w>un</w>
+          <w>ratón</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="133640.0" end="136766.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u24">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="136766.0" end="137808.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u25">
+      <orthography>
+        <u>
+          <w>Quién</w>
+          <w>es</w>
+          <w>éste</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="137808.0" end="140934.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u26">
+      <orthography>
+        <u>
+          <w>Conejo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><stress type="primary"/><ph scType="onset"><base>j</base></ph><ph scType="nucleus"><base>ʌ</base><phlen>ː</phlen></ph><ph scType="onset"><base>g</base></ph><ph scType="nucleus"><base>ʌ</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="140934.0" end="143836.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CVːCVː</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>11</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u27">
+      <orthography>
+        <u>
+          <w>Conejo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><stress type="primary"/><ph scType="onset"><base>g</base></ph><ph scType="diphthong"><base>œ</base><phlen>ː</phlen></ph><ph scType="diphthong"><base>u</base><combining>̯</combining></ph><pp type="syllable break"/><ph scType="onset"><base>g</base></ph><ph scType="nucleus"><prefix>ⁿ</prefix><base>o</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1 -1</top>
+          <bottom>0 1 2 3 4</bottom>
+        </pm>
+      </alignment>
+      <segment start="143836.0" end="145787.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CVːG.CV</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>12</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u28">
+      <orthography>
+        <u>
+          <w>Un</w>
+          <w>conejo</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="145787.0" end="149689.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u29">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="149689.0" end="172388.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>blättert</tw><tw>weiter,</tw><tw>man</tw><tw>sieht</tw><tw>wieder</tw><tw>die</tw><tw>Maus</tw><tw>und</tw><tw>ein</tw><tw>anderes</tw><tw>Tier.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u30">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="172388.0" end="172444.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>hält</tw><tw>Alberto</tw><tw>das</tw><tw>Buch</tw><tw>mit</tw><tw>den</tw><tw>Bildern</tw><tw>einer</tw><tw>Ente</tw><tw>und</tw><tw>einer</tw><tw>Henne</tw><tw>hin.</tw><tw>Alberto</tw><tw>nimmt</tw><tw>vom</tw><tw>Boden</tw><tw>ein</tw><tw>kleines</tw><tw>Spielzeugpferd</tw><tw>auf</tw><tw>und</tw><tw>betrachtet</tw><tw>es.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u31">
+      <orthography>
+        <u>
+          <w>Quién</w>
+          <w>es</w>
+          <w>éste</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="172444.0" end="172611.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u32">
+      <orthography>
+        <u>
+          <w>Ven</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="172611.0" end="172667.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u33">
+      <orthography>
+        <u>
+          <w>El</w>
+          <w>gatito</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="172667.0" end="172779.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u34">
+      <orthography>
+        <u>
+          <w>Cómo</w>
+          <w>hace</w>
+          <w>el</w>
+          <w>gatito</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="172779.0" end="173002.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u35">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="173002.0" end="173057.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u36">
+      <orthography>
+        <u>
+          <w>Otros</w>
+          <w>animales</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="173057.0" end="173169.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u37">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>Alberto</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="173169.0" end="173281.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u38">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="173281.0" end="173336.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u39">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>lo</w>
+          <w>que</w>
+          <w>hemos</w>
+          <w>encontrado</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="173336.0" end="173615.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u40">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="173615.0" end="173671.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u41">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>no</w>
+          <w>te</w>
+          <w>has</w>
+          <w>fijado</w>
+          <w>en</w>
+          <w>esto</w>
+          <w>Alberto</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="173671.0" end="174117.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u42">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="174117.0" end="174173.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u43">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="174173.0" end="265175.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u44">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>hay</w>
+          <w>ahí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="265175.0" end="266738.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>zeigt</tw><tw>Alberto</tw><tw>einen</tw><tw>Spielzeugelefanten.</tw><tw>Alberto</tw><tw>schaut</tw><tw>hoch</tw><tw>und</tw><tw>deutet</tw><tw>mit</tw><tw>ausgestrecktem</tw><tw>Arm,</tw><tw>in</tw><tw>dessen</tw><tw>Hand</tw><tw>er</tw><tw>ein</tw><tw>Speilzeug</tw><tw>hält,</tw><tw>in</tw><tw>eine</tw><tw>andere</tw><tw>Richtung.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u45">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>lo</w>
+          <w>que</w>
+          <w>acabo</w>
+          <w>de</w>
+          <w>encontrar</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="266738.0" end="269862.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u46">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="269862.0" end="270383.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u47">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="270383.0" end="270904.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u48">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>no</w>
+          <w>lo</w>
+          <w>ves</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="270904.0" end="272987.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u49">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="272987.0" end="273508.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u50">
+      <orthography>
+        <u>
+          <w>Ah</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="273508.0" end="274029.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u51">
+      <orthography>
+        <u>
+          <w>Quién</w>
+          <w>es</w>
+          <w>éste</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="274029.0" end="275591.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u52">
+      <orthography>
+        <u>
+          <w>Está</w>
+          <w>ahí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>d</base></ph><ph scType="nucleus"><base>ə</base></ph><pp type="syllable break"/><ph scType="onset"><base>d</base></ph><ph scType="nucleus"><base>ə</base></ph></pw><pw><stress type="primary"/><ph scType="onset"><base>d</base></ph><ph scType="nucleus"><base>ɐ</base><phlen>ː</phlen></ph><ph scType="onset"><base>d</base></ph><ph scType="nucleus"><base>y</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+        <pm target="-1" actual="1">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="275591.0" end="277041.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CV.CV.CVːCVː</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>22</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u53">
+      <orthography>
+        <u>
+          <w>Está</w>
+          <w>ahí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="277041.0" end="278491.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u54">
+      <orthography>
+        <u>
+          <w>El</w>
+          <w>qué</w>
+          <w>esta</w>
+          <w>ahí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="278491.0" end="281392.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u55">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="281392.0" end="282331.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>emand</tw><tw>hustet</tw><tw>im</tw><tw>Hintergrund.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u56">
+      <orthography>
+        <u>
+          <w>Quién</w>
+          <w>es</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="282331.0" end="284210.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u57">
+      <orthography>
+        <u>
+          <w>Quién</w>
+          <w>es</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="284210.0" end="286090.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u58">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="286090.0" end="288756.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>steht</tw><tw>auf</tw><tw>und</tw><tw>deutet</tw><tw>in</tw><tw>diesselbe</tw><tw>Richtung.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u59">
+      <orthography>
+        <u>
+          <w>Quién</w>
+          <w>es</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="288756.0" end="294089.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u60">
+      <orthography>
+        <u>
+          <w>Coche</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>g</base></ph><ph scType="nucleus"><base>u</base></ph><ph scType="diphthong"><base>ɐ</base><combining>̯</combining></ph><pp type="syllable break"/><ph scType="diphthong"><base>ʏ</base></ph><ph scType="coda"><base>l</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1 -1</top>
+          <bottom>0 1 2 3 4</bottom>
+        </pm>
+      </alignment>
+      <segment start="294089.0" end="295457.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CVG.VC</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>25</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>nimmt</tw><tw>ein</tw><tw>Auto</tw><tw>auf</tw><tw>und</tw><tw>hält</tw><tw>es</tw><tw>Antonio</tw><tw>hin.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u61">
+      <orthography>
+        <u>
+          <w>El</w>
+          <w>coche</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="295457.0" end="298194.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u62">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="298194.0" end="300272.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>hält</tw><tw>das</tw><tw>Auto</tw><tw>noch</tw><tw>höher.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u63">
+      <orthography>
+        <u>
+          <w>Ah</w>
+          <w>el</w>
+          <w>coche</w>
+          <w>que</w>
+          <w>va</w>
+          <w>con</w>
+          <w>el</w>
+          <w>mando</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="300272.0" end="316902.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>nimmt</tw><tw>das</tw><tw>Auto.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u64">
+      <orthography>
+        <u>
+          <w>Si</w>
+          <w>pero</w>
+          <w>éste</w>
+          <w>no</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="316902.0" end="325217.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u65">
+      <orthography>
+        <u>
+          <w>Hijo</w>
+          <w>éste</w>
+          <w>no</w>
+          <w>funciona</w>
+          <w>con</w>
+          <w>mando</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="325217.0" end="337689.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u66">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="337689.0" end="339009.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>sucht</tw><tw>in</tw><tw>einem</tw><tw>Korb</tw><tw>ein</tw><tw>Spielzeug.</tw><tw>Antonio</tw><tw>hält</tw><tw>eine</tw><tw>Figur,</tw><tw>die</tw><tw>an</tw><tw>einem</tw><tw>Faden</tw><tw>hängt,</tw><tw>hoch.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u67">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="339009.0" end="340329.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u68">
+      <orthography>
+        <u>
+          <w>Oye</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="340329.0" end="341649.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u69">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="341649.0" end="342969.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u70">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="342969.0" end="344290.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u71">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="344290.0" end="356227.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>nimmt</tw><tw>ein</tw><tw>Dominospielstein</tw><tw>hoch</tw><tw>und</tw><tw>zeigt</tw><tw>ihn</tw><tw>Antonio.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u72">
+      <orthography>
+        <u>
+          <w>Aquí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="356227.0" end="368165.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u73">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>hay</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="368165.0" end="392041.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u74">
+      <orthography>
+        <u>
+          <w>Una</w>
+          <w>ficha</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="392041.0" end="415916.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u75">
+      <orthography>
+        <u>
+          <w>Toma</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="415916.0" end="427854.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u76">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>Alberto</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="427854.0" end="429458.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>hält</tw><tw>Alberto</tw><tw>ein</tw><tw>Buch</tw><tw>aufgeschlagen</tw><tw>hin.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u77">
+      <orthography>
+        <u>
+          <w>Uy</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="429458.0" end="430261.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u78">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>es</w>
+          <w>ésto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="430261.0" end="432667.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u79">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="432667.0" end="433470.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u80">
+      <orthography>
+        <u>
+          <w>Papá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="433470.0" end="434076.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>klappt</tw><tw>es</tw><tw>zu.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u81">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="434076.0" end="434682.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>öffnet</tw><tw>es</tw><tw>wieder.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u82">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>quieres</w>
+          <w>el</w>
+          <w>libro</w>
+          <w>tampoco</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="434682.0" end="437712.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u83">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="437712.0" end="438319.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u84">
+      <orthography>
+        <u>
+          <w>Un</w>
+          <w>gorro</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="438319.0" end="439531.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u85">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="439531.0" end="440137.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u86">
+      <orthography>
+        <u>
+          <w>lo</w>
+          <w>que</w>
+          <w>a</w>
+          <w>tí</w>
+          <w>te</w>
+          <w>gusta</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="440137.0" end="443774.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u87">
+      <orthography>
+        <u>
+          <w>Ham</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="443774.0" end="444839.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>beugt</tw><tw>sich</tw><tw>über</tw><tw>die</tw><tw>Abbildung</tw><tw>einer</tw><tw>banane</tw><tw>und</tw><tw>berührt</tw><tw>sie</tw><tw>mit</tw><tw>dem</tw><tw>Mund.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u88">
+      <orthography>
+        <u>
+          <w>Ham</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="444839.0" end="445903.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u89">
+      <orthography>
+        <u>
+          <w>Te</w>
+          <w>comes</w>
+          <w>el</w>
+          <w>plátano</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="445903.0" end="450162.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u90">
+      <orthography>
+        <u>
+          <w>A</w>
+          <w>ver</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="450162.0" end="452292.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u91">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>está</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="452292.0" end="454421.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u92">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="454421.0" end="455486.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u93">
+      <orthography>
+        <u>
+          <w>Ésta</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><stress type="primary"/><ph scType="onset"><base>t</base></ph><ph scType="nucleus"><base>e</base><phlen>ː</phlen></ph><ph scType="onset"><base>t</base></ph><ph scType="nucleus"><base>e</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="455486.0" end="472473.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CVːCVː</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>34</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>fährt</tw><tw>mit</tw><tw>dem</tw><tw>Finger</tw><tw>über</tw><tw>die</tw><tw>Seite.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u94">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="472473.0" end="473561.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u95">
+      <orthography>
+        <u>
+          <w>Un</w>
+          <w>calcetín</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="473561.0" end="475738.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u96">
+      <orthography>
+        <u>
+          <w>Tú</w>
+          <w>tienes</w>
+          <w>calcetines</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="475738.0" end="479003.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u97">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="479003.0" end="480091.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u98">
+      <orthography>
+        <u>
+          <w>Titi</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="480091.0" end="514589.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>sieht</tw><tw>aufmerksam</tw><tw>auf</tw><tw>die</tw><tw>Bilder,</tw><tw>deutet</tw><tw>aber</tw><tw>auf</tw><tw>keins.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u99">
+      <orthography>
+        <u>
+          <w>Uy</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="514589.0" end="515690.96875" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u100">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>está</w>
+          <w>Alberto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="515690.96875" end="518995.96875" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u101">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="518995.96875" end="520378.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>nimmt</tw><tw>den</tw><tw>Korb</tw><tw>ab</tw><tw>und</tw><tw>schaut</tw><tw>hinein.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u102">
+      <orthography>
+        <u>
+          <w>Aquí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="520378.0" end="521760.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>deutet</tw><tw>auf</tw><tw>die</tw><tw>Abbildung</tw><tw>einer</tw><tw>Puppe.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u103">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="521760.0" end="523142.03125" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u104">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>una</w>
+          <w>muñeca</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="523142.03125" end="527288.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u105">
+      <orthography>
+        <u>
+          <w>unv</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="527288.0" end="528865.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>deutet</tw><tw>auf</tw><tw>einen</tw><tw>Bären.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u106">
+      <orthography>
+        <u>
+          <w>Un</w>
+          <w>osito</w>
+          <w>Mira</w>
+          <w>un</w>
+          <w>platito</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="528865.0" end="536748.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>deutet</tw><tw>auf</tw><tw>Teller</tw><tw>und</tw><tw>Löffel.</tw><tw>Alberto</tw><tw>versucht,</tw><tw>weiter</tw><tw>zu</tw><tw>blättern.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u107">
+      <orthography>
+        <u>
+          <w>Y</w>
+          <w>una</w>
+          <w>cuchara</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="536748.0" end="541479.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u108">
+      <orthography>
+        <u>
+          <w>Patito</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>w</base></ph><ph scType="nucleus"><base>a</base><phlen>ː</phlen></ph><ph scType="onset"><base>t</base><suffix>ʲ</suffix></ph><ph scType="nucleus"><base>i</base></ph><stress type="primary"/><ph scType="onset"><base>t</base></ph><ph scType="nucleus"><base>i</base></ph><ph scType="nucleus"><base>ə</base><combining>̯</combining></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1 -1 -1 -1</top>
+          <bottom>0 1 2 3 4 5 6</bottom>
+        </pm>
+      </alignment>
+      <segment start="541479.0" end="544834.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CVːCV.CVG</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>43</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u109">
+      <orthography>
+        <u>
+          <w>Patito</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="544834.0" end="548189.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u110">
+      <orthography>
+        <u>
+          <w>Papá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>b</base></ph><ph scType="nucleus"><base>a</base></ph><stress type="primary"/><ph scType="onset"><base>b</base></ph><ph scType="nucleus"><base>a</base><phlen>ː</phlen></ph><ph scType="coda"><base>h</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1 -1</top>
+          <bottom>0 1 2 3 4</bottom>
+        </pm>
+      </alignment>
+      <segment start="548189.0" end="599082.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>44</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>blättert</tw><tw>weiter.</tw></tierData>
+    </comment>
+    <comment type="Situation">
+      <tierData><tw>geflüstert</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u111">
+      <orthography>
+        <u>
+          <w>A</w>
+          <w>ver</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="599082.0" end="599919.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>bringt</tw><tw>ein</tw><tw>Päckchen</tw><tw>mit</tw><tw>Karten,</tw><tw>Antonio</tw><tw>öffnet</tw><tw>es</tw><tw>und</tw><tw>gibt</tw><tw>Alberto</tw><tw>eine.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u112">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>quieres</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="599919.0" end="600756.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u113">
+      <orthography>
+        <u>
+          <w>Jugar</w>
+          <w>con</w>
+          <w>las</w>
+          <w>cartas</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="600756.0" end="602431.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u114">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="602431.0" end="602850.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u115">
+      <orthography>
+        <u>
+          <w>Un</w>
+          <w>gatito</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="602850.0" end="603687.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u116">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="603687.0" end="621789.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>steckt</tw><tw>ein</tw><tw>Spielzeug</tw><tw>in</tw><tw>seinen</tw><tw>Mund.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u117">
+      <orthography>
+        <u>
+          <w>A</w>
+          <w>ver</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="621789.0" end="622240.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>hält</tw><tw>es</tw><tw>Antonio</tw><tw>entgegen,</tw><tw>er</tw><tw>sieht</tw><tw>sich</tw><tw>suchend</tw><tw>um.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u118">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>haces</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="622240.0" end="622692.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u119">
+      <orthography>
+        <u>
+          <w>Me</w>
+          <w>das</w>
+          <w>la</w>
+          <w>comida</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="622692.0" end="623595.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u120">
+      <orthography>
+        <u>
+          <w>Me</w>
+          <w>das</w>
+          <w>un</w>
+          <w>poquito</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="623595.0" end="624498.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u121">
+      <orthography>
+        <u>
+          <w>Hm</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="624498.0" end="624724.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u122">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>bueno</w>
+          <w>está</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="624724.0" end="625402.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u123">
+      <orthography>
+        <u>
+          <w>Tienes</w>
+          <w>cuchara</w>
+          <w>pero</w>
+          <w>no</w>
+          <w>tienes</w>
+          <w>plato</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="625402.0" end="626757.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u124">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>está</w>
+          <w>tu</w>
+          <w>plato</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="626757.0" end="627660.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u125">
+      <orthography>
+        <u>
+          <w>Tati</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="627660.0" end="629022.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Er</tw><tw>schaut</tw><tw>auf</tw><tw>den</tw><tw>Boden.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u126">
+      <orthography>
+        <u>
+          <w>Sí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="629022.0" end="630384.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u127">
+      <orthography>
+        <u>
+          <w>En</w>
+          <w>dónde</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="630384.0" end="633109.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u128">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>está</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="633109.0" end="635833.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u129">
+      <orthography>
+        <u>
+          <w>Bueno</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="635833.0" end="637195.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u130">
+      <orthography>
+        <u>
+          <w>Y</w>
+          <w>el</w>
+          <w>coche</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="637195.0" end="641282.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u131">
+      <orthography>
+        <u>
+          <w>Coche</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><stress type="primary"/><ph scType="onset"><base>k</base></ph><ph scType="nucleus"><base>œ</base></ph><pp type="syllable break"/><ph scType="onset"><base>ɣ</base></ph><ph scType="nucleus"><base>y</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="641282.0" end="642905.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>50</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>blickt</tw><tw>leicht</tw><tw>suchend.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u132">
+      <orthography>
+        <u>
+          <w>Coche</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="642905.0" end="644528.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>nimmt</tw><tw>ein</tw><tw>Buch</tw><tw>vom</tw><tw>Boden</tw><tw>auf.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u133">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="644528.0" end="646152.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u134">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>el</w>
+          <w>cuento</w>
+          <w>del</w>
+          <w>pulpito</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="646152.0" end="654268.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u135">
+      <orthography>
+        <u>
+          <w>Uy</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="654268.0" end="655891.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u136">
+      <orthography>
+        <u>
+          <w>Pulpito</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><ph scType="onset"><base>ɦ</base></ph><ph scType="nucleus"><base>m</base><combining>̩</combining></ph><stress type="primary"/><ph scType="onset"><base>b</base></ph><ph scType="nucleus"><base>i</base></ph><pp type="syllable break"/><ph scType="onset"><base>t</base></ph><ph scType="nucleus"><base>ɔ</base></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1 -1 -1</top>
+          <bottom>0 1 2 3 4 5</bottom>
+        </pm>
+      </alignment>
+      <segment start="655891.0" end="657631.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CS.CV.CV</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>52</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>deutet</tw><tw>im</tw><tw>Buch</tw><tw>auf</tw><tw>eine</tw><tw>Abbildung</tw><tw>von</tw><tw>einem</tw><tw>Tintenfisch.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u137">
+      <orthography>
+        <u>
+          <w>Pulpito</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="657631.0" end="659371.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>deutet</tw><tw>auf</tw><tw>etwas</tw><tw>anderes</tw><tw>im</tw><tw>Buch.Alberto</tw><tw>schließt</tw><tw>das</tw><tw>Buch.</tw><tw>Antonio</tw><tw>lässt</tw><tw>das</tw><tw>Buch</tw><tw>vor</tw><tw>Albertos</tw><tw>Gesicht,</tw><tw>so</tw><tw>dass</tw><tw>Alberto</tw><tw>durch</tw><tw>ein</tw><tw>Fenster</tw><tw>im</tw><tw>Buch</tw><tw>sehen</tw><tw>kann.</tw><tw>Alberto</tw><tw>nimmt</tw><tw>das</tw><tw>Buch</tw><tw>und</tw><tw>dreht</tw><tw>es</tw><tw>hin</tw><tw>und</tw><tw>her.</tw><tw>Alberto</tw><tw>legt</tw><tw>es</tw><tw>auf</tw><tw>Antonios</tw><tw>Schoß</tw><tw>und</tw><tw>scheint</tw><tw>auf</tw><tw>etwas</tw><tw>darin</tw><tw>zu</tw><tw>deuten.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u138">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>está</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="659371.0" end="662850.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u139">
+      <orthography>
+        <u>
+          <w>Quién</w>
+          <w>es</w>
+          <w>éste</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="662850.0" end="668070.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u140">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="668070.0" end="669810.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u141">
+      <orthography>
+        <u>
+          <w>Uy</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="669810.0" end="671550.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u142">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="671550.0" end="673290.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u143">
+      <orthography>
+        <u>
+          <w>Papá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="673290.0" end="675591.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="CHI" id="u144">
+      <orthography>
+        <u>
+          <w><shortening>Un</shortening>xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="675591.0" end="677180.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>leise</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u145">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="677180.0" end="686979.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u146">
+      <orthography>
+        <u>
+          <w>Muy</w>
+          <w>bien</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="686979.0" end="689184.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>spricht</tw><tw>durch</tw><tw>das</tw><tw>Fenster</tw><tw>im</tw><tw>Buch.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u147">
+      <orthography>
+        <u>
+          <w>Dí</w>
+          <w>hola</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="689184.0" end="691390.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u148">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="691390.0" end="692187.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>sieht</tw><tw>ihn</tw><tw>an.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u149">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="692187.0" end="692984.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u150">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="692984.0" end="696051.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>schaut</tw><tw>durch</tw><tw>das</tw><tw>Fenster.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u151">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="696051.0" end="699118.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u152">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="699118.0" end="702184.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u153">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="702184.0" end="839191.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>beugt</tw><tw>sich</tw><tw>zu</tw><tw>Antonio</tw><tw>vor.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u154">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <w>Alberto</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="839191.0" end="841989.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>hält</tw><tw>die</tw><tw>Puppe</tw><tw>durch</tw><tw>das</tw><tw>Fenster</tw><tw>im</tw><tw>Buch.</tw><tw>Alberto</tw><tw>greift</tw><tw>nach</tw><tw>der</tw><tw>Puppe.</tw><tw>Beide</tw><tw>stehen</tw><tw>auf.</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u155">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="841989.0" end="1132689.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u156">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1132689.0" end="1134338.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>streckt</tw><tw>den</tw><tw>Arm</tw><tw>und</tw><tw>zeigt</tw><tw>auf</tw><tw>etwas.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u157">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>quieres</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1134338.0" end="1137636.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u158">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1137636.0" end="1139286.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u159">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1139286.0" end="1140935.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u160">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1140935.0" end="1142584.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u161">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1142584.0" end="1191077.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u162">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>el</w>
+          <w>pulpito</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1191077.0" end="1192966.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>nimmt</tw><tw>ein</tw><tw>paar</tw><tw>Karten</tw><tw>mit</tw><tw>Tierbildern</tw><tw>drauf,</tw><tw>hält</tw><tw>sie</tw><tw>hoch</tw><tw>und</tw><tw>gibt</tw><tw>Antonio</tw><tw>eine.</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u163">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1192966.0" end="1203204.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u164">
+      <orthography>
+        <u>
+          <w>Los</w>
+          <w>pollitos</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1203204.0" end="1207032.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>hält</tw><tw>Antonio</tw><tw>Karten</tw><tw>hin.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u165">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>la</w>
+          <w>rompas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1207032.0" end="1212775.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u166">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>la</w>
+          <w>rompas</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1212775.0" end="1218517.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>stellt</tw><tw>sich</tw><tw>wieder</tw><tw>auf</tw><tw>das</tw><tw>Sofa</tw><tw>und</tw><tw>schaut</tw><tw>zum</tw><tw>Fenster.</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u167">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1218517.0" end="1270389.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u168">
+      <orthography>
+        <u>
+          <w>Ven</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1270389.0" end="1270434.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>sitzt</tw><tw>am</tw><tw>Boden.</tw><tw>Antonio</tw><tw>baut</tw><tw>Dominosteine</tw><tw>auf.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u169">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>vamos</w>
+          <w>a</w>
+          <w>hacer</w>
+          <w>una</w>
+          <w>montaña</w>
+          <w>con</w>
+          <w>las</w>
+          <w>fichas</w>
+          <w>del</w>
+          <w>dominó</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1270434.0" end="1270929.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u170">
+      <orthography>
+        <u>
+          <w>Yo</w>
+          <w>las</w>
+          <w>hago</w>
+          <w>y</w>
+          <w>tú</w>
+          <w>las</w>
+          <w>tiras</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1270929.0" end="1271244.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u171">
+      <orthography>
+        <u>
+          <w>Vale</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1271244.0" end="1271289.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u172">
+      <orthography>
+        <u>
+          <w>Muy</w>
+          <w>bien</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1271289.0" end="1271379.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u173">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1271379.0" end="1271424.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u174">
+      <orthography>
+        <u>
+          <w>Yo</w>
+          <w>la</w>
+          <w>hago</w>
+          <w>y</w>
+          <w>tú</w>
+          <w>la</w>
+          <w>tiras</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1271424.0" end="1271739.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u175">
+      <orthography>
+        <u>
+          <w>Eh</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1271739.0" end="1271784.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u176">
+      <orthography>
+        <u>
+          <w>Vamos</w>
+          <w>a</w>
+          <w>ponerlo</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1271784.0" end="1271918.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u177">
+      <orthography>
+        <u>
+          <w>Venga</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1271918.0" end="1271963.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u178">
+      <orthography>
+        <u>
+          <w>Toma</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1271963.0" end="1272008.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u179">
+      <orthography>
+        <u>
+          <w>Ahora</w>
+          <w>pónla</w>
+          <w>tú</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1272008.0" end="1272143.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u180">
+      <orthography>
+        <u>
+          <w>Venga</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1272143.0" end="1272188.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u181">
+      <orthography>
+        <u>
+          <w>Pónla</w>
+          <w>ahí</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1272188.0" end="1272278.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u182">
+      <orthography>
+        <u>
+          <w>Un</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1272278.0" end="1297283.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>legt</tw><tw>einen</tw><tw>Stein</tw><tw>daneben.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u183">
+      <orthography>
+        <u>
+          <w>Yo</w>
+          <w>soy</w>
+          <w>más</w>
+          <w>rápido</w>
+          <w>que</w>
+          <w>tú</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1297283.0" end="1308917.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u184">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1308917.0" end="1347081.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>reißt</tw><tw>mehr</tw><tw>Dominos</tw><tw>um.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u185">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1347081.0" end="1348759.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>hält</tw><tw>Alberto</tw><tw>ein</tw><tw>winziges</tw><tw>Kaninchen</tw><tw>hin,</tw><tw>das</tw><tw>einen</tw><tw>Dominostein</tw><tw>trägt.</tw><tw>Alberto</tw><tw>regaiert</tw><tw>nicht,</tw><tw>leert</tw><tw>einen</tw><tw>Korb</tw><tw>mit</tw><tw>weiteren</tw><tw>Dominos</tw><tw>aus</tw><tw>und</tw><tw>stülpt</tw><tw>sich</tw><tw>den</tw><tw>Korb</tw><tw>über</tw><tw>den</tw><tw>Kopf.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u186">
+      <orthography>
+        <u>
+          <w>El</w>
+          <w>conejito</w>
+          <w>tiene</w>
+          <w>una</w>
+          <w>ficha</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1348759.0" end="1357150.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u187">
+      <orthography>
+        <u>
+          <w>Coco</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <ipaActual>
+        <pho><pw><stress type="primary"/><ph scType="onset"><base>k</base></ph><ph scType="nucleus"><base>œ</base></ph><pp type="syllable break"/><ph scType="onset"><base>k</base></ph><ph scType="nucleus"><base>o</base><phlen>ː</phlen></ph></pw></pho>
+      </ipaActual>
+      <alignment>
+        <pm target="-1" actual="0">
+          <top>-1 -1 -1 -1</top>
+          <bottom>0 1 2 3</bottom>
+        </pm>
+      </alignment>
+      <segment start="1357150.0" end="1358872.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+      <userTier name="syll">
+        <tierData><tw>CV.CVː</tw></tierData>
+      </userTier>
+      <userTier name="uttn">
+        <tierData><tw>132</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u188">
+      <orthography>
+        <u>
+          <w>El</w>
+          <w>coco</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1358872.0" end="1362315.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u189">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>está</w>
+          <w>el</w>
+          <w>coco</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1362315.0" end="1369202.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u190">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>está</w>
+          <w>el</w>
+          <w>coco</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1369202.0" end="1376089.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u191">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1376089.0" end="1450385.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u192">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1450385.0" end="1453020.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>hält</tw><tw>Alberto</tw><tw>eine</tw><tw>kleine</tw><tw>Figur</tw><tw>hin.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u193">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <w>Alberto</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1453020.0" end="1458291.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u194">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1458291.0" end="1631270.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>deutet</tw><tw>auf</tw><tw>etwas,</tw><tw>das</tw><tw>auf</tw><tw>dem</tw><tw>Tisch</tw><tw>vor</tw><tw>ihm</tw><tw>liegt.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u195">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>a</w>
+          <w>la</w>
+          <w>nena</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1631270.0" end="1635368.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>hält</tw><tw>Alberto</tw><tw>eine</tw><tw>kleine</tw><tw>Figur</tw><tw>hin.</tw><tw>Alberto</tw><tw>spielt</tw><tw>mit</tw><tw>etwas</tw><tw>anderem.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u196">
+      <orthography>
+        <u>
+          <w>Llamamos</w>
+          <w>a</w>
+          <w>la</w>
+          <w>abuela</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1635368.0" end="1639467.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u197">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1639467.0" end="1734788.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u198">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>el</w>
+          <w>caballo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1734788.0" end="1735803.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>öffnet</tw><tw>ein</tw><tw>anderes</tw><tw>Bilderbuch.</tw><tw>Antonio</tw><tw>sieht</tw><tw>auf</tw><tw>das</tw><tw>Bild</tw><tw>vom</tw><tw>Pferd.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u199">
+      <orthography>
+        <u>
+          <w>Cómo</w>
+          <w>hace</w>
+          <w>el</w>
+          <w>caballo</w>
+          <w>Alberto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1735803.0" end="1737494.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u200">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1737494.0" end="1740703.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>imitiert</tw><tw>das</tw><tw>Geräusch</tw><tw>vom</tw><tw>Pferd.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u201">
+      <orthography>
+        <u>
+          <w>Muy</w>
+          <w>bien</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1740703.0" end="1742159.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u202">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1742159.0" end="1743242.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="ANO" id="u203">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <w>el</w>
+          <w>caballo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1743242.0" end="1746491.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u204">
+      <orthography>
+        <u>
+          <w>Oye</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1746491.0" end="1747574.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u205">
+      <orthography>
+        <u>
+          <w>Y</w>
+          <w>cómo</w>
+          <w>hace</w>
+          <w>el</w>
+          <w>toro</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1747574.0" end="1752989.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u206">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1752989.0" end="1754216.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>imitiert</tw><tw>das</tw><tw>Geräusch</tw><tw>vom</tw><tw>Stier.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u207">
+      <orthography>
+        <u>
+          <w>Tiene</w>
+          <w>cuernos</w>
+          <w>verdad</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1754216.0" end="1757896.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>deutet</tw><tw>auf</tw><tw>das</tw><tw>Bild</tw><tw>eines</tw><tw>Huhns.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u208">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1757896.0" end="1759122.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u209">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1759122.0" end="1760349.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u210">
+      <orthography>
+        <u>
+          <w>Cómo</w>
+          <w>hace</w>
+          <w>la</w>
+          <w>gallina</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1760349.0" end="1765256.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u211">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1765256.0" end="1766482.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u212">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1766482.0" end="1783988.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>imitiert</tw><tw>das</tw><tw>Geräusch</tw><tw>vom</tw><tw>Huhn.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u213">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1783988.0" end="1784902.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>deutet</tw><tw>auf</tw><tw>ein</tw><tw>Bild</tw><tw>eines</tw><tw>Vogels.</tw><tw>Alberto</tw><tw>greift</tw><tw>nach</tw><tw>dem</tw><tw>Buch,</tw><tw>das</tw><tw>Antonio</tw><tw>gerade</tw><tw>weggelegt</tw><tw>hat.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u214">
+      <orthography>
+        <u>
+          <w>Un</w>
+          <w>pajarito</w>
+          <w>un</w>
+          <w>pez</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1784902.0" end="1788560.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u215">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>quieres</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1788560.0" end="1790388.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u216">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1790388.0" end="1791065.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>imitiert</tw><tw>das</tw><tw>Geräusch</tw><tw>eines</tw><tw>Hundes.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u217">
+      <orthography>
+        <u>
+          <w>Si</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1791065.0" end="1791742.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u218">
+      <orthography>
+        <u>
+          <w>A</w>
+          <w>ver</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1791742.0" end="1793095.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u219">
+      <orthography>
+        <u>
+          <w>Búscale</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1793095.0" end="1793771.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u220">
+      <orthography>
+        <u>
+          <w>Busca</w>
+          <w>el</w>
+          <w>gua-gua</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="1793771.0" end="1796478.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u221">
+      <orthography>
+        <u>
+          <w>Gua-gua</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1796478.0" end="1838288.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>imitation</tw></tierData>
+      </userTier>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>betrachtet</tw><tw>das</tw><tw>Buch</tw><tw>und</tw><tw>zeigt</tw><tw>auf</tw><tw>ein</tw><tw>Vogelbild.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u222">
+      <orthography>
+        <u>
+          <w>Oye</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1838288.0" end="1839003.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Antonio</tw><tw>fragt</tw><tw>Alberto</tw><tw>nach</tw><tw>den</tw><tw>Körperteilen.</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u223">
+      <orthography>
+        <u>
+          <w>Y</w>
+          <w>manos</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1839003.0" end="1840433.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u224">
+      <orthography>
+        <u>
+          <w>Tienes</w>
+          <w>manos</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1840433.0" end="1841862.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u225">
+      <orthography>
+        <u>
+          <w>Si</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="1841862.0" end="1842577.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>Alberto</tw><tw>zeigt</tw><tw>sie</tw><tw>an,</tw><tw>bewegt</tw><tw>seine</tw><tw>Hände</tw><tw>und</tw><tw>streckt</tw><tw>seine</tw><tw>Arme</tw><tw>aus.</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u226">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="1842577.0" end="1848505.0" unit="ms"/>
+      <userTier name="type">
+        <tierData><tw>spontaneous</tw></tierData>
+      </userTier>
+    </r>
+  </transcript>
+</session>

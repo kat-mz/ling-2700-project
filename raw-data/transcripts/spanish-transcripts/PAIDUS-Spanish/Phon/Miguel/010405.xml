@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="010405" corpus="Miguel" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>010405</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045227-1</md>
+  </metadata>
+  <participants>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>Miguel</name>
+      <age>P1Y4M5D</age>
+    </participant>
+    <participant id="ALM">
+      <role>Adult</role>
+      <name>Almudena</name>
+      <sex>female</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="ADU">
+      <role>Adult</role>
+      <name>Vater von María</name>
+      <sex>male</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="LUC">
+      <role>Adult</role>
+      <name>Lucas</name>
+      <sex>female</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="ADU" id="u0">
+      <orthography>
+        <u>
+          <w>Ven</w>
+          <w>aquí</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="2300.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u1">
+      <orthography>
+        <u>
+          <w>Adios</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="2300.0" end="3499.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u2">
+      <orthography>
+        <u>
+          <w>Vamos</w>
+          <w>a</w>
+          <w>jugar</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="3499.0" end="6999.0" unit="ms"/>
+    </r>
+    <comment type="Situation">
+      <tierData><tw>zwei</tw><tw>verschiedene</tw><tw>Sprecherinnen?</tw></tierData>
+    </comment>
+    <r speaker="ADU" id="u3">
+      <orthography>
+        <u>
+          <w>Ven</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="6999.0" end="8165.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u4">
+      <orthography>
+        <u>
+          <w>Dónde</w>
+          <w>están</w>
+          <w>las</w>
+          <w>estrellitas</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="8165.0" end="12831.0" unit="ms"/>
+    </r>
+    <r speaker="ALM" id="u5">
+      <orthography>
+        <u>
+          <w>Sí</w>
+          <w>sí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="12831.0" end="15164.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u6">
+      <orthography>
+        <u>
+          <w>Se</w>
+          <w>han</w>
+          <w>ido</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="15164.0" end="18663.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u7">
+      <orthography>
+        <u>
+          <w>Se</w>
+          <w>han</w>
+          <w>ido</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="18663.0" end="22163.0" unit="ms"/>
+    </r>
+    <r speaker="ADU" id="u8">
+      <orthography>
+        <u>
+          <w>No</w>
+          <w>está</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="22163.0" end="24495.0" unit="ms"/>
+    </r>
+  </transcript>
+</session>

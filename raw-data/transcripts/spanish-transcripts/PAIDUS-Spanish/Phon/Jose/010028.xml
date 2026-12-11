@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="010028" corpus="Jose" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>010028</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045147-1</md>
+  </metadata>
+  <participants>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>osé</name>
+      <age>P1Y28D</age>
+    </participant>
+    <participant id="ANO">
+      <role>Adult</role>
+      <name>Antonio</name>
+      <sex>male</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="ANO" id="u0">
+      <orthography>
+        <u>
+          <w>Que</w>
+          <w>bien</w>
+          <w>qué</w>
+          <w>haces</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="5678.0" end="15001.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u1">
+      <orthography>
+        <u>
+          <w>Hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="15001.0" end="17000.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u2">
+      <orthography>
+        <u>
+          <w>Mira</w>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="17000.0" end="20400.0" unit="ms"/>
+    </r>
+  </transcript>
+</session>

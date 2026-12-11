@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="000926b" corpus="Jose" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1992-01-01</date>
+  <languages>spa</languages>
+  <mediaLocation>000926b</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00045143-1</md>
+  </metadata>
+  <participants>
+    <participant id="CHI">
+      <role>Target_Child</role>
+      <name>osé</name>
+      <age>P9M26D</age>
+    </participant>
+    <participant id="MOT">
+      <role>Mother</role>
+      <name>Mutter von osé</name>
+      <sex>female</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="ANO">
+      <role>Adult</role>
+      <name>Antonio</name>
+      <sex>male</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+    <participant id="LUA">
+      <role>Adult</role>
+      <name>Lucía</name>
+      <sex>female</sex>
+      <age>P35Y</age>
+      <languages>spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <r speaker="CHI" id="u0">
+      <orthography>
+        <u>
+          <g><w untranscribed="untranscribed">www</w><ga type="explanation">! quietscht und kräht</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="300.0" end="25600.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u1">
+      <orthography>
+        <u>
+          <w>Qué</w>
+          <w>pasa</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="25600.0" end="28600.0" unit="ms"/>
+    </r>
+    <r speaker="ANO" id="u2">
+      <orthography>
+        <u>
+          <w>Eh</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="28600.0" end="28900.0" unit="ms"/>
+    </r>
+    <r speaker="CHI" id="u3">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible-with-pho">yyy</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="28900.0" end="34680.0" unit="ms"/>
+    </r>
+  </transcript>
+</session>

@@ -1,0 +1,3551 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session xmlns="https://phon.ca/ns/session" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="bre5_03" corpus="bre" version="2.1" xsi:schemaLocation="https://phon.ca/ns/session https://phon.ca/xml/xsd/session/v2_1/session.xsd">
+  <date>1998-11-26</date>
+  <languages>glg spa</languages>
+  <mediaLocation>bre5_03</mediaLocation>
+  <metadata>
+    <md key="PID">11312/c-00042276-1</md>
+    <md key="Mediatypes">audio, unlinked</md>
+  </metadata>
+  <participants>
+    <participant id="BLA">
+      <role>Investigator</role>
+      <group>Breogán</group>
+      <sex>female</sex>
+      <languages>glg spa</languages>
+    </participant>
+    <participant id="PIL">
+      <role>Investigator</role>
+      <group>Breogán</group>
+      <sex>female</sex>
+      <languages>glg spa</languages>
+    </participant>
+    <participant id="XAQ">
+      <role>Target_Child</role>
+      <name>Xaquín</name>
+      <group>Breogán</group>
+      <sex>male</sex>
+      <age>P2Y2M3D</age>
+      <languages>glg spa</languages>
+    </participant>
+    <participant id="DIA">
+      <role>Target_Child</role>
+      <name>Claudia</name>
+      <group>Breogán</group>
+      <sex>female</sex>
+      <age>P1Y11M11D</age>
+      <languages>glg spa</languages>
+    </participant>
+    <participant id="IRN">
+      <role>Target_Child</role>
+      <name>Irene</name>
+      <group>Breogán</group>
+      <sex>female</sex>
+      <age>P2Y4M10D</age>
+      <languages>glg spa</languages>
+    </participant>
+  </participants>
+  <userTiers>
+    <td tierName="Comments" type="default" excludeFromAlignment="true"/>
+    <td tierName="par" type="default" excludeFromAlignment="true"/>
+    <td tierName="phon" type="default" excludeFromAlignment="true"/>
+    <td tierName="Actions" type="default" excludeFromAlignment="true"/>
+  </userTiers>
+  <tierOrder>
+    <tierView tierName="Orthography" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Target" visible="true" locked="false" font="default"/>
+    <tierView tierName="IPA Actual" visible="true" locked="false" font="default"/>
+    <tierView tierName="Comments" visible="true" locked="false" font="default"/>
+    <tierView tierName="Segment" visible="true" locked="false" font="default"/>
+    <tierView tierName="par" visible="true" locked="false" font="default"/>
+    <tierView tierName="phon" visible="true" locked="false" font="default"/>
+    <tierView tierName="Actions" visible="true" locked="false" font="default"/>
+  </tierOrder>
+  <blindMode>
+    <blindTier>IPA Target</blindTier>
+    <blindTier>IPA Actual</blindTier>
+  </blindMode>
+  <transcript>
+    <comment type="Transcriber">
+      <tierData><tw>CHE</tw></tierData>
+    </comment>
+    <comment type="Types">
+      <tierData><tw>long,</tw><tw>toyplay,</tw><tw>TD</tw></tierData>
+    </comment>
+    <comment type="Location">
+      <tierData><tw>Santiago</tw><tw>de</tw><tw>Compostela</tw></tierData>
+    </comment>
+    <comment type="Situation">
+      <tierData><tw>escuela</tw><tw>infantil</tw></tierData>
+    </comment>
+    <comment type="Activities">
+      <tierData><tw>comentario</tw><tw>de</tw><tw>cartas</tw><tw>y</tw><tw>láminas</tw></tierData>
+    </comment>
+    <comment type="Tape Location">
+      <tierData><tw>5.3</tw></tierData>
+    </comment>
+    <r speaker="BLA" id="u0">
+      <orthography>
+        <u>
+          <w>yo</w>
+          <w>abro</w>
+          <w>aquí</w>
+          <w>una</w>
+          <w>cosa</w>
+          <w>y</w>
+          <w>vosotros</w>
+          <w>me</w>
+          <w>tenéis</w>
+          <w>que</w>
+          <w>decir</w>
+          <w>qué</w>
+          <w>es</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u1">
+      <orthography>
+        <u>
+          <w>vale</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u2">
+      <orthography>
+        <u>
+          <w>tachán</w>
+          <w>que</w>
+          <w>es</w>
+          <w>esto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u3">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>coche</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u4">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>coche</w>
+          <pause symbolic-length="simple"/>
+          <w>y</w>
+          <w>tú</w>
+          <w>que</w>
+          <w>crees</w>
+          <w>que</w>
+          <w>es</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>enseñándole</tw><tw>una</tw><tw>foto</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u5">
+      <orthography>
+        <u>
+          <g><w>atobú</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>atobú=autobús</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u6">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>autobús</w>
+          <w>muy</w>
+          <w>bien</w>
+          <w>y</w>
+          <w>tú</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>refiéndose</tw><tw>a</tw><tw>IRN</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u7">
+      <orthography>
+        <u>
+          <w>autobús</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u8">
+      <orthography>
+        <u>
+          <w>autobús</w>
+          <w>de</w>
+          <w>qué</w>
+          <w>color</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u9">
+      <orthography>
+        <u>
+          <w>azul</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u10">
+      <orthography>
+        <u>
+          <w>no</w>
+          <w>no</w>
+          <w>es</w>
+          <w>azul</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u11">
+      <orthography>
+        <u>
+          <w>no</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u12">
+      <orthography>
+        <u>
+          <w>de</w>
+          <w>qué</w>
+          <w>color</w>
+          <w>es</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u13">
+      <orthography>
+        <u>
+          <g><w>amaíllo</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>amaíllo=amarillo</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u14">
+      <orthography>
+        <u>
+          <w>umum</w>
+          <w>es</w>
+          <w>rojo</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u15">
+      <orthography>
+        <u>
+          <w>rojo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>en</tw><tw>voz</tw><tw>muy</tw><tw>bajita</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u16">
+      <orthography>
+        <u>
+          <w>es</w>
+          <w>rojo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u17">
+      <orthography>
+        <u>
+          <g><w>dojo</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>dojo=rojo</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS-FRON</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u18">
+      <orthography>
+        <u>
+          <w>rojo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>noto</tw><tw>algo</tw><tw>extraño</tw><tw>en</tw><tw>la</tw><tw>pronunciación</tw><tw>de</tw><tw>la</tw><tw>vibrante</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u19">
+      <orthography>
+        <u>
+          <w>coches</w>
+          <pause symbolic-length="simple"/>
+          <w>aquí</w>
+          <w>hay</w>
+          <w>coches</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u20">
+      <orthography>
+        <u>
+          <w>hay</w>
+          <w>coches</w>
+          <w>cuántos</w>
+          <pause symbolic-length="simple"/>
+          <w>tres</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u21">
+      <orthography>
+        <u>
+          <g><w>tes</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>tes=tres</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+      <userTier name="Actions">
+        <tierData><tw>indicando</tw><tw>también</tw><tw>con</tw><tw>los</tw><tw>dedos</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u22">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>este</w>
+          <w>es</w>
+          <w>verde</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>libro</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u23">
+      <orthography>
+        <u>
+          <w>este</w>
+          <w>es</w>
+          <w>verde</w>
+          <w>muy</w>
+          <w>bien</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u24">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>este</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>libro</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u25">
+      <orthography>
+        <u>
+          <w>rojo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u26">
+      <orthography>
+        <u>
+          <g><w>ete</w><error></error></g>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>ete=este</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u27">
+      <orthography>
+        <u>
+          <w>ese</w>
+          <w>de</w>
+          <w>qué</w>
+          <w>color</w>
+          <w>es</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u28">
+      <orthography>
+        <u>
+          <g><w>amaíllo</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>amaíllo=amarillo</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u29">
+      <orthography>
+        <u>
+          <w>no</w>
+          <w>amarillo</w>
+          <w>no</w>
+          <w>es</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u30">
+      <orthography>
+        <u>
+          <w type="nonword" untranscribed="unintelligible">xxx</w>
+          <g><w>abarillo</w><error></error></g>
+          <w>no</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>abarillo=amarillo</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u31">
+      <orthography>
+        <u>
+          <w>es</w>
+          <w>un</w>
+          <w>coche</w>
+          <t type="self interruption"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u32">
+      <orthography>
+        <u>
+          <w>azul</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u33">
+      <orthography>
+        <u>
+          <g><w>azul</w><ga type="comments">//</ga></g>
+          <g><w><shortening>a</shortening>zul</w><ga type="comments">/</ga></g>
+          <g><w><shortening>a</shortening>zul</w><ga type="comments">/</ga></g>
+          <w><shortening>a</shortening>zul</w>
+          <s type="colon"/>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u34">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>o</w>
+          <g><w>sei</w><ga type="comments">?</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u35">
+      <orthography>
+        <u>
+          <w>a</w>
+          <w>ver</w>
+          <w>y</w>
+          <w>esto</w>
+          <w>qué</w>
+          <w>es</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u36">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>payaso</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u37">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>payaso</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u38">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>qué</w>
+          <w>es</w>
+          <w>esto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u39">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>sombero</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>sombero=sombrero</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u40">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>sombrero</w>
+          <w>y</w>
+          <w>estos</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u41">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>vaca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u42">
+      <orthography>
+        <u>
+          <w>una</w>
+          <w>vaca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u43">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>boca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u44">
+      <orthography>
+        <u>
+          <w>la</w>
+          <w>boca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>DIA</tw><tw>imita</tw><tw>a</tw><tw>la</tw><tw>entrevistadora</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u45">
+      <orthography>
+        <u>
+          <g><w>eto</w><error></error></g>
+          <w>a</w>
+          <w>vaca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>eto=esto</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u46">
+      <orthography>
+        <u>
+          <w>que</w>
+          <w>é</w>
+          <w>esto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u47">
+      <orthography>
+        <u>
+          <w>una</w>
+          <w>casa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u48">
+      <orthography>
+        <u>
+          <w>es</w>
+          <w>una</w>
+          <w>casa</w>
+          <w>no</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u49">
+      <orthography>
+        <u>
+          <w>no</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u50">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>foto</w><ga type="comments">?</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u51">
+      <orthography>
+        <u>
+          <w>no</w>
+          <w>es</w>
+          <w>una</w>
+          <w>televisión</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u52">
+      <orthography>
+        <u>
+          <w>una</w>
+          <g><w>tele<shortening>vi</shortening>sión</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>telesión=televisión</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="DIA" id="u53">
+      <orthography>
+        <u>
+          <w>no</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u54">
+      <orthography>
+        <u>
+          <w>una</w>
+          <w>tele<shortening>visión</shortening></w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u55">
+      <orthography>
+        <u>
+          <w>grande</w>
+          <w>o</w>
+          <w>pequeña</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u56">
+      <orthography>
+        <u>
+          <w>grande</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u57">
+      <orthography>
+        <u>
+          <w>grande</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u58">
+      <orthography>
+        <u>
+          <w>sí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u59">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>esto</w>
+          <w>qué</w>
+          <w>es</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u60">
+      <orthography>
+        <u>
+          <w>un</w>
+          <t type="self interruption"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u61">
+      <orthography>
+        <u>
+          <w>qué</w>
+          <w>es</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u62">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>paco</w><ga type="comments">?</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u63">
+      <orthography>
+        <u>
+          <w>un</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u64">
+      <orthography>
+        <u>
+          <g><w>paco</w><ga type="comments">?</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u65">
+      <orthography>
+        <u>
+          <w>baco</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u66">
+      <orthography>
+        <u>
+          <w>no</w>
+          <w>es</w>
+          <w>un</w>
+          <w>cohete</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u67">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>cohete</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u68">
+      <orthography>
+        <u>
+          <w>cohete</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u69">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>esto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u70">
+      <orthography>
+        <u>
+          <w>pesetas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u71">
+      <orthography>
+        <u>
+          <w>pesetas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u72">
+      <orthography>
+        <u>
+          <w untranscribed="untranscribed">www</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u73">
+      <orthography>
+        <u>
+          <w>muchas</w>
+          <w>o</w>
+          <w>pocas</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u74">
+      <orthography>
+        <u>
+          <w>pocas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u75">
+      <orthography>
+        <u>
+          <w>pocas</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>XAQ</tw><tw>repite</tw><tw>lo</tw><tw>que</tw><tw>dice</tw><tw>IRN</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u76">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>cuál</w>
+          <w>es</w>
+          <w>más</w>
+          <w>grande</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u77">
+      <orthography>
+        <u>
+          <g><w>eta</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>eta=esta</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u78">
+      <orthography>
+        <u>
+          <g><w>eta</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>eta=esta</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u79">
+      <orthography>
+        <u>
+          <g><w>eta</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>eta=esta</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u80">
+      <orthography>
+        <u>
+          <w>no</w>
+          <g><w>eta</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>eta=esta</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="DIA" id="u81">
+      <orthography>
+        <u>
+          <g><w>eta</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>los</tw><tw>niños</tw><tw>comienzan</tw><tw>a</tw><tw>gritar</tw><tw>cada</tw><tw>vez</tw><tw>más</tw></tierData>
+      </userTier>
+      <userTier name="par">
+        <tierData><tw>eta=esta</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="DIA" id="u82">
+      <orthography>
+        <u>
+          <w>grande</w>
+          <s type="colon"/>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u83">
+      <orthography>
+        <u>
+          <w>esa</w>
+          <w>es</w>
+          <w>la</w>
+          <w>más</w>
+          <w>grande</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u84">
+      <orthography>
+        <u>
+          <w>sí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u85">
+      <orthography>
+        <u>
+          <w>no</w>
+          <w>esta</w>
+          <w>es</w>
+          <w>más</w>
+          <w>grande</w>
+          <w>todavía</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u86">
+      <orthography>
+        <u>
+          <w>esta</w>
+          <w>es</w>
+          <w>pequeñita</w>
+          <w>y</w>
+          <w>esta</w>
+          <w>es</w>
+          <w>grande</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u87">
+      <orthography>
+        <u>
+          <g><w>eta</w><error></error></g>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>eta=esta</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u88">
+      <orthography>
+        <u>
+          <w>esa</w>
+          <w>es</w>
+          <w>pequeñita</w>
+          <w>y</w>
+          <w>esta</w>
+          <w>es</w>
+          <w>grande</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u89">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>esa</w>
+          <w>es</w>
+          <w>grande</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u90">
+      <orthography>
+        <u>
+          <g><w>eta</w><error></error></g>
+          <w>pequeña</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>eta=esta</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="DIA" id="u91">
+      <orthography>
+        <u>
+          <g><w>eta</w><error></error></g>
+          <w>grande</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>eta=esta</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u92">
+      <orthography>
+        <u>
+          <g><w>pequeña</w><ga type="comments">!</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>gritando</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u93">
+      <orthography>
+        <u>
+          <w>esta</w>
+          <w>pequeña</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="DIA" id="u94">
+      <orthography>
+        <u>
+          <w>nana</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u95">
+      <orthography>
+        <u>
+          <w>a</w>
+          <w>ver</w>
+          <w>e</w>
+          <w>isto</w>
+          <w>qué</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u96">
+      <orthography>
+        <u>
+          <g><w>bebé</w><ga type="comments">!</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u97">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>nené</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u98">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>bebé</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u99">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>bebé</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>DIA</tw><tw>imita</tw><tw>lo</tw><tw>que</tw><tw>dice</tw><tw>la</tw><tw>entrevistadora</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u100">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>esta</w>
+          <w>quen</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u101">
+      <orthography>
+        <u>
+          <w>una</w>
+          <w>chica</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u102">
+      <orthography>
+        <u>
+          <w>mamá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u103">
+      <orthography>
+        <u>
+          <w>mamá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u104">
+      <orthography>
+        <u>
+          <w>é</w>
+          <w>a</w>
+          <w>súa</w>
+          <w>nai</w>
+          <w>verdade</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u105">
+      <orthography>
+        <u>
+          <w>se</w>
+          <w>leva</w>
+          <w>a</w>
+          <w>paseo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u106">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>o</w>
+          <w>leva</w>
+          <w>a</w>
+          <w>paseo</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u107">
+      <orthography>
+        <u>
+          <w>sí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>asintiendo</tw><tw>también</tw><tw>con</tw><tw>la</tw><tw>cabeza</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u108">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>esto</w>
+          <w>que</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u109">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>carrito</w><overlap type="overlap follows"/></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u110">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>carrito</w><overlap type="overlap precedes"/></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u111">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>carrito</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u112">
+      <orthography>
+        <u>
+          <w>quen</w>
+          <w>vai</w>
+          <w>no</w>
+          <w>carrito</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u113">
+      <orthography>
+        <u>
+          <w>el</w>
+          <g><w>bebé</w><overlap type="overlap follows"/></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u114">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>bebé</w><overlap type="overlap precedes"/></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u115">
+      <orthography>
+        <u>
+          <w>o</w>
+          <w>bebé</w>
+          <w>claro</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u116">
+      <orthography>
+        <u>
+          <w>o</w>
+          <w>bebé</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>DIA</tw><tw>repite</tw><tw>lo</tw><tw>que</tw><tw>dice</tw><tw>la</tw><tw>entrevistadora</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u117">
+      <orthography>
+        <u>
+          <g><w>ah</w><ga type="comments">!</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u118">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>perro</w><ga type="comments">!</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u119">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>perro</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u120">
+      <orthography>
+        <u>
+          <w>o</w>
+          <w>perro</w>
+          <w>fai</w>
+          <w formType="onomatopoeia">guau</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u121">
+      <orthography>
+        <u>
+          <w>fai</w>
+          <w>guau</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u122">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">guau</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u123">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">guauguau</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u124">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>isto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u125">
+      <orthography>
+        <u>
+          <w>una</w>
+          <w>silla</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u126">
+      <orthography>
+        <u>
+          <w>é</w>
+          <w>unha</w>
+          <w>silla</w>
+          <w>e</w>
+          <w>o</w>
+          <w>perro</w>
+          <w>donde</w>
+          <w>está</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u127">
+      <orthography>
+        <u>
+          <w>aquí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u128">
+      <orthography>
+        <u>
+          <g><w>ahí</w><ga type="comments">!</ga></g>
+          <s type="colon"/>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>los</tw><tw>niños</tw><tw>comienzan</tw><tw>a</tw><tw>hablar</tw><tw>todos</tw><tw>juntos</tw></tierData>
+      </userTier>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u129">
+      <orthography>
+        <u>
+          <w>yo</w>
+          <s type="colon"/>
+          <t type="e"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u130">
+      <orthography>
+        <u>
+          <w>aquí</w>
+          <s type="colon"/>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u131">
+      <orthography>
+        <u>
+          <w>aquí</w>
+          <w>qué</w>
+          <w>hay</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>BLA</tw><tw>les</tw><tw>enseña</tw><tw>el</tw><tw>dibujo</tw><tw>de</tw><tw>una</tw><tw>serpiente</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u132">
+      <orthography>
+        <u>
+          <w>qué</w>
+          <w>hay</w>
+          <w>aquí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u133">
+      <orthography>
+        <u>
+          <g><w>mia</w><error></error></g>
+          <w>para</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>mia=mira</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="DIA" id="u134">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>güeso</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u135">
+      <orthography>
+        <u>
+          <w>hueso</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u136">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>hueso</w>
+          <w>non</w>
+          <w>é</w>
+          <w>un</w>
+          <w>oso</w>
+          <w>que</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u137">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u138">
+      <orthography>
+        <u>
+          <w>é</w>
+          <w>unha</w>
+          <w>serpe</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u139">
+      <orthography>
+        <u>
+          <w>unha</w>
+          <g><w>serpe</w><overlap type="overlap follows"/></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u140">
+      <orthography>
+        <u>
+          <w>unha</w>
+          <g><w>serpe</w><overlap type="overlap precedes"/></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u141">
+      <orthography>
+        <u>
+          <w>é</w>
+          <w>unha</w>
+          <w>serpiente</w>
+          <w>a</w>
+          <w>que</w>
+          <w>sí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>XAQ</tw><tw>pasa</tw><tw>las</tw><tw>hojas</tw><tw>del</tw><tw>libro</tw><tw>para</tw><tw>ver</tw><tw>otro</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u142">
+      <orthography>
+        <u>
+          <w>y</w>
+          <w>una</w>
+          <g><w>lana</w><error></error></g>
+          <w>mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>lana=rana</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u143">
+      <orthography>
+        <u>
+          <w>unha</w>
+          <w>ra</w>
+          <w>e</w>
+          <w>como</w>
+          <w>fai</w>
+          <w>a</w>
+          <w>rana</w>
+          <s type="colon"/>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u144">
+      <orthography>
+        <u>
+          <w>croa</w>
+          <w>croa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u145">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">coacoa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u146">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">coacoa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u147">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>isto</w>
+          <w>que</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u148">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>pez</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u149">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>pez</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u150">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>pez</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u151">
+      <orthography>
+        <u>
+          <w>sí</w>
+          <s type="colon"/>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u152">
+      <orthography>
+        <u>
+          <w type="nonword" untranscribed="unintelligible">xxx</w>
+          <w>agua</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u153">
+      <orthography>
+        <u>
+          <w>vai</w>
+          <w>pola</w>
+          <w>auga</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>XAQ</tw><tw>hace</tw><tw>el</tw><tw>gesto</tw><tw>de</tw><tw>nadar</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u154">
+      <orthography>
+        <u>
+          <w formType="interjection">uh</w>
+          <w>nadan</w>
+          <w>y</w>
+          <w>nadan</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>haciendo</tw><tw>el</tw><tw>gesto</tw><tw>de</tw><tw>nadar</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u155">
+      <orthography>
+        <u>
+          <w>saben</w>
+          <w>nadar</w>
+          <w>os</w>
+          <w>peces</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u156">
+      <orthography>
+        <u>
+          <w>sí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>XAQ</tw><tw>vuelve</tw><tw>a</tw><tw>pasar</tw><tw>la</tw><tw>hoja</tw><tw>para</tw><tw>ver</tw><tw>otro</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="DIA" id="u157">
+      <orthography>
+        <u>
+          <g><w>oto</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>oto=otro</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u158">
+      <orthography>
+        <u>
+          <w>mazá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u159">
+      <orthography>
+        <u>
+          <g><w>oto</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>oto=otro</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u160">
+      <orthography>
+        <u>
+          <w>no</w>
+          <w>es</w>
+          <w>tomate</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u161">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>é</w>
+          <w>un</w>
+          <w>tomate</w>
+          <w>que</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u162">
+      <orthography>
+        <u>
+          <g><w>peda</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>peda=pera</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS-FRON</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u163">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>non</w>
+          <w>é</w>
+          <w>pera</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u164">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>é</w>
+          <w>pera</w>
+          <s type="colon"/>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u165">
+      <orthography>
+        <u>
+          <w>e</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u166">
+      <orthography>
+        <u>
+          <w>unha</w>
+          <t type="self interruption"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u167">
+      <orthography>
+        <u>
+          <w>unha</w>
+          <t type="self interruption"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u168">
+      <orthography>
+        <u>
+          <w>laranxa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u169">
+      <orthography>
+        <u>
+          <g><w>naranxa</w><overlap type="overlap follows"/></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u170">
+      <orthography>
+        <u>
+          <g><w>laranxa</w><overlap type="overlap precedes"/></g>
+          <s type="colon"/>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u171">
+      <orthography>
+        <u>
+          <w>unha</w>
+          <g><w>nañanxa</w><error></error></g>
+          <g><w>quí</w><error></error></g>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>nañanxa=laranxa</tw><tw>$PHO</tw><tw>;</tw><tw>quí=aquí</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS</tw><tw>$SUS</tw><tw>;</tw><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u172">
+      <orthography>
+        <u>
+          <w>unha</w>
+          <w>naranxa</w>
+          <w>aquí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>dibujo</tw><tw>IRN</tw><tw>imita</tw><tw>a</tw><tw>XAQ</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u173">
+      <orthography>
+        <u>
+          <w>aquí</w>
+          <w>só</w>
+          <w>está</w>
+          <w>a</w>
+          <w>metade</w>
+          <w>da</w>
+          <w>laranxa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u174">
+      <orthography>
+        <u>
+          <w>a</w>
+          <w>metade</w>
+          <w>da</w>
+          <w>laranxa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>el</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u175">
+      <orthography>
+        <u>
+          <w>a</w>
+          <w>naranxa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u176">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>vós</w>
+          <w>cando</w>
+          <w>tomades</w>
+          <w>laranxa</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u177">
+      <orthography>
+        <u>
+          <w>de</w>
+          <w>noche</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u178">
+      <orthography>
+        <u>
+          <w>pola</w>
+          <w>noite</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u179">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>nené</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u180">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>nós</w>
+          <w>tomamos</w>
+          <w>laranxa</w>
+          <w>polas</w>
+          <w>mañás</w>
+          <w>a</w>
+          <w>que</w>
+          <w>si</w>
+          <w>co</w>
+          <w>zumo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u181">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <w>que</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u182">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>un</w>
+          <g><w>otobús</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>otobús=autobús</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u183">
+      <orthography>
+        <u>
+          <w>non</w>
+          <w>é</w>
+          <w>un</w>
+          <w>autobús</w>
+          <w>que</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u184">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">chucuchucu</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u185">
+      <orthography>
+        <u>
+          <w>chucuchu</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u186">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">pi</w>
+          <w formType="onomatopoeia">pi</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u187">
+      <orthography>
+        <u>
+          <w>pipi</w>
+          <w>chucuchucu</w>
+          <w>que</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u188">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>tren</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u189">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>tren</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u190">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>de</w>
+          <w>que</w>
+          <w>color</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u191">
+      <orthography>
+        <u>
+          <w>quién</w>
+          <g><w>es</w><ga type="comments">?</ga></g>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u192">
+      <orthography>
+        <u>
+          <w>de</w>
+          <w>que</w>
+          <w>color</w>
+          <w>é</w>
+          <w>o</w>
+          <w>tren</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>se</tw><tw>oyen</tw><tw>voces</tw><tw>de</tw><tw>personas</tw><tw>de</tw><tw>fondo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u193">
+      <orthography>
+        <u>
+          <w>quen</w>
+          <w>veu</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u194">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>papá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u195">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>papá</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u196">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u197">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u198">
+      <orthography>
+        <u>
+          <w>é</w>
+          <w>o</w>
+          <w>papá</w>
+          <w>de</w>
+          <w>Juan</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u199">
+      <orthography>
+        <u>
+          <w>Juan</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="PIL" id="u200">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>onde</w>
+          <w>está</w>
+          <w>Juan</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>los</tw><tw>niños</tw><tw>no</tw><tw>contestan</tw><tw>porque</tw><tw>están</tw><tw>escuchando</tw><tw>al</tw><tw>padre</tw><tw>del</tw><tw>niño</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u201">
+      <orthography>
+        <u>
+          <w>a</w>
+          <w>ver</w>
+          <w>de</w>
+          <w>que</w>
+          <w>color</w>
+          <w>é</w>
+          <w>o</w>
+          <w>tren</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u202">
+      <orthography>
+        <u>
+          <g><w formType="onomatopoeia">chuchu</w><ga type="comments">/</ga></g>
+          <w formType="onomatopoeia">chuchu</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u203">
+      <orthography>
+        <u>
+          <w>azul</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u204">
+      <orthography>
+        <u>
+          <w>azul</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u205">
+      <orthography>
+        <u>
+          <g><w>asul</w><error></error><ga type="comments">/</ga></g>
+          <w>asul</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>asul=azul</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="PIL" id="u206">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>para</w>
+          <w>onde</w>
+          <w>vai</w>
+          <w>ese</w>
+          <w>tren</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u207">
+      <orthography>
+        <u>
+          <w>ah</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u208">
+      <orthography>
+        <u>
+          <w>decídelle</w>
+          <w>a</w>
+          <w>Pili</w>
+          <w>para</w>
+          <w>onde</w>
+          <w>vai</w>
+          <w>ese</w>
+          <w>tren</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u209">
+      <orthography>
+        <u>
+          <w>a</w>
+          <t type="interruption"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u210">
+      <orthography>
+        <u>
+          <g><w>a</w><ga type="comments">//</ga></g>
+          <w>al</w>
+          <g><w>pazeo</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>pazeo=paseo</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS-FRON</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u211">
+      <orthography>
+        <u>
+          <w>al</w>
+          <w>paseo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="PIL" id="u212">
+      <orthography>
+        <u>
+          <w>ese</w>
+          <w>é</w>
+          <w>o</w>
+          <w>que</w>
+          <w>vai</w>
+          <w>de</w>
+          <w>visita</w>
+          <w>á</w>
+          <w>casa</w>
+          <w>dos</w>
+          <w>abuelos</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="PIL" id="u213">
+      <orthography>
+        <u>
+          <w>sí</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u214">
+      <orthography>
+        <u>
+          <w>sí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="PIL" id="u215">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>quen</w>
+          <w>vai</w>
+          <w>nese</w>
+          <w>tren</w>
+          <w>vou</w>
+          <w>eu</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u216">
+      <orthography>
+        <u>
+          <w>vós</w>
+          <w>ides</w>
+          <w>á</w>
+          <w>casa</w>
+          <w>dos</w>
+          <w>avós</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u217">
+      <orthography>
+        <u>
+          <g><w>sí</w><overlap type="overlap follows"/></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u218">
+      <orthography>
+        <u>
+          <g><w>sí</w><overlap type="overlap precedes"/></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u219">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>ides</w>
+          <w>en</w>
+          <w>tren</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u220">
+      <orthography>
+        <u>
+          <w formType="onomatopoeia">chuchuchu</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>XAQ</tw><tw>quiere</tw><tw>coger</tw><tw>el</tw><tw>libro</tw><tw>que</tw><tw>tiene</tw><tw>BLA</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u221">
+      <orthography>
+        <u>
+          <w>a</w>
+          <w>ver</w>
+          <w>qué</w>
+          <w>é</w>
+          <w>esto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u222">
+      <orthography>
+        <u>
+          <w>una</w>
+          <g><w>caltera</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>caltera=cartera</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u223">
+      <orthography>
+        <u>
+          <w>una</w>
+          <w>cartera</w>
+          <w>e</w>
+          <w>isto</w>
+          <w>qué</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u224">
+      <orthography>
+        <u>
+          <w>unos</w>
+          <w>números</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u225">
+      <orthography>
+        <u>
+          <w>unos</w>
+          <w>números</w>
+          <w>a</w>
+          <w>ver</w>
+          <w>Xaquín</w>
+          <w>pórtate</w>
+          <w>bien</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>XAQ</tw><tw>quiere</tw><tw>cogerle</tw><tw>el</tw><tw>libro</tw><tw>a</tw><tw>BLA</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u226">
+      <orthography>
+        <u>
+          <w>esto</w>
+          <w>é</w>
+          <w>unha</w>
+          <w>carta</w>
+          <w>e</w>
+          <w>a</w>
+          <w>quen</w>
+          <w>lle</w>
+          <w>escribe</w>
+          <w>unha</w>
+          <w>carta</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u227">
+      <orthography>
+        <u>
+          <w>yo</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u228">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>a</w>
+          <w>quen</w>
+          <w>lle</w>
+          <w>escribes</w>
+          <w>a</w>
+          <w>carta</w>
+          <w>ós</w>
+          <w>avós</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u229">
+      <orthography>
+        <u>
+          <w>sí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u230">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>que</w>
+          <w>lle</w>
+          <w>contas</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u231">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>sequeto</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>sequeto=secreto</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u232">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>secreto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u233">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>secreto</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u234">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>que</w>
+          <w>secreto</w>
+          <w>lle</w>
+          <w>contas</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>los</tw><tw>niños</tw><tw>comienzan</tw><tw>a</tw><tw>despistarse;</tw><tw>se</tw><tw>decide</tw><tw>cambiar</tw><tw>de</tw><tw>actividad</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u235">
+      <orthography>
+        <u>
+          <w>contamos</w>
+          <w>un</w>
+          <w>conto</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u236">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <w>a</w>
+          <w>mí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>dirigiéndose</tw><tw>al</tw><tw>libro</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u237">
+      <orthography>
+        <u>
+          <w>imos</w>
+          <w>ver</w>
+          <w>estamos</w>
+          <w>nunha</w>
+          <t type="self interruption"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u238">
+      <orthography>
+        <u>
+          <w>en</w>
+          <w>una</w>
+          <g><w>cata</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>cata=casa</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS-FRON</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u239">
+      <orthography>
+        <u>
+          <w>en</w>
+          <w>una</w>
+          <w>casa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u240">
+      <orthography>
+        <u>
+          <w>en</w>
+          <w>una</w>
+          <w>casa</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u241">
+      <orthography>
+        <u>
+          <w>entón</w>
+          <w>vén</w>
+          <w>de</w>
+          <w>visita</w>
+          <w>e</w>
+          <w>quen</w>
+          <w>vén</w>
+          <w>de</w>
+          <w>visita</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>en</tw><tw>este</tw><tw>momento</tw><tw>entra</tw><tw>alguien</tw><tw>en</tw><tw>la</tw><tw>habitación</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u242">
+      <orthography>
+        <u>
+          <w>quién</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u243">
+      <orthography>
+        <u>
+          <w>hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u244">
+      <orthography>
+        <u>
+          <g><w>Calo</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>Calo=Carlos</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u245">
+      <orthography>
+        <u>
+          <g><w>Calos</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>Calos=Carlos</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u246">
+      <orthography>
+        <u>
+          <w>es</w>
+          <w>Carlos</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u247">
+      <orthography>
+        <u>
+          <w>sí</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u248">
+      <orthography>
+        <u>
+          <w>vén</w>
+          <w>de</w>
+          <w>visita</w>
+          <w>Carlos</w>
+          <w>á</w>
+          <w>casiña</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u249">
+      <orthography>
+        <u>
+          <w>hola</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u250">
+      <orthography>
+        <u>
+          <w>Carlos</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>los</tw><tw>niños</tw><tw>miran</tw><tw>todos</tw><tw>hacia</tw><tw>el</tw><tw>señor</tw><tw>que</tw><tw>entró</tw><tw>en</tw><tw>la</tw><tw>habitación</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="DIA" id="u251">
+      <orthography>
+        <u>
+          <w>hola</w>
+          <g><w>Calos</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>Calos=Carlos</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u252">
+      <orthography>
+        <u>
+          <w>Carlos</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Comments">
+        <tierData><tw>lo</tw><tw>dice</tw><tw>en</tw><tw>voz</tw><tw>muy</tw><tw>bajita</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="DIA" id="u253">
+      <orthography>
+        <u>
+          <w>no</w>
+          <w>no</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u254">
+      <orthography>
+        <u>
+          <w>entón</w>
+          <w>que</w>
+          <t type="interruption"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u255">
+      <orthography>
+        <u>
+          <w>mira</w>
+          <pause symbolic-length="simple"/>
+          <w>mira</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u256">
+      <orthography>
+        <u>
+          <w>que</w>
+          <w>é</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u257">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>señor</w>
+          <w>un</w>
+          <w>señor</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u258">
+      <orthography>
+        <u>
+          <w>mosca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u259">
+      <orthography>
+        <u>
+          <w>una</w>
+          <w>mosca</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u260">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>señó</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>señó=señor</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u261">
+      <orthography>
+        <u>
+          <w>este</w>
+          <w>señor</w>
+          <w>que</w>
+          <w>se</w>
+          <w>chama</w>
+          <w>Carlos</w>
+          <w>vén</w>
+          <w>de</w>
+          <w>visita</w>
+          <w>á</w>
+          <w>casiña</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u262">
+      <orthography>
+        <u>
+          <w>e</w>
+          <w>que</w>
+          <w>nos</w>
+          <w>trae</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u263">
+      <orthography>
+        <u>
+          <w>unas</w>
+          <g><w>fores</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>fores=flores</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u264">
+      <orthography>
+        <u>
+          <w>trae</w>
+          <w>flores</w>
+          <w>e</w>
+          <w>que</w>
+          <w>máis</w>
+          <w>trae</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u265">
+      <orthography>
+        <u>
+          <g><w>chorichos</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>chorichos=chorizos</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u266">
+      <orthography>
+        <u>
+          <w>chorizo</w>
+          <w>que</w>
+          <w>máis</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u267">
+      <orthography>
+        <u>
+          <g><w>jurías</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>jurías=judías</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="BLA" id="u268">
+      <orthography>
+        <u>
+          <w>judías</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u269">
+      <orthography>
+        <u>
+          <w>paíños</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u270">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u271">
+      <orthography>
+        <u>
+          <w untranscribed="unintelligible">xxx</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u272">
+      <orthography>
+        <u>
+          <w>flores</w>
+          <w>muy</w>
+          <w>bien</w>
+          <w>e</w>
+          <w>que</w>
+          <w>hai</w>
+          <w>na</w>
+          <w>casiña</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="XAQ" id="u273">
+      <orthography>
+        <u>
+          <g><w>gato</w><ga type="comments">!</ga></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u274">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>perro</w>
+          <w>y</w>
+          <w>un</w>
+          <w>gato</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="Actions">
+        <tierData><tw>señalando</tw><tw>al</tw><tw>dibujo</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="XAQ" id="u275">
+      <orthography>
+        <u>
+          <w>un</w>
+          <g><w>pelo</w><error></error></g>
+          <w>y</w>
+          <w>un</w>
+          <g><w>cato</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>pelo=perro</tw><tw>$PHO</tw><tw>;</tw><tw>cato=gato</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$SUS</tw><tw>;</tw><tw>$SUS</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="PIL" id="u276">
+      <orthography>
+        <u>
+          <w>un</w>
+          <w>can</w>
+          <w>e</w>
+          <w>un</w>
+          <w>gato</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="PIL" id="u277">
+      <orthography>
+        <u>
+          <w>como</w>
+          <w>te</w>
+          <w>chamas</w>
+          <w>ti</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="IRN" id="u278">
+      <orthography>
+        <u>
+          <w>Irene</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u279">
+      <orthography>
+        <u>
+          <g><w>Caudia</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>Caudia=Claudia</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="PIL" id="u280">
+      <orthography>
+        <u>
+          <w>como</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u281">
+      <orthography>
+        <u>
+          <w>a</w>
+          <w>ver</w>
+          <w>dille</w>
+          <w>como</w>
+          <w>te</w>
+          <w>chamas</w>
+          <w>que</w>
+          <w>aínda</w>
+          <w>non</w>
+          <w>o</w>
+          <w>escoitou</w>
+          <w>ben</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u282">
+      <orthography>
+        <u>
+          <g><w>Caudia</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>Caudia=Claudia</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+    <r speaker="IRN" id="u283">
+      <orthography>
+        <u>
+          <w>Pili</w>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="BLA" id="u284">
+      <orthography>
+        <u>
+          <w>ela</w>
+          <w>chámase</w>
+          <w>Pili</w>
+          <w>e</w>
+          <w>ti</w>
+          <t type="q"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+    </r>
+    <r speaker="DIA" id="u285">
+      <orthography>
+        <u>
+          <g><w>Caudia</w><error></error></g>
+          <t type="p"/>
+        </u>
+      </orthography>
+      <segment start="0.0" end="0.0" unit="ms"/>
+      <userTier name="par">
+        <tierData><tw>Caudia=Claudia</tw><tw>$PHO</tw><tw>;</tw></tierData>
+      </userTier>
+      <userTier name="phon">
+        <tierData><tw>$OMI</tw></tierData>
+      </userTier>
+    </r>
+  </transcript>
+</session>
