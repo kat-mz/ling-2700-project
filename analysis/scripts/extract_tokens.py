@@ -7,7 +7,11 @@ Usage:
 
 Every row is a CANDIDATE; verify against the codebook.
 """
-import argparse, csv, os, re, sys
+import argparse
+import csv
+import os
+import re
+import sys
 from collections import defaultdict
 
 DETS = {
@@ -40,10 +44,12 @@ FR_ELISION_DETS = {"mon", "ton", "son", "cet"}
 PRENOM_ADJ = {
     "fr": set("petit petite grand grande gros grosse beau bel belle nouveau nouvelle "
               "vieux vieil vieille bon bonne joli jolie autre même mauvais mauvaise "
-              "gentil gentille jeune long longue".split()),
+              "gentil gentille jeune long longue seul seule premier première dernier dernière "
+              "prochain prochaine meilleur meilleure super claire".split()),
     "es": set("otro otra otros otras pequeño pequeña pequeños pequeñas gran grande grandes "
               "buen buena buenos buenas mal mala nuevo nueva nuevos nuevas viejo vieja "
-              "viejos viejas bonito bonita lindo linda mismo misma primer primera".split()),
+              "viejos viejas bonito bonita lindo linda mismo misma primer primera primero "
+              "segundo segunda tercer tercero tercera último última".split()),
 }
 # Next word is clearly not a noun -> det is a pronoun/numeral/etc. (E9)
 NOT_NOUN = {
@@ -64,12 +70,14 @@ COLUMNS = [
     "excluded", "exclusion_code", "notes",
 ]
 
+
 def parse_age(s):
     """'2;06.15' -> 30.49 months (decimal, never floored). None if unparseable."""
     m = re.match(r"^\s*(\d+);(\d+)?(?:\.(\d+))?", s or "")
     if not m:
         return None
     return round(int(m.group(1)) * 12 + int(m.group(2) or 0) + int(m.group(3) or 0) / 30.4375, 2)
+
 
 def age_bin(months):
     """6-month bins, e.g. 2;06-2;11."""
@@ -79,6 +87,7 @@ def age_bin(months):
     e = s + 5
     return f"{s // 12};{s % 12:02d}-{e // 12};{e % 12:02d}"
 
+
 def read_cha(path):
     headers, utts, cur = [], [], None
     with open(path, encoding="utf-8", errors="replace") as f:
@@ -87,28 +96,45 @@ def read_cha(path):
             if line.startswith("@"):
                 headers.append(line)
             elif line.startswith("*"):
-                if cur: utts.append(cur)
+                if cur:
+                    utts.append(cur)
                 m = re.match(r"^\*([A-Za-z0-9]+):\s*(.*)$", line)
                 cur = [n, m.group(1), m.group(2)] if m else None
             elif line.startswith("%"):
                 continue
             elif line.startswith("\t") or line.startswith(" "):
-                if cur: cur[2] += " " + line.strip()
-        if cur: utts.append(cur)
+                if cur:
+                    cur[2] += " " + line.strip()
+        if cur:
+            utts.append(cur)
     return headers, [tuple(u) for u in utts]
+
 
 def child_info(headers, fname, corpus):
     age, name = None, ""
     for h in headers:
         if h.startswith("@ID:") and "|CHI|" in h:
             parts = h[4:].strip().split("|")
-            if len(parts) > 3: age = parse_age(parts[3])
+            if len(parts) > 3:
+                age = parse_age(parts[3])
         if h.startswith("@Participants:"):
             m = re.search(r"CHI\s+(\S+)\s+(?:Target_Child|Child)", h)
-            if m and m.group(1) not in ("Target_Child", "Child"): name = m.group(1)
+            if m and m.group(1) not in ("Target_Child", "Child"):
+                name = m.group(1)
     if not name:
         name = re.sub(r"\d+.*$", "", os.path.splitext(fname)[0]) or corpus
     return age, name
+
+
+def adj_key(tok):
+    """Adjective lookup key: lower case, CHAT brackets and @-codes removed (p(e)tit -> petit)."""
+    return re.sub(r"@\w+$", "", re.sub(r"[()]", "", tok.lower()))
+
+
+def is_end(tok):
+    """True for media time stamps (123_456), which mark the end of the utterance."""
+    return bool(re.match(r"^\d+_\d+$", tok))
+
 
 def tokenize(text):
     text = re.sub(r"\x15[^\x15]*\x15", " ", text)       # timing bullets
@@ -117,6 +143,7 @@ def tokenize(text):
     text = re.sub(r"&=\S+|&[-~+]?\S+", " ", text)       # gestures / fragments
     text = re.sub(r"[.!?,;:\"“”]+", " ", text)
     return [t for t in text.split() if re.search(r"\w", t)]
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -129,47 +156,68 @@ def main():
 
     dets, adjs, nonnoun = DETS[a.lang], PRENOM_ADJ[a.lang], NOT_NOUN[a.lang]
     prefix = "FR" if a.lang == "fr" else "SP"
-    rows, counts, kids, ages, nfiles = [], defaultdict(int), defaultdict(set), defaultdict(list), 0
+    rows, counts, kids, ages, nfiles = [], defaultdict(
+        int), defaultdict(set), defaultdict(list), 0
 
     for dirpath, _, files in os.walk(a.root):
         for fn in sorted(files):
-            if not fn.endswith(".cha"): continue
+            if not fn.endswith(".cha"):
+                continue
             nfiles += 1
             corpus = os.path.basename(dirpath)
             headers, utts = read_cha(os.path.join(dirpath, fn))
             months, child = child_info(headers, fn, corpus)
             if months is not None:
                 ages[corpus].append(months)
-                if a.min_age_months is not None and months < a.min_age_months: continue
-                if a.max_age_months is not None and months > a.max_age_months: continue
+                if a.min_age_months is not None and months < a.min_age_months:
+                    continue
+                if a.max_age_months is not None and months > a.max_age_months:
+                    continue
             for ln, spk, text in utts:
-                if spk != "CHI": continue
+                if spk != "CHI":
+                    continue
                 toks = tokenize(text)
                 for i, tok in enumerate(toks[:-1]):
                     low = tok.lower()
-                    if low not in dets: continue
+                    if low not in dets:
+                        continue
                     cat = dets[low]
                     j, skipped = i + 1, []
-                    while j < len(toks) - 1 and toks[j].lower() in adjs:   # skip prenominal adjective
-                        skipped.append(toks[j]); j += 1
+                    # skip prenominal adjectives; brackets are dropped first so that
+                    # transcriptions such as p(e)tit or gran(de) match the list
+                    while j < len(toks) and adj_key(toks[j]) in adjs:
+                        skipped.append(toks[j])
+                        j += 1
+                    elliptical = bool(skipped) and (
+                        j == len(toks) or is_end(toks[j]))
+                    if elliptical:
+                        j -= 1          # "un grand ." : keep the adjective, exclude below
                     noun = re.sub(r"@\w+$", "", toks[j])
                     nl = noun.lower()
                     # det followed by another det = repetition / false start -> not a token
                     if nl in dets and cat != "possessive" and dets[nl] != "possessive":
                         continue
                     excl, code, note = 0, "", []
-                    if skipped: note.append("adjective skipped: " + " ".join(skipped))
-                    if nl in UNINTEL:
+                    if skipped:
+                        note.append("adjective skipped: " + " ".join(skipped))
+                    if elliptical:
+                        excl, code = 1, "E2"
+                        note.append(
+                            "adjective with no noun after it (elliptical)")
+                    elif nl in UNINTEL:
                         excl, code = 1, "E3"
                     elif nl in nonnoun:
-                        excl, code = 1, "E2"; note.append("next word not a noun (pronoun/numeral?)")
+                        excl, code = 1, "E2"
+                        note.append("next word not a noun (pronoun/numeral?)")
                     elif a.lang == "fr" and low in FR_ELISION_DETS:
                         if nl[:1] in FR_VOWELS:
                             excl, code = 1, "E1"
                         elif nl[:1] == "h":
-                            note.append("h-initial: check h muet (E1) vs h aspire (keep)")
+                            note.append(
+                                "h-initial: check h muet (E1) vs h aspire (keep)")
                     if "(" in tok or "(" in noun or ")" in noun:
-                        note.append("parentheses: check transcriber convention")
+                        note.append(
+                            "parentheses: check transcriber convention")
                     rows.append({
                         "token_id": f"{prefix}_{corpus}_{len(rows) + 1:05d}", "language": prefix,
                         "corpus": corpus, "file": fn, "child": child,
@@ -186,15 +234,19 @@ def main():
 
     with open(a.out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLUMNS)
-        w.writeheader(); w.writerows(rows)
+        w.writeheader()
+        w.writerows(rows)
 
-    print(f"\nRead {nfiles} .cha files -> {len(rows)} candidate tokens -> {a.out}\n")
+    print(
+        f"\nRead {nfiles} .cha files -> {len(rows)} candidate tokens -> {a.out}\n")
     print("File ages per corpus (months, before any cap):")
     for c in sorted(ages):
-        print(f"  {c:<20} min {min(ages[c]):.2f}  max {max(ages[c]):.2f}  files {len(ages[c])}")
+        print(
+            f"  {c:<20} min {min(ages[c]):.2f}  max {max(ages[c]):.2f}  files {len(ages[c])}")
     print(f"\n{'corpus':<20}{'age bin':<12}{'tokens':>8}{'children':>10}")
     for (c, b) in sorted(counts):
         print(f"{c:<20}{b:<12}{counts[(c, b)]:>8}{len(kids[(c, b)]):>10}")
+
 
 if __name__ == "__main__":
     sys.exit(main())
