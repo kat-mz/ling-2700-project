@@ -9,7 +9,7 @@ flag imitations (E4), and write review files.
 import argparse, csv, glob, os, re, sys
 from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from extract_tokens import COLUMNS, read_cha, tokenize
+from extract_tokens import COLUMNS, read_cha, tokenize, corpus_and_file, target_children
 
 PAIRS = {
     "fr": [("le", "la"), ("un", "une"), ("ce", "cette"), ("cet", "cette"),
@@ -84,19 +84,26 @@ def main():
     paths = {}
     for dp, _, fs in os.walk(a.root):
         for fn in fs:
-            if fn.endswith(".cha"): paths[(os.path.basename(dp), fn)] = os.path.join(dp, fn)
+            if fn.endswith(".cha"): paths[corpus_and_file(dp, fn)] = os.path.join(dp, fn)
     cache = {}
     def utts_for(r):
+        """(utterances, target-child codes) of the token's transcript."""
         k = (r["corpus"], r["file"])
         if k not in cache:
-            cache[k] = read_cha(paths[k])[1] if k in paths else []
+            if k in paths:
+                headers, utts = read_cha(paths[k])
+                cache[k] = (utts, set(target_children(headers, r["file"], r["corpus"])) | {"CHI"})
+            else:
+                cache[k] = ([], {"CHI"})
         return cache[k]
     def imitated(r):
+        """E4: the previous utterance is an adult's and contains the same determiner + noun."""
         ln, prev = int(r["line_number"]), None
-        for u in utts_for(r):
+        utts, kids = utts_for(r)
+        for u in utts:
             if u[0] < ln: prev = u
             else: break
-        if not prev or prev[1] == "CHI": return False
+        if not prev or prev[1] in kids: return False
         toks = [t.lower() for t in tokenize(prev[2])]
         n = r["noun"].lower()
         return any(t == r["child_form"] and n in toks[i + 1:i + 3] for i, t in enumerate(toks))

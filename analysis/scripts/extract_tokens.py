@@ -111,19 +111,57 @@ def read_cha(path):
 
 
 def child_info(headers, fname, corpus):
-    age, name = None, ""
+    """Age and name of the child coded CHI (kept for backward compatibility)."""
+    kids = target_children(headers, fname, corpus)
+    return kids.get("CHI", (None, kids and next(iter(kids.values()))[1] or corpus))
+
+
+NOT_CHILD = {"Computer", "Toy"}
+
+
+def corpus_and_file(dirpath, fn):
+    """Corpus = the transcript's folder. Numbered sub-folders (Palasis/1, Palasis/2)
+    hold files with the same names, so they become corpus Palasis, file 1/01-1b.cha."""
+    corpus = os.path.basename(dirpath)
+    if corpus.isdigit():
+        return os.path.basename(os.path.dirname(dirpath)), f"{corpus}/{fn}"
+    return corpus, fn
+
+
+def target_children(headers, fname, corpus):
+    """{speaker code: (age in months, name)} for every Target_Child in the file.
+
+    Most transcripts code the child as CHI, but group recordings (Palasis, some
+    FernAguado files) give each child its own code (MAS, ALJ...). CHI keeps the
+    old naming (name from @Participants, else the file name); other children are
+    named from @Participants, else by their code."""
+    names, kids = {}, {}
     for h in headers:
-        if h.startswith("@ID:") and "|CHI|" in h:
-            parts = h[4:].strip().split("|")
-            if len(parts) > 3:
-                age = parse_age(parts[3])
         if h.startswith("@Participants:"):
-            m = re.search(r"CHI\s+(\S+)\s+(?:Target_Child|Child)", h)
-            if m and m.group(1) not in ("Target_Child", "Child"):
-                name = m.group(1)
-    if not name:
-        name = re.sub(r"\d+.*$", "", os.path.splitext(fname)[0]) or corpus
-    return age, name
+            for part in h.split(":", 1)[1].split(","):
+                w = part.split()
+                if len(w) >= 2 and (w[-1] == "Target_Child" or w[0] == "CHI"):
+                    names[w[0]] = w[1] if len(w) == 3 else ""
+    for h in headers:
+        if h.startswith("@ID:"):
+            parts = h[4:].strip().split("|")
+            if len(parts) > 7 and (parts[7].strip() == "Target_Child" or parts[2].strip() == "CHI"):
+                kids[parts[2].strip()] = parse_age(parts[3])
+    out = {}
+    for code, age in kids.items():
+        # a second "Target_Child" with no age, or with an adult age, is not a child
+        # (e.g. the observer OBS in Paris, coded Target_Child with age 35;00)
+        if code != "CHI" and (age is None or age > 96):   # no age, or an adult (> 8;0)
+            continue
+        if names.get(code, "") in NOT_CHILD:              # Paris: "Computer", "Toy"
+            continue
+        name = names.get(code, "")
+        if code == "CHI":
+            name = name or re.sub(r"\d+.*$", "", os.path.splitext(fname)[0]) or corpus
+        else:
+            name = name or code
+        out[code] = (age, name)
+    return out
 
 
 def adj_key(tok):
@@ -152,6 +190,8 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--min-age-months", type=float, default=None)
     ap.add_argument("--max-age-months", type=float, default=None)
+    ap.add_argument("--skip", nargs="*", default=[],
+                    help="corpus folders to leave out (e.g. Koine)")
     a = ap.parse_args()
 
     dets, adjs, nonnoun = DETS[a.lang], PRENOM_ADJ[a.lang], NOT_NOUN[a.lang]
@@ -164,18 +204,25 @@ def main():
             if not fn.endswith(".cha"):
                 continue
             nfiles += 1
-            corpus = os.path.basename(dirpath)
+            parts = os.path.relpath(dirpath, a.root).split(os.sep)
+            if any(p in a.skip for p in parts):
+                nfiles -= 1
+                continue
+            corpus, fname = corpus_and_file(dirpath, fn)
             headers, utts = read_cha(os.path.join(dirpath, fn))
-            months, child = child_info(headers, fn, corpus)
-            if months is not None:
-                ages[corpus].append(months)
-                if a.min_age_months is not None and months < a.min_age_months:
-                    continue
-                if a.max_age_months is not None and months > a.max_age_months:
-                    continue
+            targets = target_children(headers, fn, corpus)
+            for code, (months, _) in targets.items():
+                if months is not None and code == "CHI" or (months is not None and "CHI" not in targets):
+                    ages[corpus].append(months)
             for ln, spk, text in utts:
-                if spk != "CHI":
+                if spk not in targets:
                     continue
+                months, child = targets[spk]
+                if months is not None:
+                    if a.min_age_months is not None and months < a.min_age_months:
+                        continue
+                    if a.max_age_months is not None and months > a.max_age_months:
+                        continue
                 toks = tokenize(text)
                 for i, tok in enumerate(toks[:-1]):
                     low = tok.lower()
@@ -220,7 +267,7 @@ def main():
                             "parentheses: check transcriber convention")
                     rows.append({
                         "token_id": f"{prefix}_{corpus}_{len(rows) + 1:05d}", "language": prefix,
-                        "corpus": corpus, "file": fn, "child": child,
+                        "corpus": corpus, "file": fname, "child": child,
                         "age_months": months if months is not None else "",
                         "age_bin": age_bin(months), "line_number": ln, "utterance": text,
                         "category": cat, "child_form": low, "noun": noun,

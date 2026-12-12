@@ -1,8 +1,5 @@
 language,scope,key,action,value,reason
 SP,lemma,moto,recode,F,lexicon error: la moto (Kaikki entry merged with a masculine homograph)
-FR,lemma,doudou,recode,M,lexicon error: le doudou
-FR,lemma,fin,recode,F,lexicon error: la fin
-FR,lemma,pilote,exclude,E7,epicene person noun (le/la pilote); lexicon had F
 SP,lemma,ama,exclude,E8,Basque word (ama/aita = mom/dad); Spanish stressed-a rule does not apply
 SP,lemma,aita,exclude,E8,Basque word (ama/aita = mom/dad); Spanish stressed-a rule does not apply
 SP,lemma,chirula,exclude,E8,Basque word (ama/aita = mom/dad); Spanish stressed-a rule does not apply
@@ -42,6 +39,47 @@ SP,lemma,alrededor,exclude,E2,not a noun (adverb/pronoun/numeral/conjunction)
 SP,lemma,dos,exclude,E2,not a noun (adverb/pronoun/numeral/conjunction)
 SP,lemma,vale,exclude,E2,not a noun (adverb/pronoun/numeral/conjunction)
 SP,lemma,cuanto,exclude,E2,not a noun (adverb/pronoun/numeral/conjunction)
+SP,lemma,pi,exclude,E6,unclear word or proper name
+SP,lemma,ma,exclude,E6,unclear word or proper name
+SP,lemma,tupa,exclude,E6,unclear word or proper name
+SP,token,SP_SilviaO_06082,exclude,E2,verb sacar after clitic (la saco)
+SP,token,SP_Cara_11685,exclude,E2,verb sacar after clitic (la saco)
+SP,token,SP_Asier_20329,exclude,E2,verb sacar after clitic (la sacas)
+SP,token,SP_Maite_15175,exclude,E2,verb sacar after clitic (la sacas)
+SP,token,SP_Maite_15179,exclude,E2,verb sacar after clitic (la sacas)
+SP,token,SP_Manel_08239,exclude,E2,verb sacar after clitic (la sacas)
+SP,token,SP_Cristina_18009,exclude,E2,verb tirar (los tira)
+SP,token,SP_Cristina_18011,exclude,E2,verb tirar (los tira)
+SP,token,SP_Oihane_07142,exclude,E2,verb tirar (los tira)
+SP,token,SP_Xabier_14601,exclude,E2,verb tirar (los tira)
+SP,token,SP_Andrea_09415,exclude,E2,verb tirar (los tiro)
+SP,token,SP_Ioseba_04951,exclude,E2,verb tirar (los tiro)
+SP,token,SP_Ioseba_04952,exclude,E2,verb tirar (los tiro)
+SP,token,SP_Audrey_21042,exclude,E2,verb tirar (los tiro)
+SP,token,SP_Audrey_20977,exclude,E2,verb meter (los meta)
+SP,token,SP_Maria_02361,exclude,E2,verb meter (los meta)
+SP,token,SP_Oihane_07233,exclude,E2,verb montar (la monte)
+SP,token,SP_Jaime_12898,exclude,E2,verb chupar (se la chupa)
+SP,token,SP_Ignacio_16591,exclude,E2,verb chupar (se la chupa)
+SP,token,SP_Miguel_00547,exclude,E2,verb quitar (se la quita)
+SP,token,SP_Miguel_01042,exclude,E2,verb quitar (se la quita)
+SP,token,SP_JavierA_05716,exclude,E2,verb pillar (los pilla)
+SP,token,SP_Benat_02662,exclude,E6,proper name (la Pipi)
+SP,token,SP_Benat_02663,exclude,E6,proper name (la Pipi)
+SP,lemma,malo,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+SP,lemma,mala,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+SP,lemma,mía,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+SP,lemma,mío,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+SP,lemma,tuya,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+SP,lemma,tuyo,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+SP,lemma,suya,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+SP,lemma,suyo,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+SP,lemma,roja,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+SP,lemma,rubia,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+SP,lemma,mediana,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+FR,lemma,doudou,recode,M,lexicon error: le doudou
+FR,lemma,fin,recode,F,lexicon error: la fin
+FR,lemma,pilote,exclude,E7,epicene person noun (le/la pilote); lexicon had F
 FR,lemma,lire,exclude,E2,"verb, not a noun (determiner is an object clitic: je le pose, va la manger)"
 FR,lemma,donner,exclude,E2,"verb, not a noun (determiner is an object clitic: je le pose, va la manger)"
 FR,lemma,manger,exclude,E2,"verb, not a noun (determiner is an object clitic: je le pose, va la manger)"
@@ -94,166 +132,236 @@ FR,lemma,capucine,exclude,E6,"made-up/unclear word or proper name (@u/@c forms, 
 FR,lemma,perlimpinpin,exclude,E6,"made-up/unclear word or proper name (@u/@c forms, names, mis-segmented l'image, pistole~pistolet)"
 FR,lemma,limage,exclude,E6,"made-up/unclear word or proper name (@u/@c forms, names, mis-segmented l'image, pistole~pistolet)"
 FR,lemma,pistole,exclude,E6,"made-up/unclear word or proper name (@u/@c forms, names, mis-segmented l'image, pistole~pistolet)"
-SP,lemma,pi,exclude,E6,unclear word or proper name
-SP,lemma,ma,exclude,E6,unclear word or proper name
-SP,lemma,tupa,exclude,E6,unclear word or proper name
-SP,token,SP_SilviaO_06983,exclude,E2,verb sacar after clitic (la saco)
-SP,token,SP_Cara_13711,exclude,E2,verb sacar after clitic (la saco)
-SP,token,SP_Asier_09463,exclude,E2,verb sacar after clitic (la sacas)
-SP,token,SP_Maite_10213,exclude,E2,verb sacar after clitic (la sacas)
-SP,token,SP_Maite_10217,exclude,E2,verb sacar after clitic (la sacas)
-SP,token,SP_Manel_16956,exclude,E2,verb sacar after clitic (la sacas)
-SP,token,SP_Cristina_04068,exclude,E2,verb tirar (los tira)
-SP,token,SP_Cristina_04070,exclude,E2,verb tirar (los tira)
-SP,token,SP_Oihane_04779,exclude,E2,verb tirar (los tira)
-SP,token,SP_Xabier_14879,exclude,E2,verb tirar (los tira)
-SP,token,SP_Andrea_11915,exclude,E2,verb tirar (los tiro)
-SP,token,SP_Ioseba_15861,exclude,E2,verb tirar (los tiro)
-SP,token,SP_Ioseba_15862,exclude,E2,verb tirar (los tiro)
-SP,token,SP_Audrey_16519,exclude,E2,verb tirar (los tiro)
-SP,token,SP_Audrey_16454,exclude,E2,verb meter (los meta)
-SP,token,SP_Maria_19506,exclude,E2,verb meter (los meta)
-SP,token,SP_Oihane_04870,exclude,E2,verb montar (la monte)
-SP,token,SP_Jaime_06603,exclude,E2,verb chupar (se la chupa)
-SP,token,SP_Ignacio_08550,exclude,E2,verb chupar (se la chupa)
-SP,token,SP_Miguel_18424,exclude,E2,verb quitar (se la quita)
-SP,token,SP_Miguel_18919,exclude,E2,verb quitar (se la quita)
-SP,token,SP_JavierA_12547,exclude,E2,verb pillar (los pilla)
-FR,token,FR_Madeleine_00097,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_00762,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_00803,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_01057,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_01163,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_01343,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_01366,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_01735,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_01838,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_01873,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_01895,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_02084,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_02172,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_02311,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_02867,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_02973,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_03109,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Antoine_06365,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Antoine_06366,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Antoine_06680,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Antoine_06698,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Antoine_06985,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Antoine_06986,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Julie_08386,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Julie_09334,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Julie_09335,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Julie_09461,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Julie_09478,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Julie_09479,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Julie_09560,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Julie_10067,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Julie_10092,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Julie_10197,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Theophile_14970,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Theophile_15606,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Theophile_15607,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Theophile_15608,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Theophile_15610,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Theophile_15611,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Theophile_15762,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_17757,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_18124,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_18287,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_18298,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_18486,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_18657,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_18658,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_19034,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_19110,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_19130,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Anae_19131,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Baptiste_22158,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Baptiste_22159,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_23050,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_23643,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_23906,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_25744,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_26057,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_26071,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_26153,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_26508,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_26526,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_27158,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_27605,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_27753,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_28266,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_28322,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_28323,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_28366,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_29035,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_30224,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_30568,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_MTLN_30722,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Geneva_32010,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
-FR,token,FR_Madeleine_01973,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Madeleine_02468,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Madeleine_02469,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Madeleine_02470,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Madeleine_02471,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Madeleine_02472,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Madeleine_02473,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Madeleine_02474,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Madeleine_02475,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Julie_09637,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Julie_09639,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Julie_10188,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Theophile_14430,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Theophile_14925,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Anae_17264,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_17266,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_17267,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_17321,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_17330,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_17625,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_17730,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_17844,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_17845,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_18078,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_18288,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_19250,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Anae_19251,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-FR,token,FR_Esteban_21092,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21093,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21094,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21095,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21096,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21097,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21098,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21099,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21106,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21111,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21123,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21124,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21125,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21138,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21143,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Esteban_21144,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Emma_21409,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Emma_21420,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Emma_21432,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Emma_21441,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Emma_21442,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Emma_21448,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_Emma_21453,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
-FR,token,FR_MTLN_28036,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
-SP,token,SP_Benat_16179,exclude,E6,proper name (la Pipi)
-SP,token,SP_Benat_16180,exclude,E6,proper name (la Pipi)
-SP,lemma,malo,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
-SP,lemma,mala,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
-SP,lemma,mía,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
-SP,lemma,mío,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
-SP,lemma,tuya,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
-SP,lemma,tuyo,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
-SP,lemma,suya,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
-SP,lemma,suyo,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
-SP,lemma,roja,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
-SP,lemma,rubia,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
-SP,lemma,mediana,exclude,E2,"elliptical NP (un malo, la mía): adjective/possessive with no noun, gender comes from an unstated referent"
+FR,token,FR_Madeleine_35374,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_36039,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_36080,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_36334,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_36440,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_36620,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_36643,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_37011,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_37114,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_37149,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_37171,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_37360,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_37448,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_37587,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_38143,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_38249,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_38385,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Antoine_26934,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Antoine_26935,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Antoine_27249,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Antoine_27267,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Antoine_27554,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Antoine_27555,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Julie_41960,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Julie_42907,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Julie_42908,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Julie_43034,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Julie_43051,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Julie_43052,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Julie_43133,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Julie_43639,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Julie_43664,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Julie_43769,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Theophile_24337,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Theophile_24973,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Theophile_24974,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Theophile_24975,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Theophile_24977,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Theophile_24978,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Theophile_25129,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_31965,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_32332,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_32495,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_32506,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_32694,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_32939,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_32940,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_33336,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_33412,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_33432,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Anae_33433,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Baptiste_12777,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Baptiste_12778,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_13995,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_14588,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_14851,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_16689,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_17002,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_17016,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_17098,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_17453,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_17471,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_18103,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_18550,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_18698,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_19211,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_19267,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_19268,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_19311,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_19980,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_21169,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_21513,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_MTLN_21667,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Geneva_22955,exclude,E2,"verb after object clitic (je le pose, tu me la donnes, on la ferme)"
+FR,token,FR_Madeleine_37249,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Madeleine_37744,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Madeleine_37745,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Madeleine_37746,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Madeleine_37747,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Madeleine_37748,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Madeleine_37749,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Madeleine_37750,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Madeleine_37751,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Julie_43210,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Julie_43212,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Julie_43760,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Theophile_23797,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Theophile_24292,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Anae_31472,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_31474,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_31475,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_31529,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_31538,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_31833,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_31938,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_32052,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_32053,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_32286,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_32496,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_33552,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Anae_33553,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+FR,token,FR_Esteban_12037,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12038,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12039,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12040,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12041,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12042,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12043,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12044,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12051,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12056,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12068,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12069,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12070,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12083,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12088,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Esteban_12089,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Emma_13128,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Emma_13139,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Emma_13151,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Emma_13160,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Emma_13161,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Emma_13167,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_Emma_13172,exclude,E2,"""la bas/la haut"" = là-bas/là-haut (adverb), not an article"
+FR,token,FR_MTLN_18981,exclude,E2,"possessive ""son"" repeated/retraced, not the noun son ""sound"""
+SP,lemma,tacita,recode,F,diminutive of taza (F); lexicon had M
+SP,lemma,trompita,recode,F,diminutive of trompa (F); lexicon had M
+SP,lemma,nenito,recode,M,diminutive of nene (M); lexicon had F
+SP,lemma,lacitos,recode,M,plural diminutive of lazo (M); lexicon had F
+SP,lemma,borrito,recode,M,child form of burrito (M); lexicon had F
+SP,lemma,policía,exclude,E7,epicene: el/la policía (officer) vs la policía (force)
+SP,token,SP_Asier_20495,exclude,E2,verb tirar after clitic (la tiro)
+SP,token,SP_InigoG_10677,exclude,E2,"not a noun (los des pies, preposition/false start)"
+SP,token,SP_Cara_11356,exclude,E2,"cara used as modifier (este cara bola), not a noun phrase"
+SP,token,SP_Daniel_18863,exclude,E7,"idiom un cara (cheeky person), masculine by reference"
+FR,lemma,donne,exclude,E2,verb donner after object clitic (le/la + verb)
+FR,lemma,tien,exclude,E2,verb tenir after object clitic (le/la + verb)
+FR,lemma,partage,exclude,E2,verb partager after object clitic (le/la + verb)
+FR,lemma,caresse,exclude,E2,verb caresser after object clitic (le/la + verb)
+FR,lemma,retourne,exclude,E2,verb retourner after object clitic (le/la + verb)
+FR,lemma,remonte,exclude,E2,verb remonter after object clitic (le/la + verb)
+FR,lemma,relève,exclude,E2,verb relever after object clitic (le/la + verb)
+FR,lemma,parler,exclude,E2,verb parler after object clitic (le/la + verb)
+FR,lemma,plein,exclude,E2,not a noun (la [: y a] plein de / une ... plein de)
+FR,lemma,parterre,exclude,E2,"adverb par terre, not a noun"
+FR,lemma,tu,exclude,E2,"pronoun tu, not a noun"
+FR,lemma,tutu,exclude,E6,child word / title / liaison form; no reliable gold gender
+FR,lemma,ratatouille,exclude,E6,child word / title / liaison form; no reliable gold gender
+FR,lemma,zoreille,exclude,E6,child word / title / liaison form; no reliable gold gender
+FR,token,FR_Palasis_00564,exclude,E2,verb faire after clitic
+FR,token,FR_Palasis_07674,exclude,E2,verb faire after clitic
+FR,token,FR_Palasis_06855,exclude,E2,verb passer after clitic
+FR,token,FR_Palasis_07702,exclude,E2,verb passer after clitic
+FR,token,FR_Palasis_07061,exclude,E2,verb poser after clitic
+FR,token,FR_Anae_32866,exclude,E2,verb poser after clitic
+FR,token,FR_Anae_32867,exclude,E2,verb poser after clitic
+FR,token,FR_Palasis_08014,exclude,E2,verb laisser after clitic
+FR,token,FR_Palasis_08015,exclude,E2,verb laisser after clitic
+FR,token,FR_Palasis_08016,exclude,E2,verb laisser after clitic
+FR,token,FR_Palasis_08219,exclude,E2,verb griffer after clitic
+FR,token,FR_Palasis_08976,exclude,E2,verb griffer after clitic
+FR,token,FR_Palasis_08361,exclude,E2,verb porter after clitic
+FR,token,FR_Palasis_08664,exclude,E2,verb montrer after clitic
+FR,token,FR_Palasis_08808,exclude,E2,verb montrer after clitic
+FR,token,FR_MTLN_15435,exclude,E2,verb taper after clitic
+FR,token,FR_MTLN_18692,exclude,E2,verb garer after clitic
+FR,token,FR_Antoine_27704,exclude,E2,verb garer after clitic
+FR,token,FR_Antoine_27708,exclude,E2,verb garer after clitic
+FR,token,FR_MTLN_22902,exclude,E2,verb causer after clitic
+FR,token,FR_Madeleine_38006,exclude,E2,verb lire after clitic
+FR,token,FR_Antoine_26701,exclude,E2,verb lire after clitic
+FR,token,FR_Palasis_01538,exclude,E2,determiner son keyed as noun (false start)
+FR,token,FR_Palasis_01539,exclude,E2,determiner son keyed as noun (false start)
+FR,token,FR_Palasis_02003,exclude,E2,determiner son keyed as noun (false start)
+FR,token,FR_Palasis_08225,exclude,E2,determiner son keyed as noun (false start)
+FR,token,FR_Palasis_01417,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_03219,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_06380,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_06548,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_06573,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_06602,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_06716,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_06760,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_06933,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_07295,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_07433,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_07475,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_08696,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_08787,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_09375,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_09778,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_10804,exclude,E3,determiner marked uncertain by transcriber ([?] or [=? ...])
+FR,token,FR_Palasis_00104,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_00105,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_00151,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_01532,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_01865,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_02214,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_02226,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_04212,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_04216,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_04224,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_04225,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_04230,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_06844,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_06875,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_08478,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_08890,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_08893,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_08911,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09336,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09412,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09413,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09414,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09415,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09416,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09417,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09428,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09843,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09846,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09869,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09906,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_09909,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_10528,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_10529,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_11150,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_11182,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Palasis_11329,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_MTLN_15175,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Madeleine_35711,exclude,E1,"mon/ton/son before mute-h feminine noun (mon histoire) is required, like elision"
+FR,token,FR_Jules_11975,exclude,E2,elliptical colour adjective (la bleue = the blue one)
+FR,token,FR_Baptiste_12667,exclude,E2,elliptical colour adjective (la bleue = the blue one)
+FR,token,FR_MTLN_20631,exclude,E2,elliptical colour adjective (une bleue = a blue one)
