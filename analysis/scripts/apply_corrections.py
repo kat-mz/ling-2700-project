@@ -188,6 +188,24 @@ for r in rows:
         if rule and str(r["excluded"]) != "1":
             apply(r, rule)
 
+# FernAguado peer sessions pair two target children, coded by initials (JAJ, IZC...).
+# A peer recorded in a friend's folder would otherwise get a different child ID in each
+# folder. Codes that clearly name a FernAguado child get that child's folder name (so
+# corpus + child matches the child's own recordings); other peers become
+# corpus "FernAguado", child = code, so each has one ID wherever they appear.
+# Ambiguous codes (AST, ASC, JUL, JUN, MIG...) are not guessed.
+FERN = {"ALJ": "Alejando", "ALX": "Alex", "ANA": "Ana", "ANR": "Andrea", "AUD": "Audrey",
+        "CAR": "Cara", "CRI": "Cristina", "DAN": "Daniel", "DIH": "DiegoH", "DIU": "DiegoU",
+        "EID": "Eider", "ENE": "Eneko", "ERI": "Erik", "FER": "Fermin", "IGN": "Ignacio",
+        "INA": "Inaki", "IOS": "Ioseba", "ITX": "Itxasne", "IZA": "IzaskunA", "IZC": "IzaskunC",
+        "JAA": "JavierA", "JAI": "Jaime", "JAJ": "JavierJ", "NOE": "Noelia", "PEL": "Pello",
+        "RUB": "Ruben", "SER": "Sergio", "VIR": "Virginia", "XAB": "Xabier", "YAG": "Yago"}
+if a.lang == "es":
+    for r in rows:
+        if re.fullmatch(r"[A-Z]{3}", r["child"]) and r["child"] != r["corpus"]:
+            name = FERN.get(r["child"])
+            r["corpus"], r["child"] = (name, name) if name else ("FernAguado", r["child"])
+
 with open(a.out, "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=cols)
     w.writeheader()
