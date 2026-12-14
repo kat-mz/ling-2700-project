@@ -136,9 +136,21 @@ def main():
         if note: r["notes"] = (r["notes"] + "; " if r["notes"] else "") + note
         want = "p" if str(r["is_plural"]) == "1" else "s"
         chosen = [h for h in hits if h[2] == want] or hits
+        if want == "p":
+            # a plural form can also be listed as a rare noun of its own (patas M, botones
+            # "bellboy" BOTH); prefer entries that are the plural of a singular lemma
+            chosen = [h for h in chosen if h[0] != n] or chosen
         lemma, _, num = chosen[0]
         sing = n if num == "s" else lemma
         genders = {g for _, g, _ in chosen}
+        if want == "p" and num == "p" and (len(genders) > 1 or "BOTH" in genders) \
+                and len({h[0] for h in chosen}) == 1:
+            # plural entry with no clear gender (ruedas BOTH): use the singular lemma's gender
+            if over.get(sing) in ("M", "F"):
+                genders = {over[sing]}
+            else:
+                sg = {g for l, g, nb in forms.get(sing, []) if l == sing and nb == "s"}
+                if sg: genders = sg
         r["noun_lemma"] = sing
         if len(genders) > 1 or "BOTH" in genders:
             r["excluded"], r["exclusion_code"] = 1, "E7"; continue
