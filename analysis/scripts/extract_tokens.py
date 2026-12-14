@@ -196,6 +196,7 @@ def main():
 
     dets, adjs, nonnoun = DETS[a.lang], PRENOM_ADJ[a.lang], NOT_NOUN[a.lang]
     prefix = "FR" if a.lang == "fr" else "SP"
+    n_tok = 0
     rows, counts, kids, ages, nfiles = [], defaultdict(
         int), defaultdict(set), defaultdict(list), 0
 
@@ -218,11 +219,11 @@ def main():
                 if spk not in targets:
                     continue
                 months, child = targets[spk]
-                if months is not None:
-                    if a.min_age_months is not None and months < a.min_age_months:
-                        continue
-                    if a.max_age_months is not None and months > a.max_age_months:
-                        continue
+                # tokens outside the age window are counted but not written, so that
+                # token IDs are the same with or without the window
+                outside = months is not None and (
+                    (a.min_age_months is not None and months < a.min_age_months) or
+                    (a.max_age_months is not None and months > a.max_age_months))
                 toks = tokenize(text)
                 for i, tok in enumerate(toks[:-1]):
                     low = tok.lower()
@@ -243,6 +244,9 @@ def main():
                     nl = noun.lower()
                     # det followed by another det = repetition / false start -> not a token
                     if nl in dets and cat != "possessive" and dets[nl] != "possessive":
+                        continue
+                    n_tok += 1
+                    if outside:
                         continue
                     excl, code, note = 0, "", []
                     if skipped:
@@ -266,7 +270,7 @@ def main():
                         note.append(
                             "parentheses: check transcriber convention")
                     rows.append({
-                        "token_id": f"{prefix}_{corpus}_{len(rows) + 1:05d}", "language": prefix,
+                        "token_id": f"{prefix}_{corpus}_{n_tok:05d}", "language": prefix,
                         "corpus": corpus, "file": fname, "child": child,
                         "age_months": months if months is not None else "",
                         "age_bin": age_bin(months), "line_number": ln, "utterance": text,
