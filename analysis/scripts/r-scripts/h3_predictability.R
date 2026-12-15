@@ -79,6 +79,29 @@ write.csv(by_band, op("h3_accuracy_by_cue_band.csv"), row.names = FALSE)
 # ---- models ------------------------------------------------------------------
 ctrl <- glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e5))
 
+# A larger model can never fit worse than a model nested inside it. If the optimizer
+# stops early and it does (this happens with lme4 2.0 on data with so few errors),
+# refit the larger model starting from the smaller model's estimates.
+refit_from <- function(big, small, data) {
+  if (as.numeric(logLik(big)) >= as.numeric(logLik(small)) - 1e-4) return(big)
+  X  <- colnames(getME(big, "X"))
+  b0 <- setNames(rep(0, length(X)), X)
+  b0[names(fixef(small))] <- fixef(small)
+  m <- glmer(formula(big), data = data, family = binomial, control = ctrl,
+             start = list(theta = getME(small, "theta"), fixef = unname(b0)))
+  if (as.numeric(logLik(m)) > as.numeric(logLik(big))) m else big
+}
+# Likelihood ratio test between two nested models
+lrt <- function(small, big, names = c("smaller", "larger")) {
+  ll <- c(as.numeric(logLik(small)), as.numeric(logLik(big)))
+  df <- c(attr(logLik(small), "df"), attr(logLik(big), "df"))
+  chisq <- max(0, 2 * (ll[2] - ll[1]))
+  data.frame(model = names, npar = df, logLik = ll, Chisq = c(NA, chisq),
+             Df = c(NA, diff(df)),
+             "Pr(>Chisq)" = c(NA, pchisq(chisq, diff(df), lower.tail = FALSE)),
+             check.names = FALSE)
+}
+
 # Standard errors from the RX matrix (use.hessian = FALSE), as in H1 and H2
 or_table <- function(m) {
   b  <- fixef(m)
@@ -93,12 +116,14 @@ m_base <- glmer(correct ~ language + age_c + (1 | child_id) + (1 | noun_id),
                 data = d, family = binomial, control = ctrl)
 m_add  <- glmer(correct ~ language + cue10 + age_c + (1 | child_id) + (1 | noun_id),
                 data = d, family = binomial, control = ctrl)
+m_add  <- refit_from(m_add, m_base, d)
 m_int  <- glmer(correct ~ language * cue10 + age_c + (1 | child_id) + (1 | noun_id),
                 data = d, family = binomial, control = ctrl)
+m_int  <- refit_from(m_int, m_add, d)
 
 print(summary(m_int), correlation = FALSE)
-lrt_cue <- anova(m_base, m_add)   # H3: does predictability matter, across languages?
-lrt_int <- anova(m_add, m_int)    # does its effect differ between the languages?
+lrt_cue <- lrt(m_base, m_add, c("m_base", "m_add"))   # H3: does predictability matter, across languages?
+lrt_int <- lrt(m_add, m_int, c("m_add", "m_int"))   # does its effect differ between the languages?
 cat("\nLRT, effect of cue_support (both languages):\n"); print(lrt_cue)
 cat("\nLRT, language x cue_support interaction:\n");     print(lrt_int)
 
@@ -125,8 +150,8 @@ print(within, digits = 3)
 
 write.csv(tab_add, op("h3_odds_ratios_additive.csv"), row.names = FALSE)
 write.csv(tab_int, op("h3_odds_ratios_interaction.csv"), row.names = FALSE)
-write.csv(as.data.frame(lrt_cue), op("h3_lrt_cue_support.csv"))
-write.csv(as.data.frame(lrt_int), op("h3_lrt_interaction.csv"))
+write.csv(lrt_cue, op("h3_lrt_cue_support.csv"), row.names = FALSE)
+write.csv(lrt_int, op("h3_lrt_interaction.csv"), row.names = FALSE)
 write.csv(within, op("h3_cue_within_language.csv"), row.names = FALSE)
 
 # ---- noun-level check --------------------------------------------------------
@@ -153,14 +178,17 @@ write.csv(noun_or, op("h3_noun_level_odds_ratios.csv"), row.names = FALSE)
 # ---- sensitivity checks ------------------------------------------------------
 # (1) without Spanish plurals; (2) without nouns used fewer than 5 times
 refit <- function(dat, label) {
-  mb <- update(m_base, data = dat); ma <- update(m_add, data = dat)
-  mi <- update(m_int, data = dat)
+  mb <- glmer(formula(m_base), data = dat, family = binomial, control = ctrl)
+  ma <- glmer(formula(m_add), data = dat, family = binomial, control = ctrl)
+  ma <- refit_from(ma, mb, dat)
+  mi <- glmer(formula(m_int), data = dat, family = binomial, control = ctrl)
+  mi <- refit_from(mi, ma, dat)
   t <- or_table(ma)
   data.frame(check = label, tokens = nrow(dat),
              cue_OR = t$OR[t$term == "cue10"], cue_lo = t$OR_lo[t$term == "cue10"],
              cue_hi = t$OR_hi[t$term == "cue10"],
-             lrt_cue_p = anova(mb, ma)$`Pr(>Chisq)`[2],
-             lrt_int_p = anova(ma, mi)$`Pr(>Chisq)`[2])
+             lrt_cue_p = lrt(mb, ma)$`Pr(>Chisq)`[2],
+             lrt_int_p = lrt(ma, mi)$`Pr(>Chisq)`[2])
 }
 ntok <- table(d$noun_id)
 sens <- rbind(
@@ -176,21 +204,18 @@ print(sens, digits = 3)
 write.csv(sens, op("h3_sensitivity.csv"), row.names = FALSE)
 
 # ---- figure ------------------------------------------------------------------
-# Points: observed accuracy in each cue_support band (size = tokens).
-# Lines: model prediction at age 3;00 for an average child and noun.
-grid <- expand.grid(cue_support = seq(0, 1, 0.01), language = c("SP", "FR"))
-grid$language <- factor(grid$language, levels = c("SP", "FR"))
-grid$cue10 <- (grid$cue_support - 0.5) * 10
-grid$age_c <- 0
-grid$fit <- predict(m_int, newdata = grid, re.form = NA, type = "response")
+# Observed accuracy in each 0.1-wide cue_support band, with 95% confidence intervals
+# (point size = tokens). Model lines are not drawn: a prediction for an "average"
+# child and noun sits near 100%, above every point, because most children and nouns
+# make no errors at all. The model results are in the tables.
 lab <- function(x) factor(ifelse(x == "SP", "Spanish", "French"), levels = c("Spanish", "French"))
-grid$lang_label <- lab(grid$language)
 by_band$lang_label <- lab(by_band$language)
 p <- ggplot(by_band, aes(mid, accuracy, colour = lang_label)) +
-  geom_line(data = grid, aes(cue_support, fit), linewidth = 0.6) +
-  geom_point(aes(size = tokens), alpha = 0.7) +
+  geom_line(linewidth = 0.3, alpha = 0.5) +
+  geom_linerange(aes(ymin = ci_lo, ymax = ci_hi), alpha = 0.6) +
+  geom_point(aes(size = tokens), alpha = 0.8) +
   scale_colour_manual(values = lang_cols) +
-  scale_size_area(max_size = 4, guide = "none") +
+  scale_size_area(max_size = 3.5, guide = "none") +
   labs(x = "Gender predictability of the noun's ending (cue_support)",
        y = "Proportion with correct gender", colour = NULL) +
   theme_paper

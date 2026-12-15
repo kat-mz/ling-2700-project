@@ -81,6 +81,29 @@ write.csv(by_pc, "analysis/outputs/h2/h2_accuracy_by_pred_class.csv", row.names 
 # above but left out of the test (codebook, Section 8). Age is a covariate.
 ctrl <- glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e5))
 
+# A larger model can never fit worse than a model nested inside it. If the optimizer
+# stops early and it does (this happens with lme4 2.0 on data with so few errors),
+# refit the larger model starting from the smaller model's estimates.
+refit_from <- function(big, small, data) {
+  if (as.numeric(logLik(big)) >= as.numeric(logLik(small)) - 1e-4) return(big)
+  X  <- colnames(getME(big, "X"))
+  b0 <- setNames(rep(0, length(X)), X)
+  b0[names(fixef(small))] <- fixef(small)
+  m <- glmer(formula(big), data = data, family = binomial, control = ctrl,
+             start = list(theta = getME(small, "theta"), fixef = unname(b0)))
+  if (as.numeric(logLik(m)) > as.numeric(logLik(big))) m else big
+}
+# Likelihood ratio test between two nested models
+lrt <- function(small, big, names = c("smaller", "larger")) {
+  ll <- c(as.numeric(logLik(small)), as.numeric(logLik(big)))
+  df <- c(attr(logLik(small), "df"), attr(logLik(big), "df"))
+  chisq <- max(0, 2 * (ll[2] - ll[1]))
+  data.frame(model = names, npar = df, logLik = ll, Chisq = c(NA, chisq),
+             Df = c(NA, diff(df)),
+             "Pr(>Chisq)" = c(NA, pchisq(chisq, diff(df), lower.tail = FALSE)),
+             check.names = FALSE)
+}
+
 # Standard errors from the RX matrix, as in H1, so every lme4 version agrees
 or_table <- function(m) {
   b  <- fixef(m)
@@ -96,10 +119,14 @@ or_table <- function(m) {
 fit_h2 <- function(dat) {
   dat <- dat[dat$pc != "opaque", ]
   dat$violating <- as.integer(dat$pc == "violating")
+  m_lang <- glmer(correct ~ language + age_c + (1 | child_id) + (1 | noun_id),
+                  data = dat, family = binomial, control = ctrl)
   m_add <- glmer(correct ~ language + violating + age_c + (1 | child_id) + (1 | noun_id),
                  data = dat, family = binomial, control = ctrl)
+  m_add <- refit_from(m_add, m_lang, dat)
   m_int <- glmer(correct ~ language * violating + age_c + (1 | child_id) + (1 | noun_id),
                  data = dat, family = binomial, control = ctrl)
+  m_int <- refit_from(m_int, m_add, dat)
   # Violating vs conforming within each language: Spanish is the coefficient on
   # violating; French adds the interaction
   b <- fixef(m_int)
@@ -112,7 +139,8 @@ fit_h2 <- function(dat) {
     data.frame(language = l, OR = exp(est), OR_lo = exp(est - 1.96 * se),
                OR_hi = exp(est + 1.96 * se), p = 2 * pnorm(-abs(est / se)))
   }))
-  list(m_add = m_add, m_int = m_int, lrt = anova(m_add, m_int), within = within,
+  list(m_lang = m_lang, m_add = m_add, m_int = m_int,
+       lrt = lrt(m_add, m_int, c("m_add", "m_int")), within = within,
        n = nrow(dat), dat = dat)
 }
 
@@ -129,18 +157,8 @@ print(h2$within, digits = 3)
 # The Wald intervals above are very wide because violating is a property of the noun
 # and the noun variance is large (a few nouns are almost never 'correct'). The
 # likelihood ratio test for violating is more reliable here than the Wald test.
-dat_cv <- h2$dat   # the same data object, which anova() requires
-m_lang <- glmer(correct ~ language + age_c + (1 | child_id) + (1 | noun_id),
-                data = dat_cv, family = binomial, control = ctrl)
-# Likelihood ratio test by hand (anova() refuses models whose data argument is named
-# differently, although the rows are the same)
-chisq <- as.numeric(2 * (logLik(h2$m_add) - logLik(m_lang)))
-lrt_viol <- data.frame(model = c("without violating", "with violating"),
-                       logLik = c(logLik(m_lang), logLik(h2$m_add)),
-                       Chisq = c(NA, chisq), Df = c(NA, 1),
-                       "Pr(>Chisq)" = c(NA, pchisq(chisq, 1, lower.tail = FALSE)),
-                       check.names = FALSE)
-stopifnot(nobs(m_lang) == nobs(h2$m_add))
+dat_cv <- h2$dat
+lrt_viol <- lrt(h2$m_lang, h2$m_add, c("without violating", "with violating"))
 cat("\nLRT, main effect of violating vs conforming:\n")
 print(lrt_viol)
 write.csv(lrt_viol, "analysis/outputs/h2/h2_lrt_violating.csv", row.names = FALSE)
@@ -167,7 +185,7 @@ write.csv(noun_or, "analysis/outputs/h2/h2_noun_level_odds_ratios.csv", row.name
 
 write.csv(or_table(h2$m_int), "analysis/outputs/h2/h2_odds_ratios_interaction.csv", row.names = FALSE)
 write.csv(or_table(h2$m_add), "analysis/outputs/h2/h2_odds_ratios_additive.csv", row.names = FALSE)
-write.csv(as.data.frame(h2$lrt), "analysis/outputs/h2/h2_lrt_interaction.csv")
+write.csv(h2$lrt, "analysis/outputs/h2/h2_lrt_interaction.csv", row.names = FALSE)
 write.csv(h2$within, "analysis/outputs/h2/h2_violating_within_language.csv", row.names = FALSE)
 
 # ---- part A: sensitivity to the cutoffs --------------------------------------
