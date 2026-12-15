@@ -25,8 +25,8 @@ theme_paper <- theme_minimal(base_size = 10) +
 lang_cols <- c("Spanish" = "#4C72B0", "French" = "#C44E52")
 
 # ---- data --------------------------------------------------------------------
-fr  <- read.csv("FR_clean_Dec06.csv", stringsAsFactors = FALSE)
-sp  <- read.csv("SP_clean_Dec06.csv", stringsAsFactors = FALSE)
+fr  <- read.csv("data/clean/FR_clean_Dec12.csv", stringsAsFactors = FALSE)
+sp  <- read.csv("data/clean/SP_clean_Dec12.csv", stringsAsFactors = FALSE)
 stopifnot(identical(names(fr), names(sp)))   # both files follow the codebook columns
 raw <- rbind(fr, sp)
 print(table(raw$language))
@@ -55,7 +55,7 @@ cat("\nAge range before restricting (months):\n")
 before <- age_range(d)
 print(before)
 
-overlap <- c(max(before$min_age), min(before$max_age))
+overlap <- c(14.36, 49.56)   # fixed window (Data Cleaning Notes)
 cat("Overlap window:", overlap[1], "to", overlap[2], "months\n")
 d <- d[d$age_months >= overlap[1] & d$age_months <= overlap[2], ]
 
@@ -116,7 +116,7 @@ cat("Singular fit:", isSingular(m_full), "\n")
 # Odds ratios with Wald 95% intervals
 or_table <- function(m) {
   b  <- fixef(m)
-  se <- sqrt(diag(as.matrix(vcov(m))))
+  se <- sqrt(diag(as.matrix(vcov(m, use.hessian = FALSE))))
   data.frame(term = names(b), estimate = b, se = se, z = b / se,
              p = 2 * pnorm(-abs(b / se)),
              OR = exp(b), OR_lo = exp(b - 1.96 * se), OR_hi = exp(b + 1.96 * se),
