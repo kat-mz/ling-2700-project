@@ -41,7 +41,9 @@ data/
   archive/                  Earlier extraction and review files
   Data Cleaning Notes.pdf   Age window, counts by age bin, corrections, exclusion counts
 analysis/
-  scripts/                  Python pipeline and the R model (see below)
+  scripts/cleaning/         Python pipeline that builds the clean files
+  scripts/r-scripts/        R scripts for H1, H2 and H3
+  outputs/h1/, h2/, h3/     Tables (.csv) and figures (.png/.pdf) from the R scripts
   archive_prioranalysis/    H1 outputs from the Dec 06 data, before the coding fixes
 raw-data/transcripts/       CHILDES transcripts (french-transcripts/, spanish-transcripts/)
 ```
@@ -73,17 +75,17 @@ mkdir -p work
 
 1. Extract the candidate tokens:
 ```bash
-python3 analysis/scripts/extract_tokens.py --lang es --root raw-data/transcripts/spanish-transcripts --skip Koine --min-age-months 14.36 --max-age-months 49.56 --out work/SP_candidates.csv
+python3 analysis/scripts/cleaning/extract_tokens.py --lang es --root raw-data/transcripts/spanish-transcripts --skip Koine --min-age-months 14.36 --max-age-months 49.56 --out work/SP_candidates.csv
 ```
 
 2. Add gold-standard gender, correctness and predictability:
 ```bash
-python3 analysis/scripts/fill_gold.py --lang es --in work/SP_candidates.csv --root raw-data/transcripts/spanish-transcripts --lex data/lexicons --overrides data/overrides/overrides_es.csv --out work/SP_filled.csv --review-dir work/review
+python3 analysis/scripts/cleaning/fill_gold.py --lang es --in work/SP_candidates.csv --root raw-data/transcripts/spanish-transcripts --lex data/lexicons --overrides data/overrides/overrides_es.csv --out work/SP_filled.csv --review-dir work/review
 ```
 
 3. Apply the hand corrections and write the clean file:
 ```bash
-python3 analysis/scripts/apply_corrections.py --lang es --in work/SP_filled.csv --corrections data/overrides/token_corrections.csv --lex data/lexicons --overrides data/overrides/overrides_es.csv --out data/clean/SP_clean_Dec12.csv
+python3 analysis/scripts/cleaning/apply_corrections.py --lang es --in work/SP_filled.csv --corrections data/overrides/token_corrections.csv --lex data/lexicons --overrides data/overrides/overrides_es.csv --out data/clean/SP_clean_Dec12.csv
 ```
 
 Give a new build a new date in its file name instead of overwriting an old one.
@@ -108,6 +110,8 @@ its reason.
 
 ## Scripts
 
+**Cleaning** (`analysis/scripts/cleaning/`, Python)
+
 | Script | What it does |
 |---|---|
 | `extract_tokens.py` | Finds determiner + noun tokens spoken by every target child in the transcripts |
@@ -117,17 +121,42 @@ its reason.
 | `build_lexicons.py` | Builds `data/lexicons/` from OpenLexicon (French) and Kaikki (Spanish) |
 | `summarize_tokens.py` | Tokens and children per age bin; exclusions by code |
 | `error_counts.py` | Errors by language × age bin and language × predictability class |
-| `reliability.py` | Makes and scores the second-coder reliability sample |
-| `h1_age_language.R` | H1 model: accuracy ~ language × age, with crossed random effects for child and noun |
+| `reliability.py` | Makes and scores a second-coder reliability sample (not used in the final analysis) |
 
-## The H1 model (R)
+**Analysis** (`analysis/scripts/r-scripts/`, R)
 
-`analysis/scripts/h1_age_language.R` needs the `lme4` and `ggplot2` packages. Before running it:
+| Script | Tests | Model |
+|---|---|---|
+| `h1_age_language.R` | H1: accuracy by language and age | correct ~ language × age |
+| `h2_noun_predictability.R` | H2: conforming vs. violating nouns | correct ~ language × violating + age; noun-level check; cut-off sensitivity |
+| `h3_predictability.R` | H3: gender predictability as a continuous measure | correct ~ language × cue_support + age; noun-level check; sensitivity checks |
 
-- Set `setwd()` to your own folder.
-- Point the two `read.csv()` lines at `SP_clean_Dec12.csv` and `FR_clean_Dec12.csv`.
+All three scripts use the same settings:
+- Rows with `excluded == 0` in the four determiner categories.
+- The fixed age window, 14.36–49.56 months.
+- Random intercepts for child and noun.
+- Standard errors with `use.hessian = FALSE`, because errors are rare.
 
-Outputs go to `outputs/`.
+H2 and H3 leave out Spanish stressed-a nouns (*el agua*), whose article does not show their gender.
+
+## Running the analysis (R)
+
+The scripts need the `lme4` and `ggplot2` packages:
+```r
+install.packages(c("lme4", "ggplot2"))
+```
+
+Set the working directory to the repository root, then run each script:
+```r
+setwd("path/to/ling-2700-project")
+source("analysis/scripts/r-scripts/h1_age_language.R")
+source("analysis/scripts/r-scripts/h2_noun_predictability.R")
+source("analysis/scripts/r-scripts/h3_predictability.R")
+```
+
+- Results go to `analysis/outputs/h1/`, `h2/` and `h3/`.
+- Each script takes a few minutes.
+- Convergence warnings are expected with errors this rare. The H3 result held across three optimizers.
 
 ## Team
 
