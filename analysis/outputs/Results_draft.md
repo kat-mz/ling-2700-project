@@ -1,7 +1,5 @@
 # 4. Results
 
-*Draft. The numbers come from the Dec 12 clean files and the fixed H2/H3 scripts. Check them against your own rerun: lme4 2.0 can change the second decimal.*
-
 ## 4.1 Overview
 
 After exclusions, the analysis included:
