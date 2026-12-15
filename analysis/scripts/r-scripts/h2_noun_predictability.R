@@ -89,9 +89,19 @@ refit_from <- function(big, small, data) {
   X  <- colnames(getME(big, "X"))
   b0 <- setNames(rep(0, length(X)), X)
   b0[names(fixef(small))] <- fixef(small)
-  m <- glmer(formula(big), data = data, family = binomial, control = ctrl,
-             start = list(theta = getME(small, "theta"), fixef = unname(b0)))
-  if (as.numeric(logLik(m)) > as.numeric(logLik(big))) m else big
+  best <- big
+  for (o in c("bobyqa", "Nelder_Mead", "nloptwrap")) {
+    m <- tryCatch(suppressWarnings(
+      glmer(formula(big), data = data, family = binomial,
+            control = glmerControl(optimizer = o, optCtrl = list(maxfun = 2e5)),
+            start = list(theta = getME(small, "theta"), fixef = unname(b0)))),
+      error = function(e) NULL)
+    if (!is.null(m) && as.numeric(logLik(m)) > as.numeric(logLik(best))) best <- m
+    if (as.numeric(logLik(best)) >= as.numeric(logLik(small)) - 1e-4) break
+  }
+  if (as.numeric(logLik(best)) < as.numeric(logLik(small)) - 1e-4)
+    warning("larger model still fits worse than the smaller one; its LRT p-value is not usable")
+  best
 }
 # Likelihood ratio test between two nested models
 lrt <- function(small, big, names = c("smaller", "larger")) {
