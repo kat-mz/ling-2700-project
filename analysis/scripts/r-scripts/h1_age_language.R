@@ -103,12 +103,48 @@ write.csv(by_bin,  "analysis/outputs/h1/h1_accuracy_by_age_bin.csv", row.names =
 # default optimizer gives with crossed random effects and rare errors
 ctrl <- glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e5))
 
-m_full <- glmer(correct ~ language * age_c + (1 | child_id) + (1 | noun_id),
+# A larger model can never fit worse than a model nested inside it. If the optimizer
+# stops early and it does (this happens with lme4 2.0 on data with so few errors),
+# refit the larger model starting from the smaller model's estimates.
+refit_from <- function(big, small, data) {
+  if (as.numeric(logLik(big)) >= as.numeric(logLik(small)) - 1e-4) return(big)
+  X  <- colnames(getME(big, "X"))
+  b0 <- setNames(rep(0, length(X)), X)
+  b0[names(fixef(small))] <- fixef(small)
+  best <- big
+  for (o in c("bobyqa", "Nelder_Mead", "nloptwrap")) {
+    m <- tryCatch(suppressWarnings(
+      glmer(formula(big), data = data, family = binomial,
+            control = glmerControl(optimizer = o, optCtrl = list(maxfun = 2e5)),
+            start = list(theta = getME(small, "theta"), fixef = unname(b0)))),
+      error = function(e) NULL)
+    if (!is.null(m) && as.numeric(logLik(m)) > as.numeric(logLik(best))) best <- m
+    if (as.numeric(logLik(best)) >= as.numeric(logLik(small)) - 1e-4) break
+  }
+  if (as.numeric(logLik(best)) < as.numeric(logLik(small)) - 1e-4)
+    warning("larger model still fits worse than the smaller one; its LRT p-value is not usable")
+  best
+}
+# Likelihood ratio test between two nested models
+lrt <- function(small, big, names = c("smaller", "larger")) {
+  ll <- c(as.numeric(logLik(small)), as.numeric(logLik(big)))
+  df <- c(attr(logLik(small), "df"), attr(logLik(big), "df"))
+  chisq <- max(0, 2 * (ll[2] - ll[1]))
+  data.frame(model = names, npar = df, logLik = ll, Chisq = c(NA, chisq),
+             Df = c(NA, diff(df)),
+             "Pr(>Chisq)" = c(NA, pchisq(chisq, diff(df), lower.tail = FALSE)),
+             check.names = FALSE)
+}
+
+
+m_age  <- glmer(correct ~ age_c + (1 | child_id) + (1 | noun_id),
                 data = d, family = binomial, control = ctrl)
 m_add  <- glmer(correct ~ language + age_c + (1 | child_id) + (1 | noun_id),
                 data = d, family = binomial, control = ctrl)
-m_age  <- glmer(correct ~ age_c + (1 | child_id) + (1 | noun_id),
+m_add  <- refit_from(m_add, m_age, d)
+m_full <- glmer(correct ~ language * age_c + (1 | child_id) + (1 | noun_id),
                 data = d, family = binomial, control = ctrl)
+m_full <- refit_from(m_full, m_add, d)
 
 print(summary(m_full), correlation = FALSE)
 cat("Singular fit:", isSingular(m_full), "\n")
@@ -132,14 +168,14 @@ write.csv(tab_full, "analysis/outputs/h1/h1_odds_ratios_full.csv", row.names = F
 write.csv(tab_add,  "analysis/outputs/h1/h1_odds_ratios_additive.csv", row.names = FALSE)
 
 # ---- likelihood ratio tests --------------------------------------------------
-lrt_int  <- anova(m_add, m_full)   # does the age effect differ by language?
-lrt_lang <- anova(m_age, m_add)    # is there a language difference at all?
+lrt_int  <- lrt(m_add, m_full, c("m_add", "m_full"))   # does the age effect differ by language?
+lrt_lang <- lrt(m_age, m_add, c("m_age", "m_add"))   # is there a language difference at all?
 cat("\nLRT, language x age interaction:\n")
 print(lrt_int)
 cat("\nLRT, main effect of language:\n")
 print(lrt_lang)
-write.csv(as.data.frame(lrt_int),  "analysis/outputs/h1/h1_lrt_interaction.csv")
-write.csv(as.data.frame(lrt_lang), "analysis/outputs/h1/h1_lrt_language.csv")
+write.csv(lrt_int,  "analysis/outputs/h1/h1_lrt_interaction.csv", row.names = FALSE)
+write.csv(lrt_lang, "analysis/outputs/h1/h1_lrt_language.csv", row.names = FALSE)
 
 # Random-effect sizes (SD on the log-odds scale)
 print(VarCorr(m_full))

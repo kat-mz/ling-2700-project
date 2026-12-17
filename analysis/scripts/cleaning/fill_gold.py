@@ -156,6 +156,24 @@ def main():
             r["excluded"], r["exclusion_code"] = 1, "E7"; continue
         g = genders.pop()
         r["noun_gender"] = g
+        if want == "p":
+            # The singular decides predictability. A plural can be listed under several
+            # lemmas (ninos: nino and nina); take the lemma whose own singular has this
+            # gender, and prefer the one the plural is built on (nino + s).
+            lemmas = list(dict.fromkeys(h[0] for h in chosen if h[0] != n))
+            if len(lemmas) > 1:
+                def sg_gender(lm):
+                    return {gg for ll, gg, nb in forms.get(lm, []) if ll == lm and nb == "s"}
+                lemmas.sort(key=lambda lm: (g not in sg_gender(lm), n not in (lm + "s", lm + "es")))
+                sing = lemmas[0]
+            if sing == n and n.endswith("s"):
+                # plural matched only by override, diminutive or a plural-looking headword
+                # (pelotas, sillitas, papas): score the singular it is built on
+                for cand in (n[:-1], n[:-2] if n.endswith("es") else ""):
+                    if cand and (any(nb == "s" for _, _, nb in forms.get(cand, []))
+                                 or diminutive(cand) or cand in over):
+                        sing = cand; break
+            r["noun_lemma"] = sing
         stressed = (L == "es" and sing in STRESSED_A and g == "F" and str(r["is_plural"]) == "0"
                     and r["category"] in ("article_def", "article_indef"))
         r["stressed_a"] = (1 if stressed else 0) if L == "es" else ""
